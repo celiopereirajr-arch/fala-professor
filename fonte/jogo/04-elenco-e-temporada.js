@@ -32,6 +32,6 @@ function newGame(name,team){G=null;S={v:1,hd:modo,v2:1,v3:1,v5:1,v6:1,v7:1,v8:1,
  BASE.forEach((l,i)=>{const a=l.split('|');S.t.push({id:i,n:a[0],k:a[1],c1:a[2],c2:a[3],cap:+a[4]});load1(l,i)});
  [...S.t].sort((a,b)=>power(b.id)-power(a.id)).forEach((t,i)=>t.d0=Math.floor(i/10));
  S.me=team==='x'?pick(S.t.filter(t=>t.d0===5)).id:+team;take(S.me);S.rep=Math.max(16,fameFor(S.me));season();tab='time';save();draw()}
-function take(c,b=1){S.me=c;S.coh=42;S.hx=[];S.fh=[];S.pa=S.olh=S.pf=null;heranca(1);S.board=mkBoard();S.warn=0;S.res=[];S.off=[];S.sack=null;S.of=null;S.vac=(S.vac||[]).filter(x=>x!==c);const t=me();S.cash=Math.round(((6-t.d0)*4e6+3e6)*b);S.tk=20+(5-t.d0)*5;S.loan=0;S.conf=ri(52,68);S.form=variante(S.form);S.xi=best(c,S.form)}
+function take(c,b=1){if(S.ob)fechaObra();S.me=c;S.coh=42;S.hx=[];S.fh=[];S.pa=S.olh=S.pf=null;heranca(1);S.board=mkBoard();S.warn=0;S.res=[];S.off=[];S.sack=null;S.of=null;S.vac=(S.vac||[]).filter(x=>x!==c);const t=me();S.cash=Math.round(((6-t.d0)*4e6+3e6)*b);S.tk=20+(5-t.d0)*5;S.loan=0;S.conf=ri(52,68);S.form=variante(S.form);S.xi=best(c,S.form)}
 // Entre as variantes do mesmo esquema, a que melhor serve a quem lá está
 function variante(f,l=squad(S.me).filter(p=>!p.x)){const n=fname(slots(f));let b=null;for(const q of esqL()){const sl=slots(q);if(fname(sl)!==n)continue;const L=lay(q,sl),v=monta(l,q).reduce((a,id,i)=>a+(id==null?0:vis()?valor(get(id),sl[i],L[i].k):apto(get(id),sl[i],L[i].k)),0);if(!b||v>b.v+.01)b={v,q}}return b?b.q:f}

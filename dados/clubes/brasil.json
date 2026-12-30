@@ -135,7 +135,7 @@
    {"nome": "Sorley", "linha": "D", "forca": 75, "idade": 23, "posicao": "ZAG"},
    {"nome": "Lira", "linha": "D", "forca": 76, "idade": 28, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Cássio", "linha": "D", "forca": 73, "idade": 21, "posicao": "LE"},
-   {"nome": "Djair", "linha": "M", "forca": 79, "idade": 24, "posicao": "MC", "pe": "direito"},
+   {"nome": "Djair", "linha": "M", "forca": 79, "idade": 24, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
    {"nome": "Aílton", "linha": "M", "forca": 79, "idade": 27, "posicao": "MC", "tambem": ["MD"]},
    {"nome": "Rogerinho", "linha": "M", "forca": 75, "idade": 24, "posicao": "MO"},
    {"nome": "Márcio Costa", "linha": "M", "forca": 76, "idade": 24, "posicao": "VOL"},

@@ -1,7 +1,7 @@
 {
  "ano": 1999,
  "jogadores": [
-  {"clube": "Palmeiras", "nome": "César Sampaio", "linha": "M", "forca": 82, "idade": 31, "potencial": 83, "posicao": "VOL"},
+  {"clube": "Palmeiras", "nome": "César Sampaio", "linha": "M", "forca": 82, "idade": 31, "potencial": 83, "posicao": "VOL", "tambem": ["MC"]},
   {"clube": "Santos", "nome": "Preto Casagrande", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "MC"},
   {"clube": "Vasco", "nome": "Róbson Luiz", "linha": "M", "forca": 75, "idade": 24, "potencial": 76},
   {"clube": "Atlético-MG", "nome": "Alex Mineiro", "linha": "A", "forca": 80, "idade": 24, "potencial": 81, "posicao": "CA", "pe": "direito"},
@@ -22,7 +22,7 @@
   {"clube": "Newcastle", "nome": "Robert", "linha": "M", "forca": 81, "idade": 24, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "França"},
   {"clube": "Porto", "nome": "Nuno Valente", "linha": "D", "forca": 81, "idade": 24, "potencial": 82, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Porto", "nome": "Pedro Emanuel", "linha": "D", "forca": 78, "idade": 24, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Benfica", "nome": "Maniche", "linha": "M", "forca": 78, "idade": 21, "potencial": 86, "posicao": "MC", "pe": "direito"},
+  {"clube": "Benfica", "nome": "Maniche", "linha": "M", "forca": 78, "idade": 21, "potencial": 86, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
   {"clube": "Porto", "nome": "Derlei", "linha": "A", "forca": 82, "idade": 24, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "Brasil"},
   {"clube": "Deportivo", "nome": "Makaay", "linha": "A", "forca": 84, "idade": 24, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Holanda"},
   {"clube": "Werder Bremen", "nome": "Pizarro", "linha": "A", "forca": 82, "idade": 20, "potencial": 85, "posicao": "CA", "pe": "direito", "pais": "Peru"},
@@ -49,7 +49,7 @@
   {"clube": "Rangers", "nome": "Michael Mols", "linha": "A", "forca": 80, "idade": 28, "potencial": 81, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Holanda"},
   {"clube": "Rangers", "nome": "Claudio Reyna", "linha": "M", "forca": 80, "idade": 25, "potencial": 82, "posicao": "MC", "pe": "direito", "pais": "Estados Unidos"},
   {"clube": "Sevilla", "nome": "Tsartas", "linha": "M", "forca": 81, "idade": 27, "potencial": 82, "posicao": "MO", "pais": "Grécia"},
-  {"clube": "Napoli", "nome": "Matuzalém", "linha": "M", "forca": 76, "idade": 19, "potencial": 83, "posicao": "MC", "pe": "esquerdo", "pais": "Brasil"},
+  {"clube": "Napoli", "nome": "Matuzalém", "linha": "M", "forca": 76, "idade": 19, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "esquerdo", "pais": "Brasil"},
   {"clube": "Newcastle", "nome": "Dabizas", "linha": "D", "forca": 79, "idade": 26, "potencial": 81, "posicao": "ZAG", "pais": "Grécia"},
   {"clube": "Barcelona", "nome": "Gabri", "linha": "M", "forca": 76, "idade": 20, "potencial": 81, "posicao": "MD", "pe": "direito"},
   {"clube": "PSV", "nome": "Rommedahl", "linha": "M", "forca": 77, "idade": 21, "potencial": 82, "posicao": "PD", "tambem": ["SA", "CA"], "pe": "direito", "pais": "Dinamarca"},

@@ -71,6 +71,6 @@
   {"clube": "Cruzeiro", "nome": "Alisson Euler", "linha": "A", "forca": 76, "idade": 23, "potencial": 80, "posicao": "PD", "pe": "direito"},
   {"clube": "Internacional", "nome": "Andrigo", "linha": "M", "forca": 73, "idade": 21, "potencial": 76, "posicao": "PD", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Richarlison", "linha": "A", "forca": 76, "idade": 19, "potencial": 87, "posicao": "CA", "tambem": ["ME", "MD", "PE"], "pe": "direito"},
-  {"clube": "Fluminense", "nome": "Wendel Silva", "linha": "M", "forca": 75, "idade": 19, "potencial": 83, "posicao": "MC", "pe": "direito"}
+  {"clube": "Fluminense", "nome": "Wendel Silva", "linha": "M", "forca": 75, "idade": 19, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"}
  ]
 }

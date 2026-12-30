@@ -8,7 +8,7 @@
   {"clube": "Sevilla", "nome": "Alberto Moreno", "linha": "D", "forca": 76, "idade": 21, "potencial": 81, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Sevilla", "nome": "Kevin Gameiro", "linha": "A", "forca": 81, "idade": 26, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "França"},
   {"clube": "Barcelona", "nome": "Adama Traoré", "linha": "A", "forca": 73, "idade": 17, "potencial": 84, "posicao": "PD", "pe": "direito"},
-  {"clube": "Atlético de Madrid", "nome": "Óliver Torres", "linha": "M", "forca": 75, "idade": 18, "potencial": 84, "posicao": "MC", "pe": "direito"},
+  {"clube": "Atlético de Madrid", "nome": "Óliver Torres", "linha": "M", "forca": 75, "idade": 18, "potencial": 84, "posicao": "MC", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Atlético de Madrid", "nome": "José Giménez", "linha": "D", "forca": 75, "idade": 18, "potencial": 89, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito", "pais": "Uruguai"},
   {"clube": "Celta", "nome": "Nolito", "linha": "A", "forca": 79, "idade": 26, "potencial": 85, "posicao": "PE", "tambem": ["PD"], "pe": "direito"},
   {"clube": "Celta", "nome": "Santi Mina", "linha": "A", "forca": 73, "idade": 17, "potencial": 83, "posicao": "CA", "tambem": ["PD", "PE"], "pe": "direito"},

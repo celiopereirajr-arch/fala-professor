@@ -2,7 +2,7 @@
  "ano": 2021,
  "jogadores": [
   {"clube": "Borussia Dortmund", "nome": "Gregor Kobel", "linha": "G", "forca": 83, "idade": 23, "potencial": 89, "pe": "direito", "pais": "Suíça"},
-  {"clube": "Blackburn", "nome": "Adam Wharton", "linha": "M", "forca": 73, "idade": 17, "potencial": 86, "posicao": "VOL", "pe": "esquerdo"},
+  {"clube": "Blackburn", "nome": "Adam Wharton", "linha": "M", "forca": 73, "idade": 17, "potencial": 86, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo"},
   {"clube": "Feyenoord", "nome": "Luis Sinisterra", "linha": "A", "forca": 78, "idade": 22, "potencial": 82, "posicao": "PE", "tambem": ["PD"], "pe": "direito", "pais": "Colômbia"},
   {"clube": "Feyenoord", "nome": "Marcus Pedersen", "linha": "D", "forca": 75, "idade": 21, "potencial": 79, "posicao": "LD", "tambem": ["MD"], "pe": "direito", "pais": "Noruega"},
   {"clube": "Sevilla", "nome": "Thomas Delaney", "linha": "M", "forca": 79, "idade": 29, "potencial": 79, "posicao": "MC", "tambem": ["VOL", "ME"], "pe": "esquerdo", "pais": "Dinamarca"},
@@ -24,7 +24,7 @@
   {"clube": "Newcastle", "nome": "Joe White", "linha": "M", "forca": 71, "idade": 19, "potencial": 76, "posicao": "MC", "pe": "esquerdo"},
   {"clube": "Middlesbrough", "nome": "Hayden Hackney", "linha": "M", "forca": 73, "idade": 19, "potencial": 82, "posicao": "MC", "pe": "direito"},
   {"clube": "Milan", "nome": "Mike Maignan", "linha": "G", "forca": 84, "idade": 26, "potencial": 89, "pe": "direito", "pais": "França"},
-  {"clube": "Juventus", "nome": "Nicolò Fagioli", "linha": "M", "forca": 75, "idade": 20, "potencial": 83, "posicao": "MC", "pe": "direito"},
+  {"clube": "Juventus", "nome": "Nicolò Fagioli", "linha": "M", "forca": 75, "idade": 20, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
   {"clube": "Lazio", "nome": "Zaccagni", "linha": "A", "forca": 81, "idade": 26, "potencial": 84, "posicao": "PE", "pe": "direito"},
   {"clube": "Roma", "nome": "Nicola Zalewski", "linha": "D", "forca": 75, "idade": 19, "potencial": 81, "posicao": "LD", "tambem": ["LE", "MD"], "pe": "direito", "pais": "Polônia"},
   {"clube": "Roma", "nome": "Edoardo Bove", "linha": "M", "forca": 73, "idade": 19, "potencial": 81, "posicao": "MC", "pe": "direito"},

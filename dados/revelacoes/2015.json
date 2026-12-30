@@ -63,7 +63,7 @@
   {"clube": "Grêmio", "nome": "Everton Soares", "linha": "A", "forca": 75, "idade": 19, "potencial": 85, "pe": "direito"},
   {"clube": "Grêmio", "nome": "Walace", "linha": "M", "forca": 77, "idade": 20, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Gustavo Scarpa", "linha": "M", "forca": 77, "idade": 21, "potencial": 85, "posicao": "MO", "pe": "esquerdo"},
-  {"clube": "Fluminense", "nome": "Gérson", "linha": "M", "forca": 77, "idade": 18, "potencial": 86, "posicao": "MC", "pe": "esquerdo"},
+  {"clube": "Fluminense", "nome": "Gérson", "linha": "M", "forca": 77, "idade": 18, "potencial": 86, "posicao": "MC", "tambem": ["VOL"], "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "Lyanco", "linha": "D", "forca": 73, "idade": 18, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Atlético-MG", "nome": "Thiago Ribeiro", "linha": "A", "forca": 75, "idade": 29, "potencial": 75, "posicao": "CA", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Arrascaeta", "linha": "M", "forca": 80, "idade": 21, "potencial": 88, "posicao": "MO", "pe": "direito", "pais": "Uruguai"},

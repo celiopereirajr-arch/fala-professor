@@ -51,7 +51,7 @@
    {"nome": "Pedro Barny", "linha": "D", "forca": 74, "idade": 28, "posicao": "ZAG"},
    {"nome": "Paulo Torres", "linha": "D", "forca": 77, "idade": 23, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Nélson", "linha": "D", "forca": 77, "idade": 24, "posicao": "LD", "pe": "direito"},
-   {"nome": "Pedro Barbosa", "linha": "M", "forca": 82, "idade": 25, "posicao": "MC", "pe": "direito"},
+   {"nome": "Pedro Barbosa", "linha": "M", "forca": 82, "idade": 25, "posicao": "MC", "tambem": ["MO"], "pe": "direito"},
    {"nome": "Carlos Xavier", "linha": "M", "forca": 78, "idade": 33, "posicao": "MC"},
    {"nome": "Sá Pinto", "linha": "M", "forca": 82, "idade": 22, "posicao": "MO", "pe": "direito"},
    {"nome": "Pedro Martins", "linha": "M", "forca": 77, "idade": 25, "posicao": "MC"},

@@ -34,7 +34,7 @@
   {"clube": "Middlesbrough", "nome": "Sverre Nypan", "linha": "M", "forca": 75, "idade": 18, "potencial": 85, "posicao": "MC", "tambem": ["MO"], "pe": "os dois", "pais": "Noruega"},
   {"clube": "Porto", "nome": "Victor Froholdt", "linha": "M", "forca": 79, "idade": 19, "potencial": 87, "posicao": "MC", "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Porto", "nome": "Borja Sainz", "linha": "A", "forca": 79, "idade": 24, "potencial": 82, "posicao": "PE", "pe": "direito", "pais": "Espanha"},
-  {"clube": "Benfica", "nome": "Richard Ríos", "linha": "M", "forca": 81, "idade": 25, "potencial": 84, "posicao": "MC", "pe": "direito", "pais": "Colômbia"},
+  {"clube": "Benfica", "nome": "Richard Ríos", "linha": "M", "forca": 81, "idade": 25, "potencial": 84, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Colômbia"},
   {"clube": "Benfica", "nome": "Georgiy Sudakov", "linha": "M", "forca": 82, "idade": 22, "potencial": 87, "posicao": "MO", "tambem": ["PE"], "pe": "direito", "pais": "Ucrânia"},
   {"clube": "Benfica", "nome": "Samuel Dahl", "linha": "D", "forca": 78, "idade": 22, "potencial": 82, "posicao": "LE", "pe": "esquerdo", "pais": "Suécia"},
   {"clube": "Sporting", "nome": "Luis Javier Suárez", "linha": "A", "forca": 81, "idade": 27, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Colômbia"},

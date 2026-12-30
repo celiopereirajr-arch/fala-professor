@@ -9,7 +9,7 @@
   {"clube": "Zaragoza", "nome": "Borja Bastón", "linha": "A", "forca": 75, "idade": 22, "potencial": 79, "posicao": "CA", "pe": "direito"},
   {"clube": "Barcelona", "nome": "Ter Stegen", "linha": "G", "forca": 82, "idade": 22, "potencial": 91, "pe": "direito", "pais": "Alemanha"},
   {"clube": "Barcelona", "nome": "Sandro Ramírez", "linha": "A", "forca": 74, "idade": 19, "potencial": 79, "posicao": "CA", "tambem": ["PD", "PE", "ME"], "pe": "direito"},
-  {"clube": "Barcelona", "nome": "Rakitić", "linha": "M", "forca": 86, "idade": 26, "potencial": 88, "posicao": "MC", "tambem": ["MO"], "pe": "direito", "pais": "Croácia"},
+  {"clube": "Barcelona", "nome": "Rakitić", "linha": "M", "forca": 86, "idade": 26, "potencial": 88, "posicao": "MC", "tambem": ["MO", "VOL"], "pe": "direito", "pais": "Croácia"},
   {"clube": "Real Madrid", "nome": "Martin Ødegaard", "linha": "M", "forca": 74, "idade": 16, "potencial": 90, "posicao": "MO", "tambem": ["MC", "PD"], "pe": "esquerdo", "pais": "Noruega"},
   {"clube": "Atlético de Madrid", "nome": "Griezmann", "linha": "A", "forca": 84, "idade": 23, "potencial": 92, "posicao": "SA", "tambem": ["MO", "ME", "PE", "PD", "CA"], "pe": "esquerdo", "pais": "França"},
   {"clube": "Valencia", "nome": "Rodrigo Moreno", "linha": "A", "forca": 80, "idade": 23, "potencial": 85, "posicao": "CA", "tambem": ["PD", "PE"], "pe": "esquerdo"},

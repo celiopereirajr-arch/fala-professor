@@ -10,7 +10,7 @@
    {"nome": "Bogarde", "linha": "D", "forca": 81, "idade": 24, "posicao": "ZAG", "pe": "esquerdo"},
    {"nome": "Oulida", "linha": "D", "forca": 74, "idade": 20, "posicao": "LE", "tambem": ["ME"]},
    {"nome": "Melchiot", "linha": "D", "forca": 74, "idade": 18, "potencial": 84, "posicao": "LD", "pe": "direito"},
-   {"nome": "Litmanen", "linha": "M", "forca": 93, "idade": 24, "potencial": 95, "posicao": "MC", "pe": "direito", "pais": "Finlândia"},
+   {"nome": "Litmanen", "linha": "M", "forca": 93, "idade": 24, "potencial": 95, "posicao": "MO", "tambem": ["MC", "SA"], "pe": "direito", "pais": "Finlândia"},
    {"nome": "Davids", "linha": "M", "forca": 86, "idade": 22, "potencial": 93, "posicao": "MC", "tambem": ["VOL"], "pe": "esquerdo"},
    {"nome": "Ronald de Boer", "linha": "M", "forca": 87, "idade": 25, "posicao": "PD", "tambem": ["SA", "CA"], "pe": "direito"},
    {"nome": "Finidi", "linha": "M", "forca": 86, "idade": 24, "posicao": "PD", "pe": "direito", "pais": "Nigéria"},

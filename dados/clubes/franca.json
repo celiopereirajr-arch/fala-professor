@@ -12,7 +12,7 @@
    {"nome": "Llacer", "linha": "D", "forca": 76, "idade": 28, "posicao": "LD"},
    {"nome": "Djorkaeff", "linha": "M", "forca": 89, "idade": 27, "posicao": "MO", "tambem": ["SA", "CA"], "pe": "direito"},
    {"nome": "Raí", "linha": "M", "forca": 88, "idade": 30, "posicao": "MO", "tambem": ["MC", "MD", "PD", "SA", "CA"], "pe": "direito", "pais": "Brasil"},
-   {"nome": "Guérin", "linha": "M", "forca": 83, "idade": 29, "posicao": "VOL"},
+   {"nome": "Guérin", "linha": "M", "forca": 83, "idade": 29, "posicao": "VOL", "tambem": ["MC"]},
    {"nome": "Bravo", "linha": "M", "forca": 80, "idade": 27, "posicao": "MC", "tambem": ["VOL"]},
    {"nome": "Fournier", "linha": "M", "forca": 80, "idade": 27, "posicao": "MD"},
    {"nome": "Dieng", "linha": "M", "forca": 74, "idade": 21, "posicao": "ME", "pais": "Senegal"},

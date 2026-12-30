@@ -12,7 +12,7 @@
   {"clube": "Atlético de Madrid", "nome": "Rodri Hernández", "linha": "M", "forca": 82, "idade": 22, "potencial": 95, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Chelsea", "nome": "Kepa Arrizabalaga", "linha": "G", "forca": 81, "idade": 23, "potencial": 84, "pe": "direito", "pais": "Espanha"},
   {"clube": "Real Madrid", "nome": "Sergio Reguilón", "linha": "D", "forca": 77, "idade": 21, "potencial": 83, "posicao": "LE", "pe": "esquerdo"},
-  {"clube": "Real Madrid", "nome": "Fede Valverde", "linha": "M", "forca": 78, "idade": 20, "potencial": 91, "posicao": "MC", "tambem": ["MD", "LD"], "pais": "Uruguai"},
+  {"clube": "Real Madrid", "nome": "Fede Valverde", "linha": "M", "forca": 78, "idade": 20, "potencial": 91, "posicao": "MC", "tambem": ["MD", "LD", "VOL"], "pais": "Uruguai"},
   {"clube": "Barcelona", "nome": "Riqui Puig", "linha": "M", "forca": 73, "idade": 19, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Valencia", "nome": "Lee Kang-in", "linha": "M", "forca": 73, "idade": 17, "potencial": 84, "posicao": "PD", "tambem": ["MO", "ME"], "pe": "esquerdo", "pais": "Coreia do Sul"},
   {"clube": "Betis", "nome": "Loren Morón", "linha": "A", "forca": 77, "idade": 24, "potencial": 79, "posicao": "CA", "pe": "direito"},

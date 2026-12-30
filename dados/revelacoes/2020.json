@@ -55,7 +55,7 @@
   {"clube": "Santos", "nome": "Ângelo Gabriel", "linha": "A", "forca": 72, "idade": 15, "potencial": 81, "posicao": "PD", "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "Brenner Souza", "linha": "A", "forca": 76, "idade": 20, "potencial": 81, "posicao": "CA", "pe": "direito"},
   {"clube": "Corinthians", "nome": "Lucas Piton", "linha": "D", "forca": 74, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
-  {"clube": "Palmeiras", "nome": "Danilo Santos", "linha": "M", "forca": 77, "idade": 19, "potencial": 85, "posicao": "VOL", "pe": "esquerdo"},
+  {"clube": "Palmeiras", "nome": "Danilo Santos", "linha": "M", "forca": 77, "idade": 19, "potencial": 85, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Patrick de Paula", "linha": "M", "forca": 77, "idade": 21, "potencial": 79, "posicao": "VOL", "pe": "esquerdo"},
   {"clube": "Grêmio", "nome": "Ferreirinha", "linha": "A", "forca": 76, "idade": 22, "potencial": 79, "posicao": "PE", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Matheus Babi", "linha": "A", "forca": 75, "idade": 23, "potencial": 77, "posicao": "CA", "pe": "direito"},

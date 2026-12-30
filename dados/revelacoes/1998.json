@@ -67,7 +67,7 @@
   {"clube": "PSV", "nome": "Sibon", "linha": "A", "forca": 76, "idade": 24, "potencial": 77, "posicao": "CA", "pe": "direito"},
   {"clube": "Celtic", "nome": "Alan Thompson", "linha": "M", "forca": 79, "idade": 24, "potencial": 80, "posicao": "ME", "pe": "esquerdo", "pais": "Inglaterra"},
   {"clube": "Galatasaray", "nome": "Hasan Şaş", "linha": "M", "forca": 80, "idade": 22, "potencial": 80, "posicao": "PE", "tambem": ["SA"], "pe": "direito"},
-  {"clube": "Boca Juniors", "nome": "Ibarra", "linha": "D", "forca": 79, "idade": 24, "potencial": 82, "posicao": "LD", "pe": "direito"},
+  {"clube": "Boca Juniors", "nome": "Ibarra", "linha": "D", "forca": 79, "idade": 24, "potencial": 82, "posicao": "LD", "ala": true, "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Barijho", "linha": "A", "forca": 74, "idade": 21, "potencial": 77, "posicao": "CA", "pe": "esquerdo"},
   {"clube": "River Plate", "nome": "Tuzzio", "linha": "D", "forca": 78, "idade": 24, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Corinthians", "nome": "Vampeta", "linha": "M", "forca": 82, "idade": 24, "potencial": 85, "posicao": "VOL", "tambem": ["MC", "LD"], "pe": "direito"},
@@ -87,7 +87,7 @@
   {"clube": "Celta", "nome": "Karpin", "linha": "M", "forca": 86, "idade": 29, "potencial": 87, "posicao": "MD", "pe": "direito", "pais": "Rússia"},
   {"clube": "Celta", "nome": "Revivo", "linha": "M", "forca": 83, "idade": 26, "potencial": 85, "posicao": "MO", "pais": "Israel"},
   {"clube": "Boca Juniors", "nome": "Serna", "linha": "M", "forca": 83, "idade": 30, "potencial": 84, "posicao": "VOL", "pais": "Colômbia"},
-  {"clube": "Boca Juniors", "nome": "Battaglia", "linha": "M", "forca": 77, "idade": 18, "potencial": 83, "posicao": "VOL", "pe": "direito"},
+  {"clube": "Boca Juniors", "nome": "Battaglia", "linha": "M", "forca": 77, "idade": 18, "potencial": 83, "posicao": "VOL", "tambem": ["MC", "MD"], "pe": "direito"},
   {"clube": "Werder Bremen", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 25, "potencial": 88, "posicao": "CA", "pais": "Brasil"},
   {"clube": "Valencia", "nome": "Ilie", "linha": "A", "forca": 85, "idade": 24, "potencial": 87, "posicao": "SA", "tambem": ["CA"], "pais": "Romênia"},
   {"clube": "Vasco", "nome": "Henrique", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG"}

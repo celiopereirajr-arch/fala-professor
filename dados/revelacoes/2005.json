@@ -15,7 +15,7 @@
   {"clube": "Ajax", "nome": "Vermaelen", "linha": "D", "forca": 77, "idade": 19, "potencial": 87, "posicao": "ZAG", "tambem": ["LE"], "pais": "Bélgica"},
   {"clube": "Porto", "nome": "Lisandro López", "linha": "A", "forca": 82, "idade": 22, "potencial": 88, "posicao": "CA", "pe": "direito", "pais": "Argentina"},
   {"clube": "Sporting", "nome": "Nani", "linha": "M", "forca": 77, "idade": 18, "potencial": 89, "posicao": "PE", "tambem": ["MO", "MD", "PD"], "pe": "direito"},
-  {"clube": "Boca Juniors", "nome": "Palacio", "linha": "A", "forca": 80, "idade": 23, "potencial": 87, "posicao": "CA", "tambem": ["PD"], "pe": "direito"},
+  {"clube": "Boca Juniors", "nome": "Palacio", "linha": "A", "forca": 80, "idade": 23, "potencial": 87, "posicao": "SA", "tambem": ["CA", "PD", "PE"], "pe": "direito"},
   {"clube": "River Plate", "nome": "Falcao García", "linha": "A", "forca": 76, "idade": 19, "potencial": 93, "posicao": "CA", "pe": "direito", "pais": "Colômbia"},
   {"clube": "Galatasaray", "nome": "Arda Turan", "linha": "M", "forca": 76, "idade": 18, "potencial": 90, "posicao": "ME", "tambem": ["MO", "MD", "MC"], "pe": "direito"},
   {"clube": "Celtic", "nome": "Nakamura", "linha": "M", "forca": 83, "idade": 27, "potencial": 84, "posicao": "MO", "tambem": ["PD", "SA"], "pe": "esquerdo", "pais": "Japão"},

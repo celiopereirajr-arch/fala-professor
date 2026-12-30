@@ -109,7 +109,7 @@
   {"clube": "PSV", "nome": "Beasley", "linha": "M", "forca": 73, "idade": 20, "potencial": 82, "posicao": "ME", "tambem": ["LE"], "ala": true, "pe": "esquerdo", "pais": "Estados Unidos"},
   {"clube": "Galatasaray", "nome": "Aykut", "linha": "G", "forca": 72, "idade": 20, "potencial": 77, "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Migliore", "linha": "G", "forca": 72, "idade": 20, "potencial": 77, "pe": "direito"},
-  {"clube": "Boca Juniors", "nome": "Morel Rodríguez", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LE", "pe": "esquerdo", "pais": "Paraguai"},
+  {"clube": "Boca Juniors", "nome": "Morel Rodríguez", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LE", "tambem": ["ZAG", "VOL"], "ala": true, "pe": "esquerdo", "pais": "Paraguai"},
   {"clube": "Boca Juniors", "nome": "Ledesma", "linha": "M", "forca": 76, "idade": 24, "potencial": 77, "posicao": "VOL", "pe": "direito"},
   {"clube": "River Plate", "nome": "Lux", "linha": "G", "forca": 73, "idade": 20, "potencial": 82, "pe": "direito"},
   {"clube": "PSG", "nome": "Alonzo", "linha": "G", "forca": 77, "idade": 29, "potencial": 79, "pe": "direito"},

@@ -31,7 +31,7 @@
    {"nome": "Sergi", "linha": "D", "forca": 86, "idade": 23, "potencial": 90, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Popescu", "linha": "D", "forca": 87, "idade": 27, "posicao": "ZAG", "pe": "direito", "pais": "Romênia"},
    {"nome": "Bakero", "linha": "D", "forca": 82, "idade": 32, "posicao": "ZAG", "tambem": ["MO"], "pe": "direito"},
-   {"nome": "Celades", "linha": "D", "forca": 75, "idade": 19, "posicao": "LD", "tambem": ["VOL"], "pe": "direito"},
+   {"nome": "Celades", "linha": "M", "forca": 75, "idade": 19, "posicao": "VOL", "tambem": ["MC", "LD"], "pe": "direito"},
    {"nome": "Guardiola", "linha": "M", "forca": 90, "idade": 24, "potencial": 93, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
    {"nome": "Figo", "linha": "M", "forca": 88, "idade": 22, "potencial": 96, "posicao": "PD", "tambem": ["SA"], "pe": "direito", "pais": "Portugal"},
    {"nome": "Hagi", "linha": "M", "forca": 90, "idade": 30, "posicao": "MO", "tambem": ["MC"], "pe": "esquerdo", "pais": "Romênia"},

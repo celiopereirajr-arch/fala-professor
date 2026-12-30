@@ -109,7 +109,7 @@
   {"clube": "Galatasaray", "nome": "Cihan", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Galatasaray", "nome": "Orhan", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Galatasaray", "nome": "Necati", "linha": "A", "forca": 72, "idade": 20, "potencial": 80, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-  {"clube": "Boca Juniors", "nome": "Fabián Vargas", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "MC", "pe": "direito", "pais": "Colômbia"},
+  {"clube": "Boca Juniors", "nome": "Fabián Vargas", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Colômbia"},
   {"clube": "River Plate", "nome": "Garcé", "linha": "D", "forca": 72, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "River Plate", "nome": "Ernesto Farías", "linha": "A", "forca": 72, "idade": 20, "potencial": 80, "posicao": "CA", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Magno Alves", "linha": "A", "forca": 78, "idade": 24, "potencial": 81, "posicao": "CA", "pe": "os dois"},

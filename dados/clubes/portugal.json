@@ -29,7 +29,7 @@
    {"nome": "Ricardo Gomes", "linha": "D", "forca": 84, "idade": 30, "posicao": "ZAG", "pe": "os dois", "pais": "Brasil"},
    {"nome": "Dimas", "linha": "D", "forca": 80, "idade": 26, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Paulo Pereira", "linha": "D", "forca": 74, "idade": 30, "posicao": "ZAG", "pais": "Brasil"},
-   {"nome": "Paulão", "linha": "D", "forca": 76, "idade": 25, "posicao": "ZAG", "pais": "Brasil"},
+   {"nome": "Paulão", "linha": "M", "forca": 76, "idade": 25, "posicao": "MO", "tambem": ["PD"], "pe": "direito", "pais": "Angola"},
    {"nome": "Marinho", "linha": "D", "forca": 74, "idade": 22, "posicao": "LD"},
    {"nome": "João Pinto", "linha": "M", "forca": 88, "idade": 24, "posicao": "MO", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Valdo", "linha": "M", "forca": 83, "idade": 31, "posicao": "MO", "pe": "direito", "pais": "Brasil"},

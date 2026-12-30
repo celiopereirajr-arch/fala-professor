@@ -13,7 +13,7 @@
   {"clube": "Internacional", "nome": "Sangaletti", "linha": "D", "forca": 77, "idade": 25, "potencial": 78, "posicao": "ZAG"},
   {"clube": "Fluminense", "nome": "Kléber", "linha": "G", "forca": 77, "idade": 26, "potencial": 78},
   {"clube": "Vasco", "nome": "Odvan", "linha": "D", "forca": 76, "idade": 22, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Vasco", "nome": "Ramon", "linha": "M", "forca": 83, "idade": 24, "potencial": 84, "posicao": "MO", "tambem": ["ME", "SA"], "pe": "direito"},
+  {"clube": "Vasco", "nome": "Ramon", "linha": "M", "forca": 83, "idade": 24, "potencial": 84, "posicao": "MO", "tambem": ["MC", "MD", "ME", "SA"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Marcão", "linha": "M", "forca": 79, "idade": 24, "potencial": 80, "posicao": "VOL", "pe": "esquerdo"},
   {"clube": "Lazio", "nome": "Pancaro", "linha": "D", "forca": 82, "idade": 25, "potencial": 84, "posicao": "LD", "pe": "os dois"},
   {"clube": "Roma", "nome": "Chimenti", "linha": "G", "forca": 74, "idade": 26, "potencial": 79, "pe": "direito"},

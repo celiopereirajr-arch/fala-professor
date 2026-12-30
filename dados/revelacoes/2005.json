@@ -20,7 +20,7 @@
   {"clube": "Galatasaray", "nome": "Arda Turan", "linha": "M", "forca": 76, "idade": 18, "potencial": 90, "posicao": "ME", "tambem": ["MO", "MD", "MC"], "pe": "direito"},
   {"clube": "Celtic", "nome": "Nakamura", "linha": "M", "forca": 83, "idade": 27, "potencial": 84, "posicao": "MO", "tambem": ["PD", "SA"], "pe": "esquerdo", "pais": "Japão"},
   {"clube": "Fluminense", "nome": "Marcelo", "linha": "D", "forca": 74, "idade": 17, "potencial": 94, "posicao": "LE", "ala": true},
-  {"clube": "São Paulo", "nome": "Hernanes", "linha": "M", "forca": 74, "idade": 20, "potencial": 89, "posicao": "MC", "tambem": ["MO"], "pe": "direito"},
+  {"clube": "São Paulo", "nome": "Hernanes", "linha": "M", "forca": 74, "idade": 20, "potencial": 89, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "os dois"},
   {"clube": "Grêmio", "nome": "Lucas Leiva", "linha": "M", "forca": 74, "idade": 18, "potencial": 87, "posicao": "VOL", "tambem": ["ZAG", "MC"], "pe": "esquerdo"},
   {"clube": "Atlético-MG", "nome": "Diego Alves", "linha": "G", "forca": 75, "idade": 20, "potencial": 86, "pe": "esquerdo"},
   {"clube": "Middlesbrough", "nome": "Adam Johnson", "linha": "M", "forca": 73, "idade": 18, "potencial": 82, "posicao": "PD", "tambem": ["ME", "PE"], "pe": "esquerdo"},

@@ -37,7 +37,7 @@
   {"clube": "Parma", "nome": "Contini", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Parma", "nome": "Morfeo", "linha": "M", "forca": 80, "idade": 24, "potencial": 81, "posicao": "MO", "pe": "direito"},
   {"clube": "Parma", "nome": "Marchionni", "linha": "M", "forca": 73, "idade": 20, "potencial": 82, "posicao": "PD", "pe": "direito"},
-  {"clube": "São Paulo", "nome": "Fábio Simplício", "linha": "M", "forca": 74, "idade": 20, "potencial": 80, "posicao": "MC", "pe": "direito"},
+  {"clube": "São Paulo", "nome": "Fábio Simplício", "linha": "M", "forca": 74, "idade": 20, "potencial": 80, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito"},
   {"clube": "Parma", "nome": "Maccarone", "linha": "A", "forca": 72, "idade": 20, "potencial": 79, "posicao": "CA", "pe": "direito"},
   {"clube": "Fiorentina", "nome": "Maresca", "linha": "M", "forca": 73, "idade": 20, "potencial": 82, "posicao": "MC", "pe": "direito"},
   {"clube": "Roma", "nome": "Nakata", "linha": "M", "forca": 85, "idade": 23, "potencial": 85, "posicao": "MO", "pe": "direito", "pais": "Japão"},

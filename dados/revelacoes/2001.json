@@ -134,7 +134,7 @@
   {"clube": "River Plate", "nome": "Costanzo", "linha": "G", "forca": 72, "idade": 20, "potencial": 80},
   {"clube": "River Plate", "nome": "Federico Domínguez", "linha": "D", "forca": 75, "idade": 24, "potencial": 76, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "River Plate", "nome": "Lucho González", "linha": "M", "forca": 79, "idade": 20, "potencial": 88, "posicao": "MC", "pe": "direito"},
-  {"clube": "São Paulo", "nome": "Júlio Baptista", "linha": "M", "forca": 75, "idade": 19, "potencial": 86, "posicao": "MO", "tambem": ["SA", "CA"], "pe": "os dois"},
+  {"clube": "São Paulo", "nome": "Júlio Baptista", "linha": "M", "forca": 75, "idade": 19, "potencial": 86, "posicao": "MO", "tambem": ["VOL", "MC", "SA", "CA"], "pe": "os dois"},
   {"clube": "PSG", "nome": "Pochettino", "linha": "D", "forca": 81, "idade": 29, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Argentina"},
   {"clube": "Borussia Dortmund", "nome": "Rosický", "linha": "M", "forca": 81, "idade": 20, "potencial": 90, "posicao": "MO", "tambem": ["MD"], "pe": "os dois", "pais": "República Tcheca"},
   {"clube": "Borussia Dortmund", "nome": "Koller", "linha": "A", "forca": 85, "idade": 28, "potencial": 86, "posicao": "CA", "pe": "direito", "pais": "República Tcheca"},

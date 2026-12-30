@@ -81,7 +81,7 @@
   {"nome": "Newcastle", "cores": ["#111111", "#ffffff"], "lugares": 36000, "jogadores": [
    {"nome": "Hislop", "linha": "G", "forca": 82, "idade": 26, "pe": "direito", "pais": "Trinidad e Tobago"},
    {"nome": "Srníček", "linha": "G", "forca": 79, "idade": 27, "pais": "República Tcheca"},
-   {"nome": "Philippe Albert", "linha": "D", "forca": 84, "idade": 28, "posicao": "ZAG", "tambem": ["VOL"], "pais": "Bélgica"},
+   {"nome": "Philippe Albert", "linha": "D", "forca": 84, "idade": 28, "posicao": "ZAG", "tambem": ["VOL"], "pe": "esquerdo", "pais": "Bélgica"},
    {"nome": "Howey", "linha": "D", "forca": 79, "idade": 23, "posicao": "ZAG"},
    {"nome": "Darren Peacock", "linha": "D", "forca": 79, "idade": 27, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Barton", "linha": "D", "forca": 80, "idade": 26, "posicao": "LD", "pe": "direito"},

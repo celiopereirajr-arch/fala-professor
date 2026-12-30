@@ -34,7 +34,7 @@
    {"nome": "Legwinski", "linha": "M", "forca": 78, "idade": 21, "posicao": "MC", "pe": "direito"},
    {"nome": "Benarbia", "linha": "M", "forca": 81, "idade": 26, "posicao": "MO", "pe": "direito"},
    {"nome": "Viaud", "linha": "M", "forca": 77, "idade": 25, "posicao": "VOL", "pe": "os dois"},
-   {"nome": "Sonny Anderson", "linha": "A", "forca": 89, "idade": 24, "potencial": 91, "posicao": "CA", "tambem": ["SA"], "pais": "Brasil"},
+   {"nome": "Sonny Anderson", "linha": "A", "forca": 89, "idade": 24, "potencial": 91, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Ikpeba", "linha": "A", "forca": 83, "idade": 22, "posicao": "CA", "tambem": ["SA"], "pais": "Nigéria"},
    {"nome": "Henry", "linha": "A", "forca": 77, "idade": 17, "potencial": 96, "posicao": "CA", "tambem": ["MO", "PE", "SA"], "pe": "os dois"},
    {"nome": "Trezeguet", "linha": "A", "forca": 73, "idade": 17, "potencial": 92, "posicao": "CA", "tambem": ["SA"], "pe": "direito"}

@@ -70,7 +70,7 @@
    {"nome": "Otero", "linha": "D", "forca": 79, "idade": 26, "posicao": "LD", "tambem": ["ZAG", "LE"], "pais": "Uruguai"},
    {"nome": "Romero", "linha": "D", "forca": 78, "idade": 24, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Engonga", "linha": "D", "forca": 80, "idade": 29, "posicao": "ZAG", "tambem": ["VOL"]},
-   {"nome": "Mazinho", "linha": "M", "forca": 83, "idade": 29, "posicao": "VOL", "tambem": ["LD"], "ala": true, "pais": "Brasil"},
+   {"nome": "Mazinho", "linha": "M", "forca": 83, "idade": 29, "posicao": "VOL", "tambem": ["LD"], "ala": true, "pe": "direito", "pais": "Brasil"},
    {"nome": "Fernando Gómez", "linha": "M", "forca": 85, "idade": 29, "posicao": "MO", "tambem": ["MC"]},
    {"nome": "Mendieta", "linha": "M", "forca": 78, "idade": 21, "potencial": 91, "posicao": "MC", "tambem": ["LD", "MD"], "pe": "direito"},
    {"nome": "Poyatos", "linha": "M", "forca": 77, "idade": 29, "posicao": "MO"},
@@ -78,7 +78,7 @@
    {"nome": "José Ignacio", "linha": "M", "forca": 77, "idade": 21, "posicao": "VOL", "pe": "direito"},
    {"nome": "Mijatović", "linha": "A", "forca": 91, "idade": 26, "posicao": "SA", "tambem": ["CA"], "pe": "esquerdo", "pais": "Montenegro"},
    {"nome": "Gálvez", "linha": "A", "forca": 80, "idade": 21, "posicao": "CA"},
-   {"nome": "Viola", "linha": "A", "forca": 77, "idade": 26, "posicao": "CA", "tambem": ["MO", "ME", "PE", "SA"], "pais": "Brasil"}
+   {"nome": "Viola", "linha": "A", "forca": 77, "idade": 26, "posicao": "CA", "tambem": ["MO", "ME", "PE", "SA"], "pe": "esquerdo", "pais": "Brasil"}
   ]},
   {"nome": "Sevilla", "cores": ["#ffffff", "#d2122e"], "lugares": 70000, "jogadores": [
    {"nome": "Unzué", "linha": "G", "forca": 81, "idade": 28},

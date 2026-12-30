@@ -18,7 +18,7 @@
    {"nome": "Caniggia", "linha": "A", "forca": 88, "idade": 28, "posicao": "PD", "tambem": ["PE", "SA", "CA"], "pe": "direito"},
    {"nome": "Scotto", "linha": "A", "forca": 76, "idade": 26, "posicao": "CA"},
    {"nome": "Tchami", "linha": "A", "forca": 77, "idade": 24, "posicao": "CA", "pais": "Camarões"},
-   {"nome": "Sergio Martínez", "linha": "A", "forca": 81, "idade": 26, "posicao": "CA", "tambem": ["SA"], "pais": "Uruguai"}
+   {"nome": "Sergio Martínez", "linha": "A", "forca": 81, "idade": 26, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Uruguai"}
   ]},
   {"nome": "River Plate", "cores": ["#ffffff", "#d71920"], "lugares": 65000, "jogadores": [
    {"nome": "Burgos", "linha": "G", "forca": 81, "idade": 26},

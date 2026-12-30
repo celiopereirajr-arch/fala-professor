@@ -1,0 +1,57 @@
+# Fala, Professor! 95
+
+Jogo de manager de futebol: 60 clubes, seis divisões e uma prancheta. Começa em 1995/96 e os jogadores vão surgindo até 2026/27.
+
+**Jogar:** https://falaprofessor.vercel.app
+
+Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou jogadores.
+
+## O que há em cada pasta
+
+| Pasta | O que tem |
+|---|---|
+| `dados/clubes/` | Um ficheiro por país: os clubes e quem jogava neles em 1995. |
+| `dados/revelacoes/` | Um ficheiro por ano, de 1996 a 2026: quem aparece e em que clube. |
+| `dados/paises.json` | Os países, pela ordem em que as bandeiras estão na imagem. |
+| `dados/esquemas.json` | Posições, esquemas e quanto cada posição rende noutra. |
+| `dados/ideias.json` | Os cartões do caderno do treinador. |
+| `dados/epocas.json` | O que muda no futebol em cada ano: notas táticas e notícias. |
+| `dados/treinos.json`, `dados/listas.json` | Treinos da semana; quem foi líbero e que goleiro aparece nos pênaltis. |
+| `dados/jogo.json` | O número da versão. |
+| `fonte/` | O jogo: a página, o estilo e, em `fonte/jogo/`, uma parte por assunto, montadas por ordem de número. |
+| `arte/` | Todos os desenhos. |
+| `ferramentas/montar.mjs` | Confere os dados e monta o site. |
+
+## Corrigir um jogador
+
+1. Abra o ficheiro do país (`dados/clubes/brasil.json`) ou do ano em que ele aparece (`dados/revelacoes/2009.json`).
+2. Mude o que está errado e grave (Commit) no ramo `main`.
+3. O site atualiza sozinho em cerca de um minuto. Se houver um erro de escrita, a montagem para, explica onde está, e o site fica na versão anterior.
+
+```json
+{"nome": "Cafu", "linha": "D", "forca": 88, "idade": 25, "potencial": 93, "posicao": "LD", "tambem": ["MD"], "ala": true, "pe": "direito"}
+```
+
+| Campo | O que é |
+|---|---|
+| `linha` | `G` goleiro, `D` defesa, `M` meio, `A` ataque |
+| `forca`, `potencial` | De 40 a 99. O potencial pode faltar |
+| `idade` | A idade no ano do ficheiro |
+| `posicao` | `ZAG` `LE` `LD` `VOL` `MC` `MO` `ME` `MD` `PE` `PD` `SA` `CA`. Goleiro não leva |
+| `tambem` | Outras posições em que jogou a sério |
+| `ala` | `true` se foi ala |
+| `pe` | `direito`, `esquerdo` ou `os dois`. Se não se sabe, o campo não aparece |
+| `pais` | Só quando não é o país do clube |
+| `clube` | Só nas revelações: o clube onde aparece |
+
+**O que muda numa carreira já começada:** posição, pé e país valem logo. Força, idade e jogadores novos de 1995 só valem em carreiras novas, porque cada carreira guarda o seu próprio elenco. As revelações de um ano entram em qualquer carreira que ainda não chegou lá.
+
+**Não mude a ordem dos clubes:** as carreiras guardadas dependem dela.
+
+## Montar no computador
+
+`node ferramentas/montar.mjs` cria `publico/` (o site) e `claude/` (a página do Claude). Só precisa do Node.
+
+## Fontes
+
+Transfermarkt (compilado por salimt), bases de FIFA/EA FC, Championship Manager 97/98, Wikidata e imprensa da época. Bandeiras: flag-icons (licença MIT).

@@ -2,6 +2,7 @@
 // Se algum dado estiver errado, para aqui com uma explicação, e o site fica na versão anterior.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 const R=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..')+'/',erros=[],mal=t=>erros.push(t);
 const txt=f=>fs.readFileSync(R+f,'utf8');
 const le=f=>{const t=txt('dados/'+f);try{return JSON.parse(t)}catch(e){const p=/position (\d+)/.exec(e.message),l=p?t.slice(0,+p[1]).split('\n').length:null;console.error(`ERRO em dados/${f}${l?', perto da linha '+l:''}: falta ou sobra uma vírgula, aspa ou chaveta.\n${e.message}`);process.exit(1)}};
@@ -67,5 +68,12 @@ const dados=[`const BASE=${bl(BASE)}`,`NOVOS=${bl(NOVOS)}`,`POS=${bl(POS)}`,`NAC
   `BAND=${j(uri('bandeiras.webp'))}`,`PENS70=${j(pasta('penaltis/ate-1997'))}`,`PENS98=${j(pasta('penaltis/desde-1998'))}`,`PENS70B=${j(pasta('goleiros/ate-1997-b'))}`,`PENS98B=${j(pasta('goleiros/desde-1998-b'))}`,`PENS98C=${j(pasta('goleiros/desde-1998-c'))}`,`ARB=${j(pasta('arbitros'))}`,`BANDS=${j(pasta('bandeirinhas'))}`,`VERM=${j(pasta('cartoes'))}`,`VERMT=${j(JSON.parse(txt('arte/cartoes/medidas.json')))}`].join(',\n')+';\n';
 const jogo=fs.readdirSync(R+'fonte/jogo').filter(f=>f.endsWith('.js')).sort().map(f=>txt('fonte/jogo/'+f)).join(''),troca=(t,o)=>t.replace(/@@([\w./-]+)@@/g,(m,k)=>o[k]??(k.startsWith('arte/')?txt(k).trim():(()=>{throw Error('Marca desconhecida: '+m)})()));
 const versao=le('jogo.json').versao,html=troca(txt('fonte/pagina.html'),{estilo:txt('fonte/estilo.css'),jogo:troca(jogo,{versao})});
-fs.mkdirSync(R+'publico',{recursive:true});fs.writeFileSync(R+'publico/index.html',html);fs.writeFileSync(R+'publico/dados.js',dados);
+// publico/ é o site; claude/ é a mesma coisa para a página do Claude (sem ícones nem ficheiros à parte)
+const O=R+'publico/',C=R+'claude/',nome=`dados.${crypto.createHash('sha1').update(dados).digest('hex').slice(0,8)}.js`,SITE='https://falaprofessor.vercel.app/',desc='Jogo de manager de futebol: 60 clubes, seis divisões e uma prancheta, de 1995 a hoje.';
+for(const d of[O,C]){fs.rmSync(d,{recursive:true,force:true});fs.mkdirSync(d)}
+fs.writeFileSync(C+'index.html',html);fs.writeFileSync(C+'dados.js',dados);
+fs.writeFileSync(O+nome,dados);for(const f of fs.readdirSync(R+'arte/site'))fs.copyFileSync(R+'arte/site/'+f,O+f);
+fs.writeFileSync(O+'versao.json',j({v:versao}));
+fs.writeFileSync(O+'manifest.webmanifest',j({name:'Fala, Professor! 95',short_name:'Fala, Professor!',lang:'pt-BR',start_url:'/',display:'standalone',background_color:'#f6efdc',theme_color:'#0b6b3a',icons:[192,512].map(n=>({src:`icone-${n}.png`,sizes:`${n}x${n}`,type:'image/png',purpose:'any'}))}));
+fs.writeFileSync(O+'index.html',html.replace('src="dados.js"',`src="${nome}"`).replace('<style>',`<meta name="description" content="${desc}"><meta name="theme-color" content="#0b6b3a"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><meta property="og:type" content="website"><meta property="og:title" content="Fala, Professor! 95"><meta property="og:description" content="${desc}"><meta property="og:url" content="${SITE}"><meta property="og:image" content="${SITE}partilha.jpg"><meta name="twitter:card" content="summary_large_image">\n<style>`));
 console.log(`Fala, Professor! ${versao}: ${clubes.length} clubes, ${J.filter(p=>p.ano===1995).length} jogadores em 1995 e ${NOVOS.length} revelações de ${anos[0]} a ${anos.at(-1)}. ${J.filter(p=>p.pe).length} com pé conhecido.`);

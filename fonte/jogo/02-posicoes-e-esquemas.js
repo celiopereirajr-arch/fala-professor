@@ -4,6 +4,11 @@ const NTR=()=>S.y>=2020?5:3;
 const POSM=new Map();POS.forEach(l=>{const[k,v]=l.split('|');v.split(',').forEach(n=>POSM.set(n+'|'+k[0],k.slice(1)))});
 // Função de origem, outras funções reais e se fez a ala. Sem dado, fica só a linha. O ano de nascimento separa homónimos
 const cod=p=>p.o==='G'?'':p.k??POSM.get(p.n+((S?.y||0)-p.a)+'|'+p.o)??POSM.get(p.n+'|'+p.o)??'',sr=p=>{const k=cod(p)[0];return SUB[k]?k:''},faz=(p,k)=>cod(p).slice(1).includes(k),ala=p=>cod(p).endsWith('+');
+// Pé de cada jogador: D direito, E esquerdo, A os dois, vazio quando não se sabe
+const PEM=new Map();PEP.forEach(l=>{const[k,v]=l.split('|');v.split(',').forEach(n=>PEM.set(n,k==='-'?'':k))});
+const pe=p=>p.pe??PEM.get(p.n+' '+p.o+((S?.y||0)-p.a))??PEM.get(p.n+' '+p.o)??'',peT=p=>({D:', destro',E:', canhoto',A:', ambidestro'})[pe(p)]||'';
+// Improvisado num lado do campo: o pé certo ajuda um pouco, o errado atrapalha quem tem de cruzar. Nunca chega para mudar de categoria para baixo
+const comPe=(p,k,v)=>{const q=pe(p);if(!v||v>=1||!q||q==='A'||!'elpEdrqF'.includes(k)||faz(p,k))return v;if('elpE'.includes(k)===(q==='E'))return Math.min(.99,v+.01);if('pq'.includes(k))return v;return Math.max(v-.015,...[.95,.92].filter(t=>v>=t).slice(0,1))};
 const ps=p=>sr(p)?SUB[sr(p)][0]:p.o,so=p=>sr(p)?ORD.indexOf(sr(p)):99,papel=k=>k?SUB[k][0]:'';
 const outL=p=>{const s=sr(p);if(!s)return[];const l=[...cod(p).slice(1)].filter(k=>SUB[k]);[...SO].forEach(k=>{if(k!==s&&APT[k][s]>=.99&&!l.includes(k))l.push(k)});return l},outras=p=>{const l=outL(p);return l.length?`<i class="alt" aria-label="Também joga de ${l.map(papel).join(', ')}">${l.map(k=>`<s>${papel(k)}</s>`).join('')}</i>`:''},nomeP=(p,b)=>`<b class="bx"><span>${b?flag(p):''}${esc(full(p))}</span>${outras(p)}</b>`;
 const esqL=()=>Object.keys(ESQ).filter(k=>ESQ[k][0]<=S.y);
@@ -16,7 +21,7 @@ function lay(f,sl){const c=o=>sl.filter(x=>x===o).length,[d,m,a]=['D','M','A'].m
  const fila=(l,t,py)=>[...l].forEach((k,i)=>{const n=l.length,s='EelpFdrq'.indexOf(k);let x=(i+1)/(n+1)*112-6,yy=py;if(s>=0&&(n<4||'EF'.includes(k)))x=s<4?13:87;else if(l[0]==='E'&&n===5)x=[0,31,50,69][i];if(s>=0)yy+={E:t==='D'?-9:7,F:t==='D'?-9:7,e:-3,d:-3,p:t==='A'?3:0,q:t==='A'?3:0}[k]||0;o.push({k,x,y:yy,n})});
  fila(e[1],'D',73);rows.forEach((l,i)=>fila(l,'M',ys[i]));fila(e[3],'A',14);return o}
 const serve=(p,o)=>p.o===o||(o==='D'||o==='M')&&ala(p);
-function apto(p,o,k){const s=sr(p);if(o==='G'||p.o==='G')return p.o===o?1:.45;if(o==='D'&&S?.lb===p.id&&libG(p)===2)return 1;if(!k||!s)return serve(p,o)?1:.9;const v=Math.max(APT[k][s]||0,faz(p,k)?.97:0);if((k==='E'||k==='F'||o==='M'&&'lr'.includes(k))&&ala(p))return Math.max(v,'elp'.includes(s)==='El'.includes(k)?1:.97);return v||(p.o===o?.94:.9)}
+function apto(p,o,k){const s=sr(p);if(o==='G'||p.o==='G')return p.o===o?1:.45;if(o==='D'&&S?.lb===p.id&&libG(p)===2)return 1;if(!k||!s)return serve(p,o)?1:.9;const v=Math.max(APT[k][s]||0,faz(p,k)?.97:0);if((k==='E'||k==='F'||o==='M'&&'lr'.includes(k))&&ala(p))return Math.max(v,'elp'.includes(s)==='El'.includes(k)?1:.97);return comPe(p,k,v)||(p.o===o?.94:.9)}
 const cabe=(p,o,k)=>k&&sr(p)?apto(p,o,k)>=.92:serve(p,o),srv=(p,o,k)=>k&&sr(p)?apto(p,o,k)>=.95:serve(p,o);
 const tambem=p=>{const s=sr(p);if(!s)return'';const l=[...SO,'E','F'].filter(k=>k!==s&&(outL(p).includes(k)||'EF'.includes(k)&&apto(p,'M',k)===1)).map(papel);return l.length?` Também rende de ${l.join(', ').replace(/, ([^,]*)$/,' e $1')}.`:''};
 // Atribuição ótima: cada lugar a um jogador, com a maior soma possível

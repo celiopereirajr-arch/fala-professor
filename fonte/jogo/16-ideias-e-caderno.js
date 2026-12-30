@@ -15,7 +15,7 @@ function ideias(s,C,t){const y=S.y,o={},n=k=>C.filter(q=>q.o===k).length,dD=n('D
  if(MODA().filter(f=>f===s.f).length>1&&fora.length===10&&fora.every(q=>q.q>=.95)&&(S.coh??50)>=72)o.moda=null;
  const al=C.filter(q=>q.o==='M'&&!cen(q)&&'ed'.includes(L(q.p)));if(dD===3&&al.length>=2)o.alas=null;
  if(dA===1&&dM>=5)o.so1=null;
- const tr=C.find(q=>(q.o==='A'||q.o==='M')&&(q.x<32&&'qr'.includes(L(q.p))||q.x>68&&'pl'.includes(L(q.p))));if(tr)o.trocado=tr.i;
+ const tr=C.find(q=>{const e=q.x<32,f=pe(q.p);if(!(e||q.x>68)||q.o!=='A'&&q.o!=='M')return false;const ori=(e?'qr':'pl').includes(L(q.p));return f?f===(e?'D':'E')&&(ori||q.o==='A'||'pq'.includes(q.k||'-')):ori});if(tr)o.trocado=tr.i;
  const as=C.filter(q=>q.o==='A').sort((a,b)=>Math.abs(a.x-50)-Math.abs(b.x-50)),cf=as.slice(0,2-dA%2).find(q=>q.p.o==='M');if(cf)o.falso9=cf.i;
  const rg=C.find(q=>q.k==='v'&&'colr'.includes(L(q.p)));if(rg&&dD>=3)o.regista=rg.i;
  const mz=C.find(q=>q.o==='D'&&q.p.o==='M'&&(q.k?q.k==='z':cen(q)));if(mz&&s.sty>=0)o.constroi=mz.i;

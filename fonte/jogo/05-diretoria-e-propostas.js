@@ -35,9 +35,23 @@ function boardroom(res,home,opp,pos){const e=1/(1+Math.pow(10,-(power(S.me)-powe
  S.off=S.off.filter(o=>{o.left--;if(o.left>0&&R()>(res<0?.22:.05))return true;S.log.unshift(`${S.t[o.id].n} desistiu de esperar por você`);return false});
  const form=S.res.reduce((a,b)=>a+b,0)/6,p=well()?clamp(.12+Math.max(0,form)*.25+Math.max(0,g-pos)*.03+(S.rep-30)*.0014,.05,.5):.06;
  if(S.r>2&&S.r<18&&S.off.length<3&&R()<p){const n=R()<.13?2:1;suitors(n,false).forEach(t=>{S.off.push(offerOf(t,ri(1,4)));S.log.unshift(`${t.n} quer contratar você`);G.nw=true})}
- // demissão: primeiro o aviso, depois o risco cresce
- const deb=S.cash<-2e6?(-S.cash-2e6)/8e6:0,ten=(S.r>=8&&(S.fh?.length??0)>=8&&!vivo()?Math.pow(Math.max(0,34-S.conf)/34,1.5)*.5/S.board.p:0)+deb*deb*.6; // por resultado, só depois de 8 rodadas na temporada e 8 jogos no clube
- if(S.warn&&ten>0){if(R()<ten||S.cash<-12e6)sack(S.cash<-2e6&&deb>.3?'As contas saíram do controle e a diretoria não quis esperar mais.':pick(['A diretoria se reuniu depois do jogo e decidiu mudar.','A pressão da arquibancada falou mais alto.','O presidente ligou de manhã. Foi uma conversa curta.']));else if(R()<.1&&S.cash>-2e6){S.conf+=9;S.log.unshift('O presidente veio a público: você fica no cargo')}}
- else if(!S.warn&&(ten>0||S.conf<34)){S.warn=1;S.log.unshift(deb?'A diretoria avisa: a dívida precisa cair já':pick(['A diretoria pediu uma reação imediata',...(vivo()?[]:['Os jornais dizem que o seu cargo está em risco']),'A torcida vaiou o time e a diretoria ouviu']))}
- if(S.conf>48&&S.cash>-1e6)S.warn=0}
-function sack(x){S.rep=clamp(S.rep-ri(4,9),3,99);S.off=[];const n=clamp(Math.round(.6+S.rep/30+R()*1.8),1,4);S.sack={h:'Você foi demitido do '+me().n,x,l:suitors(n,true).map(t=>offerOf(t,1))}}
+ // demissão: cobrança (1), cargo em risco (2) e só na rodada seguinte ao aviso de risco ela pode acontecer
+ const {deb,ten}=tensao();
+ if(S.warn>=2&&ten>0){if(R()<ten||S.cash<-12e6)sack(S.cash<-2e6&&deb>.3?'As contas saíram do controle e a diretoria não quis esperar mais.':pick(['A diretoria se reuniu depois do jogo e decidiu mudar.','A pressão da arquibancada falou mais alto.','O presidente ligou de manhã. Foi uma conversa curta.']));else if(R()<.1&&S.cash>-2e6){S.conf+=9;S.log.unshift('O presidente veio a público: você fica no cargo')}}
+ else if(ten>0){S.warn=2;S.avr=2;S.log.unshift(deb?'A diretoria avisa: a dívida precisa cair já':'Seu cargo está em risco')}
+ else if(!S.warn&&S.conf<34){S.warn=1;S.avr=1;S.log.unshift('A diretoria pediu uma reação imediata')}
+ else if(S.warn>=2)S.warn=1;
+ if(S.conf>48&&S.cash>-1e6){S.warn=0;delete S.avr}
+ if(S.r>=18)delete S.avr}
+// Por resultado, só depois de 8 rodadas na temporada e 8 jogos no clube, e com o time longe na tabela. Dívida pesa sempre
+const novato=()=>S.r<8||(S.fh?.length??0)<8;
+function tensao(){const deb=S.cash<-2e6?(-S.cash-2e6)/8e6:0;return{deb,ten:(!novato()&&!vivo()?Math.pow(Math.max(0,34-S.conf)/34,1.5)*.5/S.board.p:0)+deb*deb*.6}}
+const emRisco=()=>S.warn>=2&&!S.sack&&S.r<18&&tensao().ten>0;
+const placaR='<svg viewBox="0 0 48 44" aria-hidden="true"><path d="M24 3 46 41H2z" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M24 15v13" stroke="var(--rf)" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="35" r="2.8" fill="var(--rf)"/></svg>';
+function popRisco(n){delete S.avr;save();const l=table(me().d0),p=l.indexOf(me())+1,k=Math.max(2,goal()),f=l[k-1].pt-me().pt,{deb}=tensao(),pts=q=>q+(q===1?' ponto':' pontos'),grave=n>1,t=[];
+ if(grave){if(deb)t.push(`O caixa está em <b>${money(S.cash)}</b>. Abaixo de $ 2 mi negativos, a diretoria pode demitir em qualquer rodada, mesmo com vitórias. Venda alguém ou corte a folha.`);
+  if(!novato()&&!vivo())t.push(`O time é o <b>${p}º</b>, a <b>${pts(f)}</b> do ${k}º lugar, e a diretoria perdeu a paciência.`,`Para sair do risco, chegue a 4 pontos do ${k}º lugar.`);
+  t.push('<b>A demissão pode vir já na próxima rodada.</b>')}
+ else{t.push('Os resultados não agradaram e a diretoria quer ver o time reagir.');t.push(novato()?'Por enquanto ela vai esperar. Depois de 8 rodadas e 8 jogos seus no clube, a paciência acaba.':`O cargo está seguro enquanto o time ficar a até 4 pontos do ${k}º lugar.`)}
+ const d=document.createElement('div');d.className='bv';d.innerHTML=`<div role="alertdialog" aria-modal="true" aria-labelledby="rkt" aria-describedby="rkx" class="rsc${grave?' grv':''}"><div class="rsh">${placaR}<h2 id="rkt">${grave?'Seu cargo está em risco':'A diretoria quer reação'}</h2></div><div id="rkx">${t.map(x=>`<p>${x}</p>`).join('')}</div><button class="p" data-a="fechaaj">Entendi</button>${rever('Clube','Finanças')}</div>`;document.body.append(d);d.querySelector('button').focus({preventScroll:true})}
+function sack(x){delete S.avr;S.rep=clamp(S.rep-ri(4,9),3,99);S.off=[];const n=clamp(Math.round(.6+S.rep/30+R()*1.8),1,4);S.sack={h:'Você foi demitido do '+me().n,x,l:suitors(n,true).map(t=>offerOf(t,1))}}

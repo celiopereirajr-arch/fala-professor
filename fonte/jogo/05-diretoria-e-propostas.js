@@ -34,8 +34,8 @@ function boardroom(res,home,opp,pos){const e=1/(1+Math.pow(10,-(power(S.me)-powe
  const form=S.res.reduce((a,b)=>a+b,0)/6,p=well()?clamp(.12+Math.max(0,form)*.25+Math.max(0,g-pos)*.03+(S.rep-30)*.0014,.05,.5):.06;
  if(S.r>2&&S.r<18&&S.off.length<3&&R()<p){const n=R()<.13?2:1;suitors(n,false).forEach(t=>{S.off.push(offerOf(t,ri(1,4)));S.log.unshift(`${t.n} quer contratar você`);G.nw=true})}
  // demissão: primeiro o aviso, depois o risco cresce
- const deb=S.cash<-2e6?(-S.cash-2e6)/8e6:0,ten=Math.pow(Math.max(0,34-S.conf)/34,1.5)*.5/S.board.p+deb*deb*.6;
+ const deb=S.cash<-2e6?(-S.cash-2e6)/8e6:0,ten=(S.r>=8&&(S.fh?.length??0)>=8?Math.pow(Math.max(0,34-S.conf)/34,1.5)*.5/S.board.p:0)+deb*deb*.6; // por resultado, só depois de 8 rodadas na temporada e 8 jogos no clube
  if(S.warn&&ten>0){if(R()<ten||S.cash<-12e6)sack(S.cash<-2e6&&deb>.3?'As contas saíram do controle e a diretoria não quis esperar mais.':pick(['A diretoria se reuniu depois do jogo e decidiu mudar.','A pressão da arquibancada falou mais alto.','O presidente ligou de manhã. Foi uma conversa curta.']));else if(R()<.1&&S.cash>-2e6){S.conf+=9;S.log.unshift('O presidente veio a público: você fica no cargo')}}
- else if(ten>0){S.warn=1;S.log.unshift(deb?'A diretoria avisa: a dívida precisa cair já':pick(['A diretoria pediu uma reação imediata','Os jornais dizem que o seu cargo está em risco','A torcida vaiou o time e a diretoria ouviu']))}
+ else if(!S.warn&&(ten>0||S.conf<34)){S.warn=1;S.log.unshift(deb?'A diretoria avisa: a dívida precisa cair já':pick(['A diretoria pediu uma reação imediata','Os jornais dizem que o seu cargo está em risco','A torcida vaiou o time e a diretoria ouviu']))}
  if(S.conf>48&&S.cash>-1e6)S.warn=0}
 function sack(x){S.rep=clamp(S.rep-ri(4,9),3,99);S.off=[];const n=clamp(Math.round(.6+S.rep/30+R()*1.8),1,4);S.sack={h:'Você foi demitido do '+me().n,x,l:suitors(n,true).map(t=>offerOf(t,1))}}

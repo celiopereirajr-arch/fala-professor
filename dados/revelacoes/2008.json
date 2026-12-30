@@ -43,7 +43,7 @@
   {"clube": "Botafogo", "nome": "Wellington Paulista", "linha": "A", "forca": 78, "idade": 24, "potencial": 79, "posicao": "CA", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Guilherme Gusmão", "linha": "A", "forca": 77, "idade": 19, "potencial": 82, "posicao": "CA"},
   {"clube": "Fluminense", "nome": "Tartá", "linha": "M", "forca": 73, "idade": 19, "potencial": 78, "posicao": "ME", "pe": "esquerdo"},
-  {"clube": "Internacional", "nome": "Giuliano", "linha": "M", "forca": 75, "idade": 18, "potencial": 85, "posicao": "MO", "pe": "direito"},
+  {"clube": "Internacional", "nome": "Giuliano", "linha": "M", "forca": 75, "idade": 18, "potencial": 85, "posicao": "MO", "tambem": ["MC", "PD"], "pe": "direito"},
   {"clube": "Internacional", "nome": "Sandro Raniere", "linha": "M", "forca": 76, "idade": 19, "potencial": 84, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Corinthians", "nome": "Dentinho", "linha": "A", "forca": 76, "idade": 19, "potencial": 81, "posicao": "CA", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Keirrison", "linha": "A", "forca": 78, "idade": 19, "potencial": 81, "posicao": "CA", "pe": "direito"},

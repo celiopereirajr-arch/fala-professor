@@ -20,7 +20,7 @@
   {"clube": "Atlético-MG", "nome": "André Luiz", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "LE", "pe": "direito"},
   {"clube": "Atlético-MG", "nome": "Adriano Duarte", "linha": "D", "forca": 72, "idade": 20, "potencial": 75, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Luciano Ratinho", "linha": "M", "forca": 72, "idade": 20, "potencial": 76, "posicao": "MO", "pe": "direito"},
-  {"clube": "Internacional", "nome": "Bolívar", "linha": "D", "forca": 74, "idade": 20, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "Internacional", "nome": "Bolívar", "linha": "D", "forca": 74, "idade": 20, "potencial": 83, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
   {"clube": "Internacional", "nome": "Gavilán", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito", "pais": "Paraguai"},
   {"clube": "Milan", "nome": "Brocchi", "linha": "M", "forca": 76, "idade": 24, "potencial": 77, "posicao": "VOL", "pe": "direito"},
   {"clube": "Juventus", "nome": "Camoranesi", "linha": "M", "forca": 86, "idade": 24, "potencial": 87, "posicao": "MD", "tambem": ["SA"], "pe": "direito"},

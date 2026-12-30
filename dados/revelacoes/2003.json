@@ -24,7 +24,7 @@
   {"clube": "Grêmio", "nome": "Bilica", "linha": "D", "forca": 75, "idade": 24, "potencial": 76, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Felipe Melo", "linha": "M", "forca": 78, "idade": 20, "potencial": 87, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Internacional", "nome": "Chiquinho", "linha": "D", "forca": 72, "idade": 20, "potencial": 79, "posicao": "LE", "pe": "esquerdo"},
-  {"clube": "Internacional", "nome": "Edinho", "linha": "M", "forca": 72, "idade": 20, "potencial": 81, "posicao": "VOL", "pe": "direito"},
+  {"clube": "Internacional", "nome": "Edinho", "linha": "M", "forca": 72, "idade": 20, "potencial": 81, "posicao": "VOL", "tambem": ["ZAG"], "pe": "direito"},
   {"clube": "Internacional", "nome": "Cleiton Xavier", "linha": "M", "forca": 73, "idade": 20, "potencial": 82, "posicao": "MD", "pe": "os dois"},
   {"clube": "Internacional", "nome": "Fernando Miguel", "linha": "M", "forca": 73, "idade": 24, "potencial": 74, "posicao": "MO", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Léo Moura", "linha": "D", "forca": 78, "idade": 24, "potencial": 79, "posicao": "LD", "pe": "direito"},

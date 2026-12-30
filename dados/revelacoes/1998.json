@@ -43,7 +43,7 @@
   {"clube": "Internacional", "nome": "Lúcio", "linha": "D", "forca": 79, "idade": 20, "potencial": 88, "posicao": "LE", "pe": "direito"},
   {"clube": "Monaco", "nome": "Sagnol", "linha": "D", "forca": 84, "idade": 21, "potencial": 84, "posicao": "LD", "pe": "direito"},
   {"clube": "Bayern", "nome": "Salihamidžić", "linha": "D", "forca": 82, "idade": 21, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "Bósnia"},
-  {"clube": "Leverkusen", "nome": "Schneider", "linha": "M", "forca": 85, "idade": 24, "potencial": 86, "posicao": "MD", "tambem": ["SA"], "pe": "direito"},
+  {"clube": "Leverkusen", "nome": "Schneider", "linha": "M", "forca": 85, "idade": 24, "potencial": 86, "posicao": "MD", "tambem": ["MO", "ME"], "pe": "direito"},
   {"clube": "Barcelona", "nome": "Xavi", "linha": "M", "forca": 76, "idade": 18, "potencial": 96, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
   {"clube": "Grêmio", "nome": "Ronaldinho", "linha": "A", "forca": 78, "idade": 18, "potencial": 97, "posicao": "PE", "tambem": ["MO", "SA"], "pe": "direito"},
   {"clube": "Real Madrid", "nome": "Eto'o", "linha": "A", "forca": 73, "idade": 17, "potencial": 95, "posicao": "CA", "pe": "direito", "pais": "Camarões"},

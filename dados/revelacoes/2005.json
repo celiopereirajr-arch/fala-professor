@@ -34,7 +34,7 @@
   {"clube": "Lazio", "nome": "Behrami", "linha": "M", "forca": 79, "idade": 20, "potencial": 84, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Suíça"},
   {"clube": "Roma", "nome": "Okaka", "linha": "A", "forca": 73, "idade": 16, "potencial": 80, "posicao": "CA", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Jonathan", "linha": "D", "forca": 74, "idade": 19, "potencial": 82, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
-  {"clube": "Internacional", "nome": "Rentería", "linha": "A", "forca": 76, "idade": 20, "potencial": 81, "posicao": "CA", "pe": "esquerdo", "pais": "Colômbia"},
+  {"clube": "Internacional", "nome": "Rentería", "linha": "A", "forca": 76, "idade": 20, "potencial": 81, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Colômbia"},
   {"clube": "Palmeiras", "nome": "Marcinho", "linha": "M", "forca": 79, "idade": 24, "potencial": 81, "posicao": "MO", "pe": "direito"},
   {"clube": "Corinthians", "nome": "Marcelo Mattos", "linha": "M", "forca": 78, "idade": 21, "potencial": 82, "posicao": "VOL", "pe": "direito"}
  ]

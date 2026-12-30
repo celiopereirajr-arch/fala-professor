@@ -231,7 +231,7 @@
    {"nome": "Leandro Machado", "linha": "A", "forca": 79, "idade": 19, "potencial": 84, "posicao": "CA", "pe": "direito"},
    {"nome": "Mazinho Loyola", "linha": "A", "forca": 76, "idade": 27, "posicao": "PD", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Nando", "linha": "A", "forca": 74, "idade": 26, "posicao": "CA"},
-   {"nome": "Christian", "linha": "A", "forca": 74, "idade": 20, "potencial": 86, "posicao": "CA", "tambem": ["PD", "SA"], "pe": "esquerdo"}
+   {"nome": "Christian", "linha": "A", "forca": 74, "idade": 20, "potencial": 86, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo"}
   ]}
  ]
 }

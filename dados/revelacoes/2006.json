@@ -21,7 +21,7 @@
   {"clube": "Sporting", "nome": "Rui Patrício", "linha": "G", "forca": 74, "idade": 18, "potencial": 89, "pe": "direito"},
   {"clube": "Sporting", "nome": "Miguel Veloso", "linha": "M", "forca": 78, "idade": 20, "potencial": 85, "posicao": "VOL", "tambem": ["MC"], "ala": true, "pe": "esquerdo"},
   {"clube": "Boca Juniors", "nome": "Banega", "linha": "M", "forca": 77, "idade": 18, "potencial": 88, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito"},
-  {"clube": "Internacional", "nome": "Alexandre Pato", "linha": "A", "forca": 77, "idade": 17, "potencial": 91, "posicao": "CA", "tambem": ["MO", "PE"], "pe": "direito"},
+  {"clube": "Internacional", "nome": "Alexandre Pato", "linha": "A", "forca": 77, "idade": 17, "potencial": 91, "posicao": "CA", "tambem": ["SA", "PE"], "pe": "direito"},
   {"clube": "Corinthians", "nome": "Willian", "linha": "M", "forca": 74, "idade": 18, "potencial": 88, "posicao": "PD", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Flamengo", "nome": "Renato Augusto", "linha": "M", "forca": 76, "idade": 18, "potencial": 86, "posicao": "MC", "tambem": ["VOL", "MO", "ME"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Thiago Silva", "linha": "D", "forca": 79, "idade": 21, "potencial": 95, "posicao": "ZAG", "pe": "direito"},

@@ -1,8 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "",
-  "buildCommand": "node ferramentas/montar.mjs",
+  "installCommand": "npm ci --omit=dev --no-audit --no-fund",
+  "buildCommand": "node ferramentas/montar.mjs && node ferramentas/sugestoes.mjs",
   "outputDirectory": "publico",
+  "functions": {"api/sugestao.mjs": {"maxDuration": 10}},
   "headers": [{"source": "/dados.(.*).js", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]}]
 }

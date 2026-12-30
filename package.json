@@ -1,0 +1,10 @@
+{
+  "name": "fala-professor",
+  "private": true,
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  },
+  "overrides": {
+    "zod": "^4.6.6"
+  }
+}

@@ -9,7 +9,7 @@
    {"nome": "Jorge Costa", "linha": "D", "forca": 82, "idade": 23, "potencial": 87, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
    {"nome": "Secretário", "linha": "D", "forca": 79, "idade": 25, "posicao": "LD", "pe": "direito"},
    {"nome": "Rui Jorge", "linha": "D", "forca": 78, "idade": 22, "posicao": "LE", "tambem": ["ZAG"], "pe": "direito"},
-   {"nome": "José Carlos", "linha": "D", "forca": 80, "idade": 28, "posicao": "ZAG"},
+   {"nome": "José Carlos", "linha": "D", "forca": 80, "idade": 30, "posicao": "ZAG", "pais": "Brasil"},
    {"nome": "Bandeirinha", "linha": "D", "forca": 74, "idade": 32, "posicao": "LD"},
    {"nome": "Emerson", "linha": "M", "forca": 83, "idade": 23, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Paulinho Santos", "linha": "M", "forca": 81, "idade": 24, "posicao": "MC", "pe": "direito"},

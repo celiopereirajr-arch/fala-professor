@@ -4,7 +4,7 @@
   {"clube": "Corinthians", "nome": "Alessandro Cambalhota", "linha": "A", "forca": 74, "idade": 24, "potencial": 75},
   {"clube": "Santos", "nome": "Lúcio", "linha": "D", "forca": 75, "idade": 18, "potencial": 79, "posicao": "LE", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Daniel", "linha": "D", "forca": 75, "idade": 24, "potencial": 76, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito"},
-  {"clube": "Vasco", "nome": "Pedrinho", "linha": "M", "forca": 82, "idade": 20, "potencial": 82, "posicao": "MO", "pe": "esquerdo"},
+  {"clube": "Vasco", "nome": "Pedrinho", "linha": "M", "forca": 82, "idade": 20, "potencial": 82, "posicao": "MO", "tambem": ["ME", "PE", "SA"], "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Fabão", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Paulo César", "linha": "D", "forca": 76, "idade": 19, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Júlio César", "linha": "G", "forca": 74, "idade": 18, "potencial": 93, "pe": "esquerdo"},

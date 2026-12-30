@@ -1,0 +1,6 @@
+// ---------- Editor: outras posições, pé e país de um jogador
+let edX=null;
+const edMais=p=>`<div class="edm">${p.o==='G'?'':sr(p)?`<p class="m">Também joga de</p><div class="chps">${[...SO].filter(k=>k!==sr(p)).map(k=>`<button data-a="edp" data-v="${p.id}" data-k="${k}" aria-pressed="${faz(p,k)}" aria-label="${SUB[k][1]}">${SUB[k][0]}</button>`).join('')}</div>`:'<p class="m">Escolha primeiro a posição principal, ao lado do nome.</p>'}<div class="f"><label class="m">Pé<select data-e="p" data-v="${p.id}" style="width:100%">${[['','Não sei'],['D','Destro'],['E','Canhoto'],['A','Ambidestro']].map(([k,n])=>`<option value="${k}" ${k===pe(p)?'selected':''}>${n}</option>`).join('')}</select></label><label class="m">País<select data-e="c" data-v="${p.id}" style="width:100%">${nacI(p)<0?'<option value="">Não sei</option>':''}${NP.map((q,i)=>[q,i]).sort((a,b)=>a[0][1].localeCompare(b[0][1])).map(([q,i])=>`<option value="${q[0]}" ${i===nacI(p)?'selected':''}>${q[1]}</option>`).join('')}</select></label></div></div>`;
+// Antes de mexer num campo, guarda no jogador o que vinha dos dados, para não se perder
+const fixaP=p=>{p.pe=pe(p);p.k=cod(p);p.na=NP[nacI(p)]?.[0]};
+function edPos(id,k){const p=get(id);fixaP(p);const m=p.k[0],al=p.k.endsWith('+')?'+':'',l=[...p.k.slice(1)].filter(z=>SUB[z]);p.k=m+(l.includes(k)?l.filter(z=>z!==k):[...l,k]).join('')+al}

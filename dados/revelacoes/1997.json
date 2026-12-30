@@ -3,7 +3,7 @@
  "jogadores": [
   {"clube": "Corinthians", "nome": "Rincón", "linha": "M", "forca": 86, "idade": 30, "potencial": 86, "posicao": "MC", "pe": "direito", "pais": "Colômbia"},
   {"clube": "Flamengo", "nome": "Athirson", "linha": "D", "forca": 76, "idade": 20, "potencial": 79, "posicao": "LE", "ala": true, "pe": "esquerdo"},
-  {"clube": "Vasco", "nome": "Felipe", "linha": "M", "forca": 78, "idade": 19, "potencial": 82, "posicao": "MO", "pe": "esquerdo"},
+  {"clube": "Vasco", "nome": "Felipe", "linha": "M", "forca": 78, "idade": 19, "potencial": 82, "posicao": "MO", "tambem": ["LE", "ME"], "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Zinho", "linha": "M", "forca": 84, "idade": 30, "potencial": 85, "posicao": "ME", "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Oséas", "linha": "A", "forca": 81, "idade": 26, "potencial": 81, "posicao": "CA"},
   {"clube": "Fluminense", "nome": "Roger Flores", "linha": "M", "forca": 74, "idade": 19, "potencial": 81, "posicao": "MO", "pe": "esquerdo"},

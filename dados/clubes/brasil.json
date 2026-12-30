@@ -26,7 +26,7 @@
   ]},
   {"nome": "Corinthians", "cores": ["#ffffff", "#111111"], "lugares": 38000, "jogadores": [
    {"nome": "Ronaldo Giovanelli", "linha": "G", "forca": 82, "idade": 27, "pe": "direito"},
-   {"nome": "Vítor", "linha": "D", "forca": 77, "idade": 22, "posicao": "LD", "pe": "esquerdo"},
+   {"nome": "Vítor", "linha": "D", "forca": 77, "idade": 22, "posicao": "LD", "pe": "direito"},
    {"nome": "Célio Silva", "linha": "D", "forca": 80, "idade": 27, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Henrique", "linha": "D", "forca": 78, "idade": 29, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Sylvinho", "linha": "D", "forca": 77, "idade": 21, "potencial": 86, "posicao": "LE", "pe": "esquerdo"},

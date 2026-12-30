@@ -59,7 +59,7 @@
   {"clube": "Santos", "nome": "Thiago Maia", "linha": "M", "forca": 76, "idade": 18, "potencial": 81, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo"},
   {"clube": "Santos", "nome": "Zeca", "linha": "D", "forca": 78, "idade": 21, "potencial": 81, "posicao": "LD", "pe": "os dois"},
   {"clube": "Corinthians", "nome": "Guilherme Arana", "linha": "D", "forca": 75, "idade": 18, "potencial": 85, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo"},
-  {"clube": "Flamengo", "nome": "Jorge", "linha": "D", "forca": 75, "idade": 19, "potencial": 81, "posicao": "LD", "pe": "esquerdo"},
+  {"clube": "Flamengo", "nome": "Jorge", "linha": "D", "forca": 75, "idade": 19, "potencial": 81, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Grêmio", "nome": "Everton Soares", "linha": "A", "forca": 75, "idade": 19, "potencial": 85, "pe": "direito"},
   {"clube": "Grêmio", "nome": "Walace", "linha": "M", "forca": 77, "idade": 20, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Gustavo Scarpa", "linha": "M", "forca": 77, "idade": 21, "potencial": 85, "posicao": "MO", "pe": "esquerdo"},

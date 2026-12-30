@@ -1,0 +1,8 @@
+{
+ "col": {"nome": "Coletivo", "texto": "Entrosa o time."},
+ "fis": {"nome": "Físico", "texto": "O elenco recupera mais energia."},
+ "pen": {"nome": "Pênaltis", "texto": "Melhora as cobranças no próximo jogo."},
+ "def": {"nome": "Defesa", "texto": "A defesa fica mais segura no próximo jogo."},
+ "jov": {"nome": "Garotada", "texto": "Quem tem até 21 anos evolui mais depressa."},
+ "fol": {"nome": "Folga", "texto": "Sobe a moral e descansa todo mundo, mas o time perde um pouco de entrosamento."}
+}

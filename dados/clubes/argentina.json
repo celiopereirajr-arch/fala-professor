@@ -1,0 +1,43 @@
+{
+ "pais": "Argentina",
+ "clubes": [
+  {"nome": "Boca Juniors", "cores": ["#17418e", "#f6c61c"], "lugares": 50000, "jogadores": [
+   {"nome": "Navarro Montoya", "linha": "G", "forca": 83, "idade": 29},
+   {"nome": "Sandro Guzmán", "linha": "G", "forca": 74, "idade": 24},
+   {"nome": "Mac Allister", "linha": "D", "forca": 78, "idade": 27, "posicao": "LE"},
+   {"nome": "Fabbri", "linha": "D", "forca": 81, "idade": 31, "posicao": "ZAG"},
+   {"nome": "Gamboa", "linha": "D", "forca": 79, "idade": 24, "posicao": "ZAG"},
+   {"nome": "Vivas", "linha": "D", "forca": 77, "idade": 28, "posicao": "LD", "tambem": ["LE"]},
+   {"nome": "Arruabarrena", "linha": "D", "forca": 76, "idade": 20, "potencial": 84, "posicao": "LE", "pe": "esquerdo"},
+   {"nome": "Soñora", "linha": "D", "forca": 76, "idade": 26, "posicao": "LD"},
+   {"nome": "Maradona", "linha": "M", "forca": 88, "idade": 34, "posicao": "MO", "tambem": ["SA"], "pe": "esquerdo"},
+   {"nome": "Márcico", "linha": "M", "forca": 80, "idade": 35, "posicao": "MO"},
+   {"nome": "Giunta", "linha": "M", "forca": 77, "idade": 31, "posicao": "VOL"},
+   {"nome": "Verón", "linha": "M", "forca": 79, "idade": 20, "potencial": 94, "posicao": "MC", "tambem": ["MO", "ME"], "pe": "direito"},
+   {"nome": "Carrizo", "linha": "M", "forca": 75, "idade": 25},
+   {"nome": "Caniggia", "linha": "A", "forca": 88, "idade": 28, "posicao": "PD", "tambem": ["PE", "SA", "CA"], "pe": "direito"},
+   {"nome": "Scotto", "linha": "A", "forca": 76, "idade": 26, "posicao": "CA"},
+   {"nome": "Tchami", "linha": "A", "forca": 77, "idade": 24, "posicao": "CA", "pais": "Camarões"},
+   {"nome": "Sergio Martínez", "linha": "A", "forca": 81, "idade": 26, "posicao": "CA", "tambem": ["SA"], "pais": "Uruguai"}
+  ]},
+  {"nome": "River Plate", "cores": ["#ffffff", "#d71920"], "lugares": 65000, "jogadores": [
+   {"nome": "Burgos", "linha": "G", "forca": 81, "idade": 26},
+   {"nome": "Bonano", "linha": "G", "forca": 76, "idade": 25, "pe": "direito"},
+   {"nome": "Berizzo", "linha": "D", "forca": 80, "idade": 25, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo"},
+   {"nome": "Hernán Díaz", "linha": "D", "forca": 80, "idade": 30, "posicao": "LD", "tambem": ["MD"]},
+   {"nome": "Altamirano", "linha": "D", "forca": 79, "idade": 27, "posicao": "ZAG"},
+   {"nome": "Guillermo Rivarola", "linha": "D", "forca": 78, "idade": 26, "posicao": "ZAG"},
+   {"nome": "Sorín", "linha": "D", "forca": 76, "idade": 19, "potencial": 87, "posicao": "LE", "tambem": ["ZAG"], "ala": true},
+   {"nome": "Francescoli", "linha": "M", "forca": 90, "idade": 33, "posicao": "MO", "tambem": ["ME", "PE"], "pe": "direito", "pais": "Uruguai"},
+   {"nome": "Ortega", "linha": "M", "forca": 87, "idade": 21, "potencial": 91, "posicao": "MO", "tambem": ["PD", "SA"], "pe": "direito"},
+   {"nome": "Gallardo", "linha": "M", "forca": 82, "idade": 19, "potencial": 89, "posicao": "MO", "tambem": ["MC", "MD"], "pe": "direito"},
+   {"nome": "Astrada", "linha": "M", "forca": 82, "idade": 25, "posicao": "VOL", "tambem": ["ZAG", "MC"]},
+   {"nome": "Cedrés", "linha": "M", "forca": 77, "idade": 23, "posicao": "MO", "pais": "Uruguai"},
+   {"nome": "Monserrat", "linha": "M", "forca": 78, "idade": 25, "posicao": "MD"},
+   {"nome": "Almeyda", "linha": "M", "forca": 82, "idade": 21, "potencial": 90, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
+   {"nome": "Crespo", "linha": "A", "forca": 82, "idade": 20, "potencial": 94, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
+   {"nome": "Gabriel Amato", "linha": "A", "forca": 77, "idade": 24, "posicao": "CA", "pe": "direito"},
+   {"nome": "Medina Bello", "linha": "A", "forca": 79, "idade": 28, "posicao": "CA"}
+  ]}
+ ]
+}

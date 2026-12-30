@@ -1,0 +1,37 @@
+const pot=(s,a)=>Math.min(95,s+(a<=18?ri(4,13):a<=21?ri(2,8):a<=23?ri(1,5):a<=26?ri(0,3):0));
+const mk1=(n,o,s,a,pt,c)=>({id:S.nid++,n,o,s,a,pt:pt||pot(s,a),c,e:100,x:0,g:0});
+function load1(l,i){const a=l.split('|');[5,6,7,8].forEach((x,j)=>a[x]&&a[x].split(',').forEach(z=>{const m=z.match(/^(.*?) (\d+) (\d+)(?: (\d+))?$/);S.p.push(mk1(m[1],P[j],+m[2],+m[3],+m[4]||0,i))}))}
+const hope=p=>p.a<=21&&p.pt-p.s>=7;
+// Virada do ano: jovens aproximam-se do potencial, veteranos caem, alguns param e chegam revelações
+function years(){const bye=[],hi=[];S.p.forEach(p=>{p.a++;const gap=p.pt-p.s,d=p.a<=23?Math.round(Math.max(0,gap)*(.12+R()*.2))+ri(-1,1):p.a<=27?Math.round(Math.max(0,gap)*(.1+R()*.2))+ri(-1,1):p.a<=31?ri(-1,1):p.a<=33?ri(-1,0):p.a<=35?ri(-2,0):ri(-4,-1),k=p.o==='G'?Math.max(d,p.a<37?ri(-1,1):-3):d;p.s=clamp(p.s+k,55,98);p.pt=Math.max(p.pt,p.s);if(p.a>30)p.pt=p.s});
+ S.p.filter(p=>p.a-(p.o==='G'?3:0)>=35).sort((a,b)=>b.a-a.a).forEach(p=>{if(R()<(p.a-(p.o==='G'?3:0)-34)*.2&&canSell(p)){bye.push(p);S.p.splice(S.p.indexOf(p),1)}});
+ NOVOS.forEach(l=>{const[y,c,n,o,f,a,pt]=l.split('|');if(+y!==S.y)return;const t=S.t.find(t=>t.n===c);if(t&&!S.p.some(p=>p.n===n&&Math.abs(p.a-a)<3)){const p=mk1(n,o,+f,+a,+pt,t.id);S.p.push(p);hi.push(p)}});
+ // Clube cheio dispensa os mais fracos dos mais velhos; o elenco do treinador nunca é mexido
+ S.t.forEach(t=>{if(t.id===S.me)return;let l=squad(t.id);while(l.length>23){const c=l.filter(p=>p.a>=24&&canSell(p)).sort((a,b)=>(a.s-(a.a-28)*.6)-(b.s-(b.a-28)*.6))[0];if(!c)break;S.p.splice(S.p.indexOf(c),1);l=squad(t.id)}});
+ return{bye:bye.sort((a,b)=>b.pt-a.pt),hi:hi.sort((a,b)=>b.pt-a.pt)}}
+const canSell=p=>{const l=squad(p.c);return l.length>14&&l.filter(z=>z.o===p.o).length>MIN[p.o]},FM={},minhaF=()=>{const k=S.y+'.'+S.r+'.'+S.me+'.'+squad(S.me).length;if(FM.k!==k){FM.k=k;FM.v=power(S.me)}return FM.v},ask=p=>Math.round(val(p)*(1+Math.max(0,p.s-minhaF()-5)*.05)*(1.15+(p.id*7+S.r)%5*.07)/1e4)*1e4;
+function eff(p,o,k){return p.s*(.72+.28*p.e/100)*apto(p,o,k)}
+function best(c,form){return monta(squad(c).filter(p=>!p.x),form).filter(v=>v!=null)}
+const fname=sl=>['D','M','A'].map(o=>sl.filter(x=>x===o).length).join('-');
+function adapt(xi,sl,i,p,f){const n=[...sl];n[i]=(f?cabe(p,sl[i],lay(f,sl)[i].k):serve(p,sl[i]))?sl[i]:p.o;const c=o=>n.filter(x=>x===o).length,ok=c('G')===1&&n[0]==='G'&&c('D')>=1&&c('D')<=5&&c('M')>=1&&c('M')<=6&&c('A')<=4,z=ok?n:[...sl],l=xi.map((id,j)=>[j===i?p.id:id,z[j]]).sort((a,b)=>P.indexOf(a[1])-P.indexOf(b[1]));return{xi:l.map(x=>x[0]),sl:l.map(x=>x[1]),ok}}
+// Coloca p no lugar i. Quem ficou improvisado por falta de vaga volta à sua posição assim que houver uma
+function place(xi,sl,im,i,p,f){let z=adapt(xi,sl,i,p,f),l=(im||[]).filter(id=>id!==p.id&&z.xi.includes(id));if(!z.ok)l.push(p.id);
+ for(const id of [...l]){const j=z.xi.indexOf(id),q=get(id),n=(f?cabe(q,z.sl[j],lay(f,z.sl)[j].k):q.o===z.sl[j])?{ok:true,xi:z.xi,sl:z.sl}:adapt(z.xi,z.sl,j,q,f);if(n.ok){z=n;l=l.filter(k=>k!==id)}}
+ return{xi:f&&fname(z.sl)!==fname(sl)?alinha(z.xi,z.sl,f):z.xi,sl:z.sl,im:l,ok:!l.includes(p.id)}}
+const slots=f=>{const[d,m,a]=fm(f);return['G',...Array(d).fill('D'),...Array(m).fill('M'),...Array(a).fill('A')]};
+const get=id=>S.p.find(p=>p.id===id);
+// Nome na camisa: inteiro se couber, se for apelido composto ou se houver outro igual no elenco
+const last=n=>{const w=n.split(' ');let i=w.length-1;while(i>0&&/^(d[aeio]s?|van|der|le|el)$/i.test(w[i-1]))i--;return w.slice(i).join(' ')};
+// Nome e apelido iguais no mesmo elenco (depois de uma compra): junta a posição ou, se for a mesma, um número
+const full=p=>{const t=S.p.filter(q=>q.c===p.c&&q.n===p.n);if(t.length<2)return p.n;return t.filter(q=>q.o===p.o).length<2?`${p.n} (${p.o})`:`${p.n} ${t.sort((a,b)=>a.id-b.id).indexOf(p)+1}`};
+const short=p=>full(p)!==p.n?full(p):p.n.length<=14||/ (Júnior|Neto|Filho|Baiano|Carioca|Gaúcho|Paulista|Paraíba|Pernambucano|Goiano|Mineiro|Bigode)$/.test(p.n)||S.p.some(q=>q.c===p.c&&q.id!==p.id&&last(q.n)===last(p.n))?p.n:last(p.n);
+function power(c){const l=squad(c).map(p=>p.s).sort((a,b)=>b-a).slice(0,14);return l.reduce((a,b)=>a+b,0)/l.length}
+function fixtures(ids){const a=[...ids].sort(()=>R()-.5),n=a.length,r=[];for(let i=0;i<n-1;i++){const g=[];for(let k=0;k<n/2;k++){const x=a[k],y=a[n-1-k];g.push((k?k:i)%2?[y,x]:[x,y])}r.push(g);a.splice(1,0,a.pop())}return[...r,...r.map(g=>g.map(([x,y])=>[y,x]))]}
+function season(){S.r=0;S.t.forEach(t=>Object.assign(t,{pt:0,v:0,e:0,d:0,gp:0,gc:0}));S.p.forEach(p=>{p.g=0;p.e=100;p.x=0;p.ca=0;p.ev=0;p.tr=0;p.b=p.s;p.ns=0;p.sb=0;delete p.sc});S.fx=[0,1,2,3,4,5].map(d=>fixtures(S.t.filter(t=>t.d0===d).map(t=>t.id)));S.conf=Math.round(52+((S.conf??60)-50)*.4+ri(-4,6));S.warn=0;S.res=[];S.vac=[];S.jg=[];S.p.forEach(p=>{p.gt=0});novaTaca();market()}
+function newGame(name,team){G=null;S={v:1,hd:modo,v2:1,v3:1,v5:1,v6:1,v7:1,v8:1,v9:1,v10:1,v11:1,hist:[],name,y:1995,nid:1,t:[],p:[],log:[],loan:0,form:'4-4-2',sty:0,xi:[],conf:60,mk:[]};
+ BASE.forEach((l,i)=>{const a=l.split('|');S.t.push({id:i,n:a[0],k:a[1],c1:a[2],c2:a[3],cap:+a[4]});load1(l,i)});
+ [...S.t].sort((a,b)=>power(b.id)-power(a.id)).forEach((t,i)=>t.d0=Math.floor(i/10));
+ S.me=team==='x'?pick(S.t.filter(t=>t.d0===5)).id:+team;take(S.me);S.rep=Math.max(16,fameFor(S.me));season();tab='time';save();draw()}
+function take(c,b=1){S.me=c;S.coh=42;S.hx=[];S.pa=S.olh=S.pf=null;heranca(1);S.board=mkBoard();S.warn=0;S.res=[];S.off=[];S.sack=null;S.of=null;S.vac=(S.vac||[]).filter(x=>x!==c);const t=me();S.cash=Math.round(((6-t.d0)*4e6+3e6)*b);S.tk=20+(5-t.d0)*5;S.loan=0;S.conf=ri(52,68);S.form=variante(S.form);S.xi=best(c,S.form)}
+// Entre as variantes do mesmo esquema, a que melhor serve a quem lá está
+function variante(f,l=squad(S.me).filter(p=>!p.x)){const n=fname(slots(f));let b=null;for(const q of esqL()){const sl=slots(q);if(fname(sl)!==n)continue;const L=lay(q,sl),v=monta(l,q).reduce((a,id,i)=>a+(id==null?0:vis()?valor(get(id),sl[i],L[i].k):apto(get(id),sl[i],L[i].k)),0);if(!b||v>b.v+.01)b={v,q}}return b?b.q:f}

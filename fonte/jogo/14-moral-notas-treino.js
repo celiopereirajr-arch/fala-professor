@@ -1,0 +1,36 @@
+// ================= 4.0: o que veio do Should've Been Ours
+const media=l=>l.length?l.reduce((a,b)=>a+b,0)/l.length:null,chN=v=>v.toFixed(1).replace('.',',');
+// ---------- Moral de cada jogador do elenco (0 a 100, 55 é neutro). As regras são iguais para todos. Pesa no máximo 2 pontos de força
+const MORAL=['Horrorosa','Má','Abalada','Neutra','Boa','Ótima','Perfeita'],CORM=['#9c1020','#e0512f','#f2b91e','#8b91a0','#93c94a','#35a04c','#08702f'];
+const moral=p=>p.mc===S.me&&p.mo!=null?p.mo:55,grauM=v=>[13,29,45,63,77,91].filter(q=>v>=q).length,poeM=(p,v)=>{if(p.mc!==S.me){p.mc=S.me;p.mq={};p.sb=0;p.fp=0}p.mo=Math.round(clamp(v,0,100)*10)/10};
+const icMor=v=>{const g=grauM(v),d=g===0||g===6;return`<svg class="ic mor" viewBox="0 0 18 18" role="img" aria-label="Moral: ${MORAL[g]}"><circle cx="9" cy="9" r="8.500" fill="${CORM[g]}" stroke="#fff" stroke-width=".8"/><g transform="rotate(${[90,90,45,0,-45,-90,-90][g]} 9 9)" fill="none" stroke="${[2,4].includes(g)?'#17181d':'#fff'}" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round"><path d="${d?'M5 5.500 8.500 9 5 12.500M9.500 5.500 13 9 9.500 12.500':'M4.800 9H13M9.800 5.700 13 9 9.800 12.300'}"/></g></svg>`};
+const PORQ={e:'empate com sabor de vitória',E:'empate com sabor de derrota',N:'grande jogo',n:'jogo fraco',v:'vitória do time',V:'vitória contra um favorito',d:'derrota do time',D:'derrota para um time mais fraco',b:n=>`há ${n} jogos sem entrar`,p:'perdeu um pênalti',x:'foi expulso',f:'joga fora da posição',s:'cobriu um desfalque e ganhou',o:'folga na semana',T:'campeão pelo clube'};
+const motivoM=p=>{const g=grauM(moral(p)),q=p.mq?.[g>3?'p':'n'];if(p.mc!==S.me||!q||g===3)return'';const f=PORQ[q[0]];return typeof f==='function'?f(q[1]):f||''};
+const verMor=p=>{const g=grauM(moral(p)),m=motivoM(p);return g===3&&!m?'':`<span class="m nmr">${icMor(moral(p))}<span>${MORAL[g]}${m?` · ${m}`:''}</span></span>`};
+// O que um resultado faz à cabeça de um time: conta o que se esperava dele
+const pesoR=(dif,gd)=>(gd>0?4:gd<0?-6:0)+clamp((gd-clamp(dif*.3,-2.2,2.2))*2.6,-7,7);
+// O adversário também chega embalado ou em baixa, pelos últimos quatro jogos do campeonato
+const moralO=c=>{let v=0;(S.jg||[]).slice(-4).forEach(l=>{const q=l?.find(q=>q[1]===c||q[2]===c);if(!q)return;const gd=q[1]===c?q[3]-q[4]:q[4]-q[3];v=v*.86+pesoR(power(c)-power(q[1]===c?q[2]:q[1]),gd)});return clamp(v/20,-1.5,1.5)};
+const experiente=p=>p.a>=31;
+function animo(s,o,gd){const l=squad(S.me),jogou=new Set([...s.xi,...(s.out||[]),...(s.rd||[])]),dif=power(S.me)-power(o.c),pr=pesoR(dif,gd),craq=[...l].sort((a,b)=>b.s-a.s).slice(0,11),freio=1-.4*Math.min(1,l.reduce((a,p)=>a+(experiente(p)?jogou.has(p.id)?.5:1:0),0)/4),L=lay(s.f,s.sl),ch=Object.values(G.id||{}),mal=s.xi.filter((i,n)=>i!=null&&n&&L[n]&&!ch.includes(i)&&apto(get(i),s.sl[n],L[n].k)<.92),fr=l.filter(p=>p.x&&!jogou.has(p.id)).map(p=>p.o),antes=G.lm0||[];
+ l.forEach(p=>{const i=p.id,j=jogou.has(i),q=[];if(p.mc!==S.me)poeM(p,55);q.push([gd>0?dif<-3?'V':'v':gd<0?dif>3?'D':'d':pr>1.5?'e':pr<-1.5?'E':'j',pr*(pr<0?freio:1)*.8]);
+  if(j){q.push(['j',1.2]);p.sb=0;const x=(G.nt?.[i]??6)-6.05;if(Math.abs(x)>.3)q.push([x>=.95?'N':x<=-.95?'n':'j',clamp(x*3.6,-8,8)])}
+  else if(!p.x&&!p.nx){p.sb=(p.sb||0)+1;const n=p.sb;if(n>2&&p.a>21)q.push(['b',craq.includes(p)?-Math.min(11,3.5*(n-2)):-1,n])}
+  if(mal.includes(i)){p.fp=(p.fp||0)+1;if(p.fp>1)q.push(['f',-3.5])}else if(j)p.fp=0;
+  if(j&&gd>0&&antes.length&&!antes.includes(i)&&fr.includes(p.o))q.push(['s',4]);if((G.pp||[]).includes(i))q.push(['p',-5]);if((s.rd||[]).includes(i))q.push(['x',-5]);
+  const t=q.reduce((a,z)=>a+z[1],0),m=moral(p),mr=z=>q.filter(w=>w[0]!=='j'&&w[1]*z>0).sort((a,b)=>(b[1]-a[1])*z)[0],[a,b]=[mr(1),mr(-1)];poeM(p,m+(55-m)*.16+t);p.mq??={};if(a)p.mq.p=[a[0]];if(b)p.mq.n=[b[0],b[2]];else if(j&&p.mq.n?.[0]==='b')delete p.mq.n})}
+const tristes=()=>{const l=squad(S.me).filter(p=>grauM(moral(p))<3).sort((a,b)=>moral(a)-moral(b)).slice(0,5);return l.length?`<h3>De cabeça baixa</h3>${l.map(p=>`<div class="row"><span class="pos">${ps(p)}</span><span class="g"><b>${esc(full(p))}</b>${verMor(p)}</span></div>`).join('')}`:''};
+// ---------- Notas: todos entram com 6 e a nota sobe ou desce minuto a minuto, só no jogo do treinador
+const somaN=(id,v)=>{if(id==null||!G)return;const n=G.nt??={};n[id]=clamp((n[id]??6)+v,2,10)};
+function pontua(){const[m]=my(),q=G.m%5===0;G.nt??={};G.mn??={};for(const[s,o,cria,sofre]of[[m.h,m.a,m.ph,m.pa],[m.a,m.h,m.pa,m.ph]]){const md=q?media(camp(o).map(p=>p.s)):0;s.xi.forEach((id,k)=>{if(id==null)return;const p=get(id);let v=({G:sofre*.62,D:sofre*.36-cria*.06,M:sofre*.17-cria*.17,A:-cria*.24})[s.sl[k]]||0;if(q)v+=(R()+R()-1)*.19+clamp((p.s-md)*.0022,-.03,.03)+(s.c===S.me?(moral(p)-55)*.0006:0)+(p.e<55?-.04:0)+(p.sc?-.05:0);G.mn[id]=(G.mn[id]||0)+1;somaN(id,v)})}}
+function notaGol(s,o,id,pen){G.ntb={...G.nt};s.xi.forEach((i,k)=>somaN(i,({A:.16,M:.16,D:.06,G:.02})[s.sl[k]]));o.xi.forEach((i,k)=>somaN(i,({G:-.6,D:-.35,M:-.16,A:-.02})[o.sl[k]]));somaN(id,pen?.6:.95)}
+function fechaNotas(m){for(const[s,o]of[[m.h,m.a],[m.a,m.h]])[...new Set([...s.xi,...(s.out||[]),...(s.rd||[])])].forEach(i=>{if(i==null||G.nt?.[i]==null)return;if((G.mn?.[i]||0)<10){delete G.nt[i];return}somaN(i,Math.sign(s.g-o.g)*.2);const k=s.xi.indexOf(i);if(!o.g&&k>=0&&G.mn[i]>=60)somaN(i,({G:.4,D:.25})[s.sl[k]]||0);G.nt[i]=Math.round(G.nt[i]*10)/10;if(s.c===S.me){const p=get(i);p.ns=[(p.ns?.[0]||0)+G.nt[i],(p.ns?.[1]||0)+1];p.ev=(p.ev||0)+(G.nt[i]-6.08)*(p.a<=23?.2:.13)}})}
+const mediaN=p=>p.ns?.[1]?chN(p.ns[0]/p.ns[1]):'';
+// ---------- Entrosamento e leitura. Repetir time e esquema entrosa, mas ensina aos outros como jogamos; variar confunde, à custa do entrosamento
+const OLHA=y=>clamp(.86+(y-1995)*.0027,.86,.94);
+function leitura(xi,f){const h=S.hx||[],n=h.length;if(!n)return 0;const l=xi.filter(i=>i!=null);let a=0,w=0;h.forEach((q,k)=>{const p=1+k*.5;w+=p;a+=p*(.65*l.filter(i=>q.x.includes(i)).length/11+.35*(q.f===f?1:0))});return clamp((a/w*1.5-.5)*Math.min(1,.3+n*.14)*OLHA(S.y),0,1)}
+const LEIT=['Nada','Pouco','Alguma coisa','Bastante','De cor'],grauL=v=>v<.08?0:v<.28?1:v<.5?2:v<.72?3:4,ENTR=['Péssimo','Fraco','Regular','Bom','Ótimo'],grauE=v=>v<25?0:v<42?1:v<60?2:v<78?3:4;
+function entrosa(xi,f){S.hx??=[];const u=S.hx.at(-1),x=xi.filter(i=>i!=null),ov=u?x.filter(i=>u.x.includes(i)).length/11*100:45;S.coh=Math.round(clamp((S.coh??50)+(ov-(S.coh??50))*.2+(u?u.f===f?1:-4:0),10,100)*10)/10;S.hx.push({x,f});if(S.hx.length>6)S.hx.shift()}
+// ---------- Treino da semana: fica o último escolhido até o treinador mudar
+function treina(){const l=squad(S.me),k=S.tn||'col';if(k==='col')S.coh=clamp((S.coh??50)+3,10,100);if(k==='fis')l.forEach(p=>p.e=Math.min(100,p.e+5));if(k==='fol'){S.coh=clamp((S.coh??50)-3,10,100);l.forEach(p=>{p.e=Math.min(100,p.e+3);poeM(p,moral(p)+3);(p.mq??={}).p=['o']})}if(k==='jov')l.forEach(p=>{if(p.a<=21)p.ev=(p.ev||0)+.06});S.tp=k==='pen'?1:0;S.td=k==='def'?1:0;(S.th??=[]).push(k);if(S.th.length>5)S.th.shift()}
+const treinoUI=()=>`<h3>Treino da semana</h3><div class="seg ab6" role="group" aria-label="Treino da semana">${Object.entries(TRE).map(([k,q])=>`<button data-a="trn" data-v="${k}" aria-pressed="${(S.tn||'col')===k}">${q[0]}</button>`).join('')}</div><p class="m">${TRE[S.tn||'col'][1]} Fica assim até você mudar.</p>`;

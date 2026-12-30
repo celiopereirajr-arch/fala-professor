@@ -1,0 +1,25 @@
+{
+ "taticas": {
+  "1995": "O mesmo 4-4-2, de dois jeitos. Na Europa, em linha; no Brasil, com dois volantes e dois meias por dentro.",
+  "1998": "Dois volantes, três meias e um só atacante: o 4-2-3-1 começa a se espalhar e entra na lista.",
+  "2002": "O Brasil juntou um terceiro zagueiro para soltar os laterais, que passaram a alas.",
+  "2006": "Muitos times já deixam um só atacante na frente e enchem o meio.",
+  "2010": "O 4-2-3-1 deixou de ser novidade e virou o esquema da moda.",
+  "2014": "Os três zagueiros, que pareciam coisa do passado, estão de volta. O 3-4-2-1 entra na lista.",
+  "2018": "Escanteios e faltas são ensaiados como jogadas. Bola parada virou arma.",
+  "2020": "Agora são cinco trocas por jogo, em vez de três.",
+  "2022": "Os times defendem mais juntos, com poucos metros entre o primeiro e o último homem."
+ },
+ "noticias": {
+  "1995": {"titulo": "Contrato acabou, jogador livre", "texto": "Um tribunal europeu deu razão ao belga Jean-Marc Bosman. Quem termina contrato muda de clube sem pagar passe."},
+  "2000": {"titulo": "Seis segundos", "texto": "O goleiro não pode mais ficar com a bola nas mãos por mais de seis segundos."},
+  "2002": {"titulo": "Janela para contratar", "texto": "A FIFA fixou períodos para inscrever jogadores. Fora deles, o elenco é o que há."},
+  "2004": {"titulo": "Camisa no lugar", "texto": "Tirar a camisa para festejar um gol passou a dar cartão amarelo."},
+  "2012": {"titulo": "A bola entrou?", "texto": "A regra passou a aceitar tecnologia para avisar o árbitro se a bola cruzou a linha do gol."},
+  "2016": {"titulo": "Saída para trás", "texto": "Na saída de bola, o passe já pode ir para qualquer lado."},
+  "2017": {"titulo": "O VAR entra em campo", "texto": "Os grandes campeonatos começam a usar o árbitro de vídeo."},
+  "2019": {"titulo": "Tiro de meta curto", "texto": "A bola já pode ser jogada dentro da própria área, e os goleiros viraram armadores."},
+  "2020": {"titulo": "Cinco trocas", "texto": "Com o calendário apertado, cada time pode trocar cinco jogadores por jogo."},
+  "2021": {"titulo": "Gol fora não vale mais", "texto": "A Europa acabou com o desempate pelos gols marcados na casa do adversário."}
+ }
+}

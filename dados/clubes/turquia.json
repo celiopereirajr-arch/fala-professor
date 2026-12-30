@@ -1,0 +1,24 @@
+{
+ "pais": "Turquia",
+ "clubes": [
+  {"nome": "Galatasaray", "cores": ["#a6192e", "#fdb913"], "lugares": 24000, "jogadores": [
+   {"nome": "Hayrettin", "linha": "G", "forca": 77, "idade": 32},
+   {"nome": "Nezih", "linha": "G", "forca": 72, "idade": 27},
+   {"nome": "Bülent", "linha": "D", "forca": 80, "idade": 27, "posicao": "ZAG", "tambem": ["LD"]},
+   {"nome": "Uğur", "linha": "D", "forca": 75, "idade": 24, "posicao": "LE"},
+   {"nome": "Fatih", "linha": "D", "forca": 74, "idade": 18, "posicao": "LD", "pe": "direito"},
+   {"nome": "Feti", "linha": "D", "forca": 74, "idade": 25},
+   {"nome": "Mert Korkmaz", "linha": "D", "forca": 77, "idade": 24, "posicao": "ZAG"},
+   {"nome": "Ergün", "linha": "D", "forca": 76, "idade": 23, "posicao": "LE", "tambem": ["MC", "ME"]},
+   {"nome": "Tugay", "linha": "M", "forca": 81, "idade": 25, "posicao": "VOL", "pe": "direito"},
+   {"nome": "Suat", "linha": "M", "forca": 77, "idade": 27, "posicao": "ME"},
+   {"nome": "Okan", "linha": "M", "forca": 77, "idade": 21, "posicao": "MD", "pe": "direito"},
+   {"nome": "Arif", "linha": "M", "forca": 79, "idade": 23, "posicao": "MO", "tambem": ["CA"]},
+   {"nome": "Hamza", "linha": "M", "forca": 77, "idade": 25, "posicao": "ME"},
+   {"nome": "Ümit Davala", "linha": "M", "forca": 73, "idade": 22, "potencial": 84, "posicao": "MD"},
+   {"nome": "Hakan Şükür", "linha": "A", "forca": 84, "idade": 23, "potencial": 91, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
+   {"nome": "Saunders", "linha": "A", "forca": 80, "idade": 31, "posicao": "CA", "pais": "País de Gales"},
+   {"nome": "Saffet", "linha": "A", "forca": 77, "idade": 26, "posicao": "CA", "pe": "direito"}
+  ]}
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "liberos": ["Baresi", "Hierro", "Kadlec", "Koeman", "Mark Wright", "Matthäus", "Popescu", "Sammer", "Blind", "Minotti", "Aldair"],
+ "goleiros_b": ["Dida", "Wágner", "Gomes", "Heurelho Gomes", "Edinho Nascimento", "Hélton", "Jefferson", "Hugo Souza", "Neno", "David James", "Warner", "Hislop", "Lama", "Mandanda", "Alphonse Areola", "Mike Maignan", "Songo'o", "André Onana", "Howard"],
+ "paises_goleiro_b": ["Angola", "Benim", "Burkina Faso", "Cabo Verde", "Camarões", "Congo", "RD Congo", "Costa do Marfim", "Curaçao", "Gabão", "Gâmbia", "Gana", "Guiné", "Guiné-Bissau", "Guiné Equatorial", "Haiti", "Jamaica", "Libéria", "Mali", "Moçambique", "Nigéria", "Senegal", "Serra Leoa", "Suriname", "Quênia", "Togo", "Trinidad e Tobago", "Uganda", "Zâmbia", "Zimbábue"],
+ "paises_goleiro_c": ["Japão", "China", "Coreia do Sul", "Coreia do Norte"]
+}

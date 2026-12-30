@@ -1,0 +1,60 @@
+{
+ "pais": "Holanda",
+ "clubes": [
+  {"nome": "Ajax", "cores": ["#ffffff", "#d2122e"], "lugares": 51000, "jogadores": [
+   {"nome": "Van der Sar", "linha": "G", "forca": 88, "idade": 24, "potencial": 93, "pe": "direito"},
+   {"nome": "Grim", "linha": "G", "forca": 76, "idade": 29},
+   {"nome": "Blind", "linha": "D", "forca": 86, "idade": 34, "posicao": "ZAG", "tambem": ["LD", "VOL"]},
+   {"nome": "Reiziger", "linha": "D", "forca": 85, "idade": 22, "posicao": "LD", "pe": "direito"},
+   {"nome": "Frank de Boer", "linha": "D", "forca": 89, "idade": 25, "potencial": 92, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo"},
+   {"nome": "Bogarde", "linha": "D", "forca": 81, "idade": 24, "posicao": "ZAG", "pe": "esquerdo"},
+   {"nome": "Oulida", "linha": "D", "forca": 74, "idade": 20, "posicao": "LE", "tambem": ["ME"]},
+   {"nome": "Melchiot", "linha": "D", "forca": 74, "idade": 18, "potencial": 84, "posicao": "LD", "pe": "direito"},
+   {"nome": "Litmanen", "linha": "M", "forca": 93, "idade": 24, "potencial": 95, "posicao": "MC", "pe": "direito", "pais": "Finlândia"},
+   {"nome": "Davids", "linha": "M", "forca": 86, "idade": 22, "potencial": 93, "posicao": "MC", "tambem": ["VOL"], "pe": "esquerdo"},
+   {"nome": "Ronald de Boer", "linha": "M", "forca": 87, "idade": 25, "posicao": "PD", "tambem": ["SA", "CA"], "pe": "direito"},
+   {"nome": "Finidi", "linha": "M", "forca": 86, "idade": 24, "posicao": "PD", "pe": "direito", "pais": "Nigéria"},
+   {"nome": "Wooter", "linha": "M", "forca": 77, "idade": 19, "posicao": "MD", "pe": "direito"},
+   {"nome": "Musampa", "linha": "M", "forca": 75, "idade": 18, "posicao": "PE", "pe": "esquerdo"},
+   {"nome": "Kluivert", "linha": "A", "forca": 87, "idade": 19, "potencial": 94, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
+   {"nome": "Overmars", "linha": "A", "forca": 90, "idade": 22, "potencial": 93, "posicao": "PE", "tambem": ["MD", "PD"], "pe": "direito"},
+   {"nome": "Kanu", "linha": "A", "forca": 82, "idade": 19, "potencial": 89, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Nigéria"}
+  ]},
+  {"nome": "PSV", "cores": ["#e02020", "#ffffff"], "lugares": 30000, "jogadores": [
+   {"nome": "Waterreus", "linha": "G", "forca": 81, "idade": 24, "pe": "direito"},
+   {"nome": "Van Ede", "linha": "G", "forca": 77, "idade": 30},
+   {"nome": "Valckx", "linha": "D", "forca": 81, "idade": 31, "posicao": "ZAG"},
+   {"nome": "Numan", "linha": "D", "forca": 84, "idade": 25, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo"},
+   {"nome": "Stam", "linha": "D", "forca": 77, "idade": 23, "potencial": 94, "posicao": "ZAG", "pe": "direito"},
+   {"nome": "Faber", "linha": "D", "forca": 78, "idade": 28, "posicao": "LD"},
+   {"nome": "Vink", "linha": "D", "forca": 78, "idade": 27, "posicao": "ZAG"},
+   {"nome": "Linskens", "linha": "D", "forca": 76, "idade": 26, "posicao": "LD"},
+   {"nome": "Cocu", "linha": "M", "forca": 84, "idade": 24, "potencial": 91, "posicao": "VOL", "tambem": ["MC"], "ala": true, "pe": "esquerdo"},
+   {"nome": "Jonk", "linha": "M", "forca": 85, "idade": 28, "posicao": "VOL", "tambem": ["MC"]},
+   {"nome": "Zenden", "linha": "M", "forca": 77, "idade": 18, "potencial": 87, "posicao": "PE", "tambem": ["SA"], "pe": "esquerdo"},
+   {"nome": "Iwan", "linha": "M", "forca": 74, "idade": 21, "posicao": "ME", "pais": "Polônia"},
+   {"nome": "Ronaldo", "linha": "A", "forca": 91, "idade": 18, "potencial": 98, "posicao": "CA", "tambem": ["SA"], "pe": "os dois", "pais": "Brasil"},
+   {"nome": "Nilis", "linha": "A", "forca": 87, "idade": 28, "posicao": "CA", "tambem": ["PE", "SA"], "pais": "Bélgica"},
+   {"nome": "Guðjohnsen", "linha": "A", "forca": 72, "idade": 16, "potencial": 87, "posicao": "SA", "tambem": ["MO"], "pe": "direito", "pais": "Islândia"}
+  ]},
+  {"nome": "Feyenoord", "cores": ["#d81e2c", "#ffffff"], "lugares": 51000, "jogadores": [
+   {"nome": "Ed de Goey", "linha": "G", "forca": 86, "idade": 28, "pe": "direito"},
+   {"nome": "Graafland", "linha": "G", "forca": 75, "idade": 35},
+   {"nome": "Koeman", "linha": "D", "forca": 86, "idade": 32, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito"},
+   {"nome": "Schuiteman", "linha": "D", "forca": 76, "idade": 23, "posicao": "ZAG", "pe": "direito"},
+   {"nome": "Van Gobbel", "linha": "D", "forca": 79, "idade": 24, "posicao": "ZAG", "tambem": ["LD"]},
+   {"nome": "Fräser", "linha": "D", "forca": 80, "idade": 29, "posicao": "ZAG", "tambem": ["LE"]},
+   {"nome": "Rob Maas", "linha": "D", "forca": 77, "idade": 25, "posicao": "LE"},
+   {"nome": "Rob Witschge", "linha": "M", "forca": 80, "idade": 29, "posicao": "ME", "tambem": ["MC"], "pe": "esquerdo"},
+   {"nome": "Bosz", "linha": "M", "forca": 81, "idade": 31, "posicao": "VOL"},
+   {"nome": "Van Bronckhorst", "linha": "M", "forca": 77, "idade": 20, "potencial": 88, "posicao": "MC", "tambem": ["LE", "VOL"], "pe": "esquerdo"},
+   {"nome": "Taument", "linha": "M", "forca": 80, "idade": 24, "posicao": "PD"},
+   {"nome": "Blinker", "linha": "M", "forca": 81, "idade": 26, "posicao": "PE", "tambem": ["ME"]},
+   {"nome": "Scholten", "linha": "M", "forca": 77, "idade": 32, "posicao": "VOL"},
+   {"nome": "Larsson", "linha": "A", "forca": 84, "idade": 23, "potencial": 93, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito", "pais": "Suécia"},
+   {"nome": "Obiku", "linha": "A", "forca": 78, "idade": 26, "posicao": "CA", "pais": "Nigéria"},
+   {"nome": "Kiprich", "linha": "A", "forca": 76, "idade": 31, "posicao": "CA", "tambem": ["MO", "SA"], "pais": "Hungria"},
+   {"nome": "Trustfull", "linha": "A", "forca": 76, "idade": 24, "posicao": "CA"}
+  ]}
+ ]
+}

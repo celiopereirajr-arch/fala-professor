@@ -2,7 +2,7 @@
  "ano": 2001,
  "jogadores": [
   {"clube": "Corinthians", "nome": "Anderson", "linha": "D", "forca": 72, "idade": 20, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Corinthians", "nome": "Rogério", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LD", "pe": "direito"},
+  {"clube": "Corinthians", "nome": "Rogério", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LD", "tambem": ["VOL", "MC", "MD"], "pe": "direito"},
   {"clube": "Corinthians", "nome": "Renato Abreu", "linha": "M", "forca": 76, "idade": 22, "potencial": 79, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Marcinho Guerreiro", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "VOL", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Corrêa", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "VOL", "pe": "direito"},

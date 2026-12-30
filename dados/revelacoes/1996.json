@@ -7,7 +7,7 @@
   {"clube": "Atlético-MG", "nome": "Sandro Barbosa", "linha": "D", "forca": 75, "idade": 23, "potencial": 77, "posicao": "ZAG"},
   {"clube": "Atlético-MG", "nome": "Hélcio", "linha": "M", "forca": 77, "idade": 26, "potencial": 78},
   {"clube": "Grêmio", "nome": "Tavarelli", "linha": "G", "forca": 80, "idade": 26, "potencial": 81, "pais": "Paraguai"},
-  {"clube": "Santos", "nome": "Claudiomiro", "linha": "D", "forca": 77, "idade": 25, "potencial": 81, "posicao": "ZAG"},
+  {"clube": "Santos", "nome": "Claudiomiro", "linha": "D", "forca": 77, "idade": 25, "potencial": 81, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Grêmio", "nome": "Capone", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LD", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Clemer", "linha": "G", "forca": 79, "idade": 27, "potencial": 85, "pe": "direito"},
   {"clube": "Internacional", "nome": "Sangaletti", "linha": "D", "forca": 77, "idade": 25, "potencial": 78, "posicao": "ZAG"},

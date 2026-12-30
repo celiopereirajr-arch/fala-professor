@@ -50,6 +50,7 @@
   {"clube": "Corinthians", "nome": "Lulinha", "linha": "A", "forca": 73, "idade": 17, "potencial": 78, "posicao": "PD", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Henrique Adriano", "linha": "D", "forca": 78, "idade": 20, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Internacional", "nome": "Taison", "linha": "A", "forca": 75, "idade": 19, "potencial": 86, "posicao": "PE", "tambem": ["MO"], "pe": "esquerdo"},
-  {"clube": "Boca Juniors", "nome": "Boselli", "linha": "A", "forca": 74, "idade": 22, "potencial": 83, "posicao": "CA", "pe": "direito"}
+  {"clube": "Boca Juniors", "nome": "Boselli", "linha": "A", "forca": 74, "idade": 22, "potencial": 83, "posicao": "CA", "pe": "direito"},
+  {"clube": "Grêmio", "nome": "Cássio Ramos", "linha": "G", "forca": 72, "idade": 20, "potencial": 86}
  ]
 }

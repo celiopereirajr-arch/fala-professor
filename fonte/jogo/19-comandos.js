@@ -22,6 +22,7 @@ buy(v,k){const p=get(+v),o=+k?$('of').value*1e3:ask(p),x=p.c;if(x===S.me||!canSe
  S.cash-=o;p.c=S.me;mk='';S.log.unshift(`${p.n} chega ${art0(S.t[x].n)==='a'?'da':'do'} ${S.t[x].n} por ${money(o)}`);save();draw();say(`${p.n} é seu!`)},
 sell(v){const p=get(+v);if(squad(S.me).length<=14)return say('Você precisa de pelo menos 14 jogadores.');if(p.o==='G'&&squad(S.me).filter(z=>z.o==='G').length<2)return say('É o seu único goleiro.');if(p.ask===S.y*100+S.r)return say('Você já ouviu oferta por ele nesta rodada.');p.ask=S.y*100+S.r;S.of={id:p.id,v:Math.round(val(p)*(.65+R()*.45))};draw()},
 ok(){const p=get(S.of.id),c=pick(S.t.filter(t=>t.id!==S.me));S.cash+=S.of.v;p.c=c.id;S.log.unshift(`${p.n} vai para ${art0(c.n)==='a'?'a':'o'} ${c.n} por ${money(S.of.v)}`);S.of=null;fixXI();save();draw();say(`Vendido ${art0(c.n)==='a'?'à':'ao'} ${c.n}.`)},
+gestor(){gestorUI()},gfaz(v){gestorFaz(v)},
 tk(v){S.tk=Math.max(5,Math.min(100,S.tk+ +v));save();draw()},cap(){if(S.cash<4e6)return say('Faltam fundos para a obra.');S.cash-=4e6;me().cap+=5000;save();draw()},
 ln(v){if(+v>0){if(S.loan>=10e6)return say('O banco não empresta mais.');S.loan+=2e6;S.cash+=2e6}else{if(!S.loan)return say('Você não deve nada.');if(S.cash<2e6)return say('Você não tem caixa para pagar.');S.loan-=2e6;S.cash-=2e6}save();draw()},
 add(){S.p.push(mk1('Novo jogador','M',70,20,0,edC));save();draw()},

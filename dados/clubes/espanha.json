@@ -63,7 +63,7 @@
    {"nome": "Correa", "linha": "A", "forca": 76, "idade": 20, "posicao": "CA", "pais": "Uruguai"}
   ]},
   {"nome": "Valencia", "cores": ["#ffffff", "#f28c1e"], "lugares": 49000, "jogadores": [
-   {"nome": "Zubizarreta", "linha": "G", "forca": 84, "idade": 33},
+   {"nome": "Zubizarreta", "linha": "G", "forca": 84, "idade": 33, "pe": "direito"},
    {"nome": "Bartual", "linha": "G", "forca": 74, "idade": 27},
    {"nome": "Camarasa", "linha": "D", "forca": 81, "idade": 28, "posicao": "ZAG"},
    {"nome": "Giner", "linha": "D", "forca": 79, "idade": 30, "posicao": "ZAG"},

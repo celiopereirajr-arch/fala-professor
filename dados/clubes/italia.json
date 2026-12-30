@@ -157,7 +157,7 @@
    {"nome": "Imbriani", "linha": "A", "forca": 74, "idade": 19, "posicao": "SA"}
   ]},
   {"nome": "Sampdoria", "cores": ["#1657a8", "#ffffff"], "lugares": 36000, "jogadores": [
-   {"nome": "Zenga", "linha": "G", "forca": 84, "idade": 35},
+   {"nome": "Zenga", "linha": "G", "forca": 84, "idade": 35, "pe": "direito"},
    {"nome": "Pagotto", "linha": "G", "forca": 74, "idade": 21},
    {"nome": "Mannini", "linha": "D", "forca": 80, "idade": 33, "posicao": "LD", "pe": "direito"},
    {"nome": "Mihajlović", "linha": "D", "forca": 86, "idade": 26, "potencial": 91, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "pais": "Sérvia"},

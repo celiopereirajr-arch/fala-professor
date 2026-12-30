@@ -2,7 +2,7 @@
  "pais": "França",
  "clubes": [
   {"nome": "PSG", "cores": ["#14305f", "#d6172b"], "lugares": 48000, "jogadores": [
-   {"nome": "Lama", "linha": "G", "forca": 88, "idade": 32},
+   {"nome": "Lama", "linha": "G", "forca": 88, "idade": 32, "pe": "direito"},
    {"nome": "Luc Borrelli", "linha": "G", "forca": 73, "idade": 30},
    {"nome": "Le Guen", "linha": "D", "forca": 82, "idade": 31, "posicao": "ZAG", "pe": "esquerdo"},
    {"nome": "Ngotty", "linha": "D", "forca": 81, "idade": 24, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},

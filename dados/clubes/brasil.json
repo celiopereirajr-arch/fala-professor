@@ -2,7 +2,7 @@
  "pais": "Brasil",
  "clubes": [
   {"nome": "Palmeiras", "cores": ["#0b6b3a", "#ffffff"], "lugares": 32000, "jogadores": [
-   {"nome": "Velloso", "linha": "G", "forca": 85, "idade": 26},
+   {"nome": "Velloso", "linha": "G", "forca": 85, "idade": 26, "pe": "direito"},
    {"nome": "Sérgio", "linha": "G", "forca": 77, "idade": 25, "pe": "direito"},
    {"nome": "Marcos", "linha": "G", "forca": 74, "idade": 21, "potencial": 90, "pe": "direito"},
    {"nome": "Cafu", "linha": "D", "forca": 88, "idade": 25, "potencial": 93, "posicao": "LD", "tambem": ["MD"], "ala": true, "pe": "direito"},
@@ -25,7 +25,7 @@
    {"nome": "Maurílio", "linha": "A", "forca": 75, "idade": 25, "posicao": "PD"}
   ]},
   {"nome": "Corinthians", "cores": ["#ffffff", "#111111"], "lugares": 38000, "jogadores": [
-   {"nome": "Ronaldo Giovanelli", "linha": "G", "forca": 82, "idade": 27},
+   {"nome": "Ronaldo Giovanelli", "linha": "G", "forca": 82, "idade": 27, "pe": "direito"},
    {"nome": "Vítor", "linha": "D", "forca": 77, "idade": 22, "posicao": "LD", "pe": "esquerdo"},
    {"nome": "Célio Silva", "linha": "D", "forca": 80, "idade": 27, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Henrique", "linha": "D", "forca": 78, "idade": 29, "posicao": "ZAG", "pe": "direito"},
@@ -42,7 +42,7 @@
    {"nome": "Clóvis", "linha": "A", "forca": 74, "idade": 25, "posicao": "CA"}
   ]},
   {"nome": "São Paulo", "cores": ["#ffffff", "#d01c1f"], "lugares": 75000, "jogadores": [
-   {"nome": "Zetti", "linha": "G", "forca": 85, "idade": 30},
+   {"nome": "Zetti", "linha": "G", "forca": 85, "idade": 30, "pe": "direito"},
    {"nome": "Rogério Ceni", "linha": "G", "forca": 74, "idade": 22, "potencial": 89, "pe": "direito"},
    {"nome": "Gilmar", "linha": "D", "forca": 76, "idade": 24, "posicao": "ZAG", "pe": "direito"},
    {"nome": "André Luiz", "linha": "D", "forca": 80, "idade": 20, "potencial": 84, "posicao": "LE", "pe": "esquerdo"},
@@ -93,7 +93,7 @@
    {"nome": "Aílton", "linha": "A", "forca": 74, "idade": 22, "posicao": "CA"}
   ]},
   {"nome": "Vasco", "cores": ["#111111", "#ffffff"], "lugares": 25000, "jogadores": [
-   {"nome": "Carlos Germano", "linha": "G", "forca": 84, "idade": 25},
+   {"nome": "Carlos Germano", "linha": "G", "forca": 84, "idade": 25, "pe": "esquerdo"},
    {"nome": "Márcio", "linha": "G", "forca": 72, "idade": 22},
    {"nome": "Pimentel", "linha": "D", "forca": 77, "idade": 22, "posicao": "LD", "pe": "direito"},
    {"nome": "Ricardo Rocha", "linha": "D", "forca": 82, "idade": 32, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},

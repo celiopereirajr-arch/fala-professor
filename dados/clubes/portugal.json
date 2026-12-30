@@ -23,7 +23,7 @@
    {"nome": "Lipcsei", "linha": "A", "forca": 77, "idade": 23, "posicao": "CA", "pais": "Hungria"}
   ]},
   {"nome": "Benfica", "cores": ["#e2231a", "#ffffff"], "lugares": 78000, "jogadores": [
-   {"nome": "Preud'homme", "linha": "G", "forca": 90, "idade": 36, "pais": "Bélgica"},
+   {"nome": "Preud'homme", "linha": "G", "forca": 90, "idade": 36, "pe": "direito", "pais": "Bélgica"},
    {"nome": "Neno", "linha": "G", "forca": 77, "idade": 33},
    {"nome": "Hélder Cristóvão", "linha": "D", "forca": 82, "idade": 24, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Ricardo Gomes", "linha": "D", "forca": 84, "idade": 30, "posicao": "ZAG", "pe": "os dois", "pais": "Brasil"},

@@ -92,6 +92,7 @@
   {"clube": "Atlético de Madrid", "nome": "Colsa", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "VOL", "pe": "direito"},
   {"clube": "Valencia", "nome": "Canobbio", "linha": "M", "forca": 75, "idade": 23, "potencial": 80, "posicao": "MO", "pe": "esquerdo", "pais": "Uruguai", "antes": 2000},
   {"clube": "Santos", "nome": "Ricardo Oliveira", "linha": "A", "forca": 82, "idade": 23, "potencial": 88, "posicao": "CA", "pe": "direito"},
+  {"clube": "Santos", "nome": "Nenê", "linha": "M", "forca": 79, "idade": 22, "potencial": 84, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Betis", "nome": "Doblas", "linha": "G", "forca": 74, "idade": 22, "potencial": 79, "pe": "direito", "antes": 2001},
   {"clube": "Celta", "nome": "Méndez", "linha": "D", "forca": 73, "idade": 32, "potencial": 74, "posicao": "LD", "ala": true, "pe": "direito", "pais": "Uruguai"},
   {"clube": "Celta", "nome": "Jandro", "linha": "M", "forca": 74, "idade": 24, "potencial": 75, "posicao": "MO", "tambem": ["SA"], "pe": "direito"},

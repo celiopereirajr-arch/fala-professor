@@ -2,7 +2,6 @@
  "ano": 2002,
  "jogadores": [
   {"clube": "Palmeiras", "nome": "Muñoz", "linha": "A", "forca": 77, "idade": 24, "potencial": 78, "posicao": "CA", "pe": "direito", "pais": "Colômbia"},
-  {"clube": "Palmeiras", "nome": "Nenê", "linha": "M", "forca": 78, "idade": 21, "potencial": 84, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "Ameli", "linha": "D", "forca": 81, "idade": 28, "potencial": 82, "posicao": "ZAG", "pe": "direito", "pais": "Argentina", "antes": 1996},
   {"clube": "Santos", "nome": "Leonardo", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Santos", "nome": "Bóvio", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito"},

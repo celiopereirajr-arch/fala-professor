@@ -96,6 +96,7 @@
   {"clube": "Cruzeiro", "nome": "Raniel", "linha": "A", "forca": 74, "idade": 21, "potencial": 77, "pe": "direito"},
   {"clube": "Fluminense", "nome": "Pedro Guilherme", "linha": "A", "forca": 75, "idade": 20, "potencial": 85, "posicao": "CA", "pe": "direito"},
   {"clube": "Internacional", "nome": "Iago Borduchi", "linha": "D", "forca": 75, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
+  {"clube": "Internacional", "nome": "Victor Cuesta", "linha": "D", "forca": 78, "idade": 29, "potencial": 79, "posicao": "ZAG", "pe": "esquerdo", "pais": "Argentina", "antes": 2022},
   {"clube": "Atlético-MG", "nome": "Bremer", "linha": "D", "forca": 79, "idade": 20, "potencial": 86, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Sampdoria", "nome": "Joachim Andersen", "linha": "D", "forca": 80, "idade": 21, "potencial": 86, "posicao": "ZAG", "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Sampdoria", "nome": "Nicola Murru", "linha": "D", "forca": 77, "idade": 23, "potencial": 81, "posicao": "LE", "pe": "esquerdo"},

@@ -4,7 +4,6 @@
   {"clube": "Corinthians", "nome": "Alessandro Cambalhota", "linha": "A", "forca": 74, "idade": 24, "potencial": 75, "pe": "direito"},
   {"clube": "Vasco", "nome": "Pedrinho", "linha": "M", "forca": 82, "idade": 20, "potencial": 82, "posicao": "MO", "tambem": ["ME", "PE", "SA"], "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Fabão", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Fluminense", "nome": "Paulo César", "linha": "D", "forca": 76, "idade": 19, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Júlio César", "linha": "G", "forca": 74, "idade": 18, "potencial": 93, "pe": "esquerdo"},
   {"clube": "Cruzeiro", "nome": "Gustavo", "linha": "D", "forca": 77, "idade": 18, "potencial": 77, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Scheidt", "linha": "D", "forca": 76, "idade": 22, "potencial": 80, "posicao": "ZAG", "pe": "esquerdo"},
@@ -82,7 +81,7 @@
   {"clube": "Celta", "nome": "Revivo", "linha": "M", "forca": 83, "idade": 26, "potencial": 85, "posicao": "MO", "pe": "esquerdo", "pais": "Israel"},
   {"clube": "Boca Juniors", "nome": "Serna", "linha": "M", "forca": 83, "idade": 30, "potencial": 84, "posicao": "VOL", "pe": "esquerdo", "pais": "Colômbia"},
   {"clube": "Boca Juniors", "nome": "Battaglia", "linha": "M", "forca": 77, "idade": 18, "potencial": 83, "posicao": "VOL", "tambem": ["MC", "MD"], "pe": "direito"},
-  {"clube": "Werder Bremen", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 25, "potencial": 88, "posicao": "CA", "pe": "esquerdo", "pais": "Brasil"},
+  {"clube": "Boca Juniors", "nome": "Ariel Rosada", "linha": "M", "forca": 71, "idade": 20, "potencial": 78, "posicao": "VOL", "pe": "direito", "antes": 2007},
   {"clube": "Valencia", "nome": "Ilie", "linha": "A", "forca": 85, "idade": 24, "potencial": 87, "posicao": "SA", "tambem": ["CA"], "pe": "direito", "pais": "Romênia"},
   {"clube": "Valencia", "nome": "Cristiano Lucarelli", "linha": "A", "forca": 81, "idade": 23, "potencial": 85, "posicao": "CA", "pe": "direito", "pais": "Itália"},
   {"clube": "Vasco", "nome": "Henrique", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
@@ -97,6 +96,7 @@
   {"clube": "Rangers", "nome": "Neil McCann", "linha": "A", "forca": 79, "idade": 24, "potencial": 80, "posicao": "PE", "pe": "esquerdo"},
   {"clube": "Sevilla", "nome": "Nicolás Olivera", "linha": "A", "forca": 73, "idade": 20, "potencial": 80, "posicao": "SA", "pe": "os dois", "pais": "Uruguai"},
   {"clube": "Bordeaux", "nome": "Hervé Alicarte", "linha": "D", "forca": 78, "idade": 24, "potencial": 79, "posicao": "ZAG", "pe": "esquerdo"},
-  {"clube": "Roma", "nome": "Pierre Womé", "linha": "D", "forca": 76, "idade": 19, "potencial": 84, "posicao": "LE", "pe": "esquerdo", "pais": "Camarões"}
+  {"clube": "Roma", "nome": "Pierre Womé", "linha": "D", "forca": 76, "idade": 19, "potencial": 84, "posicao": "LE", "pe": "esquerdo", "pais": "Camarões"},
+  {"clube": "São Paulo", "nome": "Edu", "linha": "A", "forca": 75, "idade": 19, "potencial": 83, "posicao": "SA", "pe": "direito", "antes": 2003}
  ]
 }

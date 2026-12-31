@@ -30,6 +30,8 @@
   {"clube": "Betis", "nome": "Luis Fernández", "linha": "D", "forca": 78, "idade": 24, "potencial": 78, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Santos", "nome": "Marcos Assunção", "linha": "M", "forca": 77, "idade": 20, "potencial": 86, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Santos", "nome": "Daniel", "linha": "D", "forca": 72, "idade": 22, "potencial": 76, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito", "antes": 1998},
+  {"clube": "Santos", "nome": "Gustavo Nery", "linha": "D", "forca": 72, "idade": 19, "potencial": 80, "posicao": "LE", "pe": "esquerdo", "antes": 2001},
+  {"clube": "Santos", "nome": "Baiano", "linha": "D", "forca": 68, "idade": 17, "potencial": 78, "posicao": "LD", "pe": "direito", "antes": 2003},
   {"clube": "Betis", "nome": "Benjamín", "linha": "M", "forca": 77, "idade": 24, "potencial": 79, "posicao": "MD", "pe": "esquerdo"},
   {"clube": "Marseille", "nome": "Ecker", "linha": "D", "forca": 77, "idade": 26, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Bayern", "nome": "Élber", "linha": "A", "forca": 85, "idade": 24, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Brasil"},
@@ -54,11 +56,14 @@
   {"clube": "Sevilla", "nome": "Velasco", "linha": "D", "forca": 71, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2000},
   {"clube": "Flamengo", "nome": "Bruno Quadros", "linha": "D", "forca": 70, "idade": 19, "potencial": 76, "posicao": "ZAG", "pe": "direito", "antes": 2001},
   {"clube": "Flamengo", "nome": "Gilberto", "linha": "D", "forca": 77, "idade": 20, "potencial": 84, "posicao": "LE", "pe": "esquerdo"},
+  {"clube": "Flamengo", "nome": "Paulo César", "linha": "D", "forca": 68, "idade": 17, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 1998},
   {"clube": "Newcastle", "nome": "Robert", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "França", "antes": 1999},
   {"clube": "Valencia", "nome": "Javier Farinós", "linha": "M", "forca": 75, "idade": 18, "potencial": 85, "posicao": "VOL", "pe": "direito"},
   {"clube": "Liverpool", "nome": "David Thompson", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "MC", "pe": "direito"},
   {"clube": "PSV", "nome": "Marc Degryse", "linha": "A", "forca": 79, "idade": 31, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Bélgica"},
   {"clube": "Barcelona", "nome": "Laurent Blanc", "linha": "D", "forca": 86, "idade": 31, "potencial": 87, "posicao": "ZAG", "pe": "direito", "pais": "França"},
-  {"clube": "Grêmio", "nome": "Mauro Galvão", "linha": "D", "forca": 83, "idade": 35, "potencial": 84, "posicao": "ZAG", "pe": "direito"}
+  {"clube": "Grêmio", "nome": "Mauro Galvão", "linha": "D", "forca": 83, "idade": 35, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "Guarani", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 23, "potencial": 88, "posicao": "CA", "pe": "esquerdo", "antes": 1998},
+  {"clube": "Guarani", "nome": "Renato Dirnei", "linha": "M", "forca": 73, "idade": 17, "potencial": 84, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "antes": 2004}
  ]
 }

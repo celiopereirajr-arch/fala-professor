@@ -75,6 +75,7 @@
   {"clube": "Internacional", "nome": "Valdívia Wanderson", "linha": "M", "forca": 75, "idade": 20, "potencial": 78, "posicao": "MO", "pe": "direito"},
   {"clube": "Internacional", "nome": "Rodrigo Dourado", "linha": "M", "forca": 75, "idade": 20, "potencial": 81, "posicao": "VOL", "pe": "direito"},
   {"clube": "Internacional", "nome": "Charles Aránguiz", "linha": "M", "forca": 83, "idade": 25, "potencial": 85, "posicao": "MC", "pe": "direito", "pais": "Chile"},
+  {"clube": "Internacional", "nome": "Jair", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "VOL", "pe": "direito", "antes": 2019},
   {"clube": "Grêmio", "nome": "Luan Vieira", "linha": "A", "forca": 78, "idade": 21, "potencial": 85, "posicao": "SA", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Grêmio", "nome": "Pedro Geromel", "linha": "D", "forca": 80, "idade": 29, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Corinthians", "nome": "Malcom Oliveira", "linha": "A", "forca": 74, "idade": 17, "potencial": 84, "posicao": "PD", "tambem": ["MO"], "pe": "esquerdo"},

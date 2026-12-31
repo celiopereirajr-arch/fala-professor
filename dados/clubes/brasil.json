@@ -217,7 +217,7 @@
    {"nome": "Éder Aleixo", "linha": "M", "forca": 77, "idade": 38, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Carlos", "linha": "M", "forca": 74, "idade": 25, "potencial": 75, "posicao": "VOL", "tambem": ["ZAG"], "pe": "direito"},
    {"nome": "Renaldo", "linha": "A", "forca": 82, "idade": 25, "potencial": 83, "posicao": "CA", "pe": "direito"},
-   {"nome": "Euller", "linha": "A", "forca": 82, "idade": 24, "potencial": 85, "posicao": "PD", "tambem": ["PE", "SA"], "pe": "direito"},
+   {"nome": "Euller", "linha": "A", "forca": 82, "idade": 24, "potencial": 85, "posicao": "PD", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Reinaldo", "linha": "A", "forca": 75, "idade": 19, "potencial": 78, "posicao": "CA", "pe": "direito"},
    {"nome": "Clayton", "linha": "A", "forca": 70, "idade": 19, "potencial": 76, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Humberto", "linha": "G", "forca": 70, "idade": 22, "potencial": 73, "pe": "direito"}

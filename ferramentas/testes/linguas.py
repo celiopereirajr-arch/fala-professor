@@ -1,4 +1,4 @@
-# Percorre o jogo inteiro noutra língua e lista o que ficou em português. Uso: linguas.py <língua> [temporadas] [clube]
+# Percorre o jogo inteiro em outra língua e lista o que ficou em português. Uso: linguas.py <língua> [temporadas] [clube]
 from base95 import *
 P="""async([anos,dif])=>{const E=__e,A=E('A'),w=()=>new Promise(r=>setTimeout(r,0)),fal=new Set();
 const nomes=new Set();[...E('BASE'),...[]].forEach(l=>{const a=l.split('|');nomes.add(a[0]);a.slice(5).forEach(t=>t.split(',').forEach(z=>nomes.add(z.replace(/ \\d.*$/,''))))});E('NOVOS').forEach(l=>nomes.add(l.split('|')[2]));E('TREI').forEach(n=>nomes.add(n));E('NTREI').forEach(n=>nomes.add(n[1]));

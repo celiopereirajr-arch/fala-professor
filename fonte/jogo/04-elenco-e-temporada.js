@@ -4,7 +4,7 @@ function load1(l,i){const a=l.split('|');[5,6,7,8].forEach((x,j)=>a[x]&&a[x].spl
 // Carreiras ainda em 1995/96 recebem quem faltava nos elencos (8.2). Quem já está lá não muda
 // Acerta em 1995 quem estava com idade ou posição errada e tira dos outros clubes quem não jogava lá
 function corrige95(){const da=(n,o,b)=>S.p.find(p=>p.n===n&&p.o===o&&S.y-p.a===b);COR95[0].forEach(([n,o,b,l,a,pt])=>{const p=da(n,o,b);if(p){p.o=l;if(S.y===1995){p.a=a;p.pt=Math.max(p.s,pt||p.s)}}});COR95[1].forEach(([n,o,b])=>{const p=da(n,o,b);if(p&&p.c!==S.me&&canSell(p))S.p.splice(S.p.indexOf(p),1)});S.mk=(S.mk||[]).filter(get)}
-function completa(){const tem=new Set(S.p.map(p=>p.n+'|'+p.o+'|'+(S.y-p.a))),v=S.p;S.p=[];BASE.forEach(load1);const l=S.p.filter(p=>!tem.has(p.n+'|'+p.o+'|'+(1995-p.a)));S.p=v;l.forEach(p=>{p.b=p.s;S.p.push(p)})}
+function completa(so){const tem=new Set(S.p.map(p=>p.n+'|'+p.o+'|'+(S.y-p.a))),v=S.p;S.p=[];BASE.forEach(load1);const l=S.p.filter(p=>(!so||so.includes(p.n))&&!tem.has(p.n+'|'+p.o+'|'+(1995-p.a)));S.p=v;l.forEach(p=>{p.b=p.s;S.p.push(p)})}
 const hope=p=>p.a<=21&&p.pt-p.s>=7;
 // Virada do ano: jovens se aproximam do potencial, veteranos caem, alguns param e chegam revelações
 function years(){const bye=[],hi=[];S.p.forEach(p=>{p.a++;const gap=p.pt-p.s,d=p.a<=23?Math.round(Math.max(0,gap)*(.12+R()*.2))+ri(-1,1):p.a<=27?Math.round(Math.max(0,gap)*(.1+R()*.2))+ri(-1,1):p.a<=31?ri(-1,1):p.a<=33?ri(-1,0):p.a<=35?ri(-2,0):ri(-4,-1),k=p.o==='G'?Math.max(d,p.a<37?ri(-1,1):-3):d;p.s=clamp(p.s+k,55,98);p.pt=Math.max(p.pt,p.s);if(p.a>30)p.pt=p.s});
@@ -41,7 +41,7 @@ function fixtures(ids){const a=[...ids].sort(()=>R()-.5),n=a.length,r=[];for(let
 // Em cada divisão só dois clubes alternam sempre casa e fora. O seu troca de lugar com um deles, antes da primeira rodada
 function alterna(){const f=S.fx[me().d0],l=S.t.filter(t=>t.d0===me().d0).map(t=>t.id).filter(c=>{const v=f.map(g=>g.some(m=>m[0]===c));return v.every((x,i)=>!i||x!==v[i-1])});if(!l.length||l.includes(S.me))return;const o=pick(l),q=c=>c===o?S.me:c===S.me?o:c;S.fx[me().d0]=f.map(g=>g.map(([h,a])=>[q(h),q(a)]))}
 function season(){S.r=0;S.t.forEach(t=>Object.assign(t,{pt:0,v:0,e:0,d:0,gp:0,gc:0}));S.p.forEach(p=>{p.g=0;p.e=100;p.x=0;p.ca=0;p.ev=0;p.tr=0;p.b=p.s;p.ns=0;p.sb=0;delete p.sc});S.fx=[0,1,2,3,4,5].map(d=>fixtures(S.t.filter(t=>t.d0===d).map(t=>t.id)));if(me())alterna();S.conf=Math.round(52+((S.conf??60)-50)*.4+ri(-4,6));S.warn=0;S.res=[];[...(S.vac||[])].forEach(trocaTr);S.vac=[];S.jg=[];S.p.forEach(p=>{p.gt=0});delete S.avr;delete S.avp;novaTaca();market()}
-function newGame(name,team){G=null;S={v:1,v82:1,v91:1,cn:{},hd:modo,v2:1,v3:1,v5:1,v6:1,v7:1,v8:1,v9:1,v10:1,v11:1,hist:[],name,y:1995,nid:1,t:[],p:[],log:[],loan:0,form:'4-4-2',sty:0,xi:[],conf:60,mk:[]};
+function newGame(name,team){G=null;S={v:1,v82:1,v92:1,cn:{},hd:modo,v2:1,v3:1,v5:1,v6:1,v7:1,v8:1,v9:1,v10:1,v11:1,hist:[],name,y:1995,nid:1,t:[],p:[],log:[],loan:0,form:'4-4-2',sty:0,xi:[],conf:60,mk:[]};
  BASE.forEach((l,i)=>{const a=l.split('|');S.t.push({id:i,n:a[0],k:a[1],c1:a[2],c2:a[3],cap:+a[4]});load1(l,i)});
  RANK.forEach((c,i)=>S.t[c].d0=Math.floor(i/10));
  S.me=team==='x'?pick(S.t.filter(t=>t.d0===5)).id:+team;take(S.me);S.rep=Math.max(16,fameFor(S.me));season();tab='time';save();draw()}

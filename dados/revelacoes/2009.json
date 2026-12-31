@@ -22,7 +22,7 @@
   {"clube": "Marseille", "nome": "André Ayew", "linha": "A", "forca": 78, "idade": 19, "potencial": 85, "posicao": "CA", "tambem": ["MO", "ME", "MD"], "pe": "esquerdo", "pais": "Gana"},
   {"clube": "Vasco", "nome": "Philippe Coutinho", "linha": "M", "forca": 75, "idade": 17, "potencial": 90, "posicao": "MO", "tambem": ["MC", "PE", "PD"], "pe": "direito"},
   {"clube": "São Paulo", "nome": "Oscar", "linha": "M", "forca": 75, "idade": 18, "potencial": 86, "posicao": "MO", "tambem": ["MC"], "pe": "direito"},
-  {"clube": "Real Madrid", "nome": "Nacho Fernández", "linha": "D", "forca": 74, "idade": 19, "potencial": 86, "posicao": "ZAG", "tambem": ["LD", "LE"]},
+  {"clube": "Real Madrid", "nome": "Nacho Fernández", "linha": "D", "forca": 74, "idade": 19, "potencial": 86, "posicao": "ZAG", "tambem": ["LD", "LE"], "pe": "direito"},
   {"clube": "Barcelona", "nome": "Thiago Alcântara", "linha": "M", "forca": 76, "idade": 18, "potencial": 90, "posicao": "MO", "tambem": ["MC", "VOL"], "pe": "direito"},
   {"clube": "Atlético de Madrid", "nome": "De Gea", "linha": "G", "forca": 78, "idade": 18, "potencial": 93, "pe": "direito"},
   {"clube": "Betis", "nome": "Beñat Etxebarria", "linha": "M", "forca": 76, "idade": 22, "potencial": 85, "posicao": "MC", "pe": "direito"},
@@ -48,7 +48,7 @@
   {"clube": "Corinthians", "nome": "Boquita", "linha": "M", "forca": 74, "idade": 19, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Santos", "nome": "André Felipe", "linha": "A", "forca": 75, "idade": 18, "potencial": 80, "posicao": "CA", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Caio Canedo", "linha": "A", "forca": 73, "idade": 19, "potencial": 77, "posicao": "CA", "pe": "direito"},
-  {"clube": "Cruzeiro", "nome": "Henrique Pacheco", "linha": "M", "forca": 78, "idade": 24, "potencial": 80, "posicao": "VOL"},
+  {"clube": "Cruzeiro", "nome": "Henrique Pacheco", "linha": "M", "forca": 78, "idade": 24, "potencial": 80, "posicao": "VOL", "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Marino", "linha": "M", "forca": 73, "idade": 20, "potencial": 77, "posicao": "MO"},
   {"clube": "Parma", "nome": "Mirante", "linha": "G", "forca": 78, "idade": 26, "potencial": 81, "pe": "direito"}
  ]

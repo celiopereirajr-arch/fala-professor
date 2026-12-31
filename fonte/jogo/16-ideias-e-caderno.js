@@ -13,6 +13,8 @@ const casaB=v=>[0,3,7,12,19,27,36,47,60,75].filter(q=>v>=q).length,xp=()=>S.xp??
 const zona=q=>q.o+(q.x<35?'e':q.x>65?'d':'c');
 // Lateral por dentro: lateral de pé trocado na LE ou na LD, com o ponta do mesmo lado de pé natural
 const invertido=(C,q)=>{const n=sr(q.p),f=pe(q.p);if(q.o!=='D'||q.p.o!=='D'||!(n&&'ed'.includes(n)||ala(q.p))||f!=='D'&&f!=='E')return false;const e=f==='D';return q.k===(e?'e':'d')&&C.some(a=>a.o==='A'&&(e?a.x<40:a.x>60)&&pe(a.p)===(e?'E':'D'))};
+// Mezzala: meia aberto (ME ou MD) de pé trocado, com o meia central mais perto dele de pé natural desse lado
+const mezzala=C=>{const c=C.filter(q=>q.k==='c'&&q.o==='M');return C.find(q=>{const e=q.k==='l',m=c.length&&c.reduce((a,b)=>Math.abs(b.x-q.x)<Math.abs(a.x-q.x)?b:a);return q.o==='M'&&(e||q.k==='r')&&m&&q.p.o!=='D'&&q.q>=.95&&m.q>=.95&&pe(q.p)===(e?'D':'E')&&pe(m.p)===(e?'E':'D')})};
 function ideias(s,C,t){const y=S.y,o={},n=k=>C.filter(q=>q.o===k).length,dD=n('D'),dM=n('M'),dA=n('A'),fora=C.filter(q=>q.o!=='G'),cen=q=>q.x>27&&q.x<73,L=k=>sr(k)||'-';
  if(MODA().filter(f=>f===s.f).length>1&&fora.length===10&&fora.every(q=>q.q>=.95)&&(S.coh??50)>=72)o.moda=null;
  const al=C.filter(q=>q.o==='M'&&!cen(q)&&'ed'.includes(L(q.p)));if(dD===3&&al.length>=2)o.alas=null;
@@ -22,6 +24,7 @@ function ideias(s,C,t){const y=S.y,o={},n=k=>C.filter(q=>q.o===k).length,dD=n('D
  const rg=C.find(q=>q.k==='v'&&'colr'.includes(L(q.p)));if(rg&&dD>=3)o.regista=rg.i;
  const mz=C.find(q=>q.o==='D'&&q.p.o==='M'&&(q.k?q.k==='z':cen(q)));if(mz&&s.sty>=0)o.constroi=mz.i;
  const pd=y>=2010&&C.find(q=>invertido(C,q));if(pd)o.pordentro=pd.i;
+ const ml=mezzala(C);if(ml)o.mezzala=ml.i;
  if(s.sty>0&&(media(C.map(q=>q.p.e))||0)>=82)o.pressao=null;
  if(s.sty<0&&S.olh?.dif>1&&C.some(q=>q.o==='A'&&!cen(q)))o.contra=null;
  if(t&&S.olh&&s.sty<=0){const m=sombra(C,S.olh,t);if(m?.ok)o.marca=m.m}

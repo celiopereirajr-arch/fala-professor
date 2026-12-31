@@ -2,7 +2,7 @@
  "ano": 2019,
  "jogadores": [
   {"clube": "Napoli", "nome": "Di Lorenzo", "linha": "D", "forca": 82, "idade": 25, "potencial": 86, "posicao": "LD", "tambem": ["ZAG", "MD"], "pe": "direito"},
-  {"clube": "Borussia Dortmund", "nome": "Gio Reyna", "linha": "M", "forca": 74, "idade": 16, "potencial": 84, "posicao": "MO", "tambem": ["PD"], "pais": "Estados Unidos"},
+  {"clube": "Borussia Dortmund", "nome": "Gio Reyna", "linha": "M", "forca": 74, "idade": 16, "potencial": 84, "posicao": "MO", "tambem": ["PD"], "pe": "direito", "pais": "Estados Unidos"},
   {"clube": "Borussia Dortmund", "nome": "Erling Haaland", "linha": "A", "forca": 84, "idade": 19, "potencial": 97, "posicao": "CA", "pe": "esquerdo", "pais": "Noruega"},
   {"clube": "Bordeaux", "nome": "Toma Bašić", "linha": "M", "forca": 76, "idade": 22, "potencial": 80, "posicao": "MC", "tambem": ["VOL"], "pe": "esquerdo", "pais": "Croácia"},
   {"clube": "Blackburn", "nome": "Ben Brereton Díaz", "linha": "A", "forca": 76, "idade": 20, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Chile"},
@@ -77,6 +77,6 @@
   {"clube": "Cruzeiro", "nome": "Cacá", "linha": "D", "forca": 74, "idade": 20, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Fluminense", "nome": "João Pedro", "linha": "A", "forca": 75, "idade": 17, "potencial": 88, "posicao": "SA", "tambem": ["MO", "CA"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Marcos Paulo Costa", "linha": "A", "forca": 74, "idade": 18, "potencial": 78, "posicao": "CA", "pe": "direito"},
-  {"clube": "Internacional", "nome": "Nonato Lucena", "linha": "M", "forca": 74, "idade": 21, "potencial": 77}
+  {"clube": "Internacional", "nome": "Nonato Lucena", "linha": "M", "forca": 74, "idade": 21, "potencial": 77, "pe": "direito"}
  ]
 }

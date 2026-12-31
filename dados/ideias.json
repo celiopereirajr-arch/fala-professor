@@ -1,7 +1,7 @@
 {
  "segmentos": {
   "Defesa e cobertura": ["marca", "libero", "zona", "contra"],
-  "Espaço e movimento": ["alas", "so1", "trocado", "falso9", "pordentro", "troca"],
+  "Espaço e movimento": ["alas", "so1", "trocado", "falso9", "pordentro", "mezzala", "troca"],
   "Método e bola": ["moda", "regista", "constroi", "ensaio", "posse"],
   "Corpo e pressão": ["rodizio", "garotada", "preparo", "pressao", "gegen", "banco"]
  },
@@ -14,6 +14,7 @@
   "regista": {"nome": "Volante que arma", "o_que_e": "Um meia de criação jogando de volante, na frente da zaga.", "pista": "O primeiro passe decide como começa o ataque.", "jogos": 5, "ataque": 0.8, "defesa": 0.2, "valor_ate": [[2004, 3], [2012, 2]], "nomes": "Andrea Pirlo · Milan"},
   "constroi": {"nome": "Zagueiro que constrói", "o_que_e": "Um homem do meio jogando na zaga, sem fechar o time.", "pista": "Quem está atrás vê o campo inteiro.", "jogos": 5, "ataque": 0.7, "defesa": 0.3, "valor_ate": [[2010, 3], [2018, 2]], "nomes": "Wilson Piazza · 1970"},
   "pordentro": {"nome": "Lateral por dentro", "o_que_e": "Um lateral que joga por dentro, como homem a mais no meio.", "pista": "O lateral não precisa morar na lateral.", "jogos": 6, "ataque": 0.8, "defesa": 0.5, "valor_ate": [[2013, 3], [2020, 2]], "nomes": "Philipp Lahm · Pep Guardiola · Bayern"},
+  "mezzala": {"nome": "Mezzala", "o_que_e": "Um meia aberto de pé trocado, com um meia central ao lado de pé natural daquele lado.", "pista": "Perto da linha, há quem prefira morar no meio.", "jogos": 5, "ataque": 0.8, "defesa": 0.3, "valor_ate": [[2011, 3], [2021, 2]], "nomes": "Nicolò Barella · Inter"},
   "pressao": {"nome": "Marcação no campo deles", "o_que_e": "Postura ofensiva quase o jogo todo, com o time inteiro cheio de fôlego.", "pista": "O melhor lugar para roubar a bola é perto do gol deles.", "jogos": 5, "ataque": 0.8, "defesa": 0.5, "valor_ate": [[2007, 3], [2014, 2]], "nomes": "Rinus Michels · Arrigo Sacchi"},
   "contra": {"nome": "Fechado e rápido", "o_que_e": "Postura defensiva contra um time mais forte, com alguém aberto na frente.", "pista": "Ter a bola nem sempre é ter o jogo.", "jogos": 4, "ataque": 0.6, "defesa": 0.7, "valor_ate": [[2003, 1], [2012, 2]], "nomes": "José Mourinho · Inter · 2010"},
   "marca": {"nome": "Sombra do craque", "o_que_e": "Um bom marcador no caminho do craque deles.", "pista": "Quando um homem só decide o jogo, alguém pode passar a tarde ao lado dele.", "jogos": 3, "ataque": 0, "defesa": 1.1, "valor_ate": [[1999, 2]], "nomes": "Berti Vogts · 1974"},

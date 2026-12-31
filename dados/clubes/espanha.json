@@ -71,7 +71,10 @@
   {"nome": "Valencia", "cores": ["#ffffff", "#f28c1e"], "lugares": 49000, "treinador": "Luis Aragonés", "jogadores": [
    {"nome": "Zubizarreta", "linha": "G", "forca": 85, "idade": 33, "pe": "direito"},
    {"nome": "Bartual", "linha": "G", "forca": 74, "idade": 23, "potencial": 76},
+   {"nome": "Palop", "linha": "G", "forca": 72, "idade": 21, "potencial": 80, "pe": "direito"},
    {"nome": "Camarasa", "linha": "D", "forca": 81, "idade": 28, "posicao": "ZAG", "pe": "direito"},
+   {"nome": "Patxi Ferreira", "linha": "D", "forca": 80, "idade": 28, "posicao": "ZAG", "pe": "direito"},
+   {"nome": "Javi Navarro", "linha": "D", "forca": 73, "idade": 21, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Otero", "linha": "D", "forca": 79, "idade": 26, "potencial": 80, "posicao": "LD", "tambem": ["ZAG", "LE"], "pe": "direito"},
    {"nome": "Romero", "linha": "D", "forca": 78, "idade": 24, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Engonga", "linha": "M", "forca": 80, "idade": 29, "posicao": "VOL", "pe": "direito"},
@@ -169,6 +172,7 @@
   {"nome": "Celta", "cores": ["#8cc6ec", "#ffffff"], "lugares": 32000, "treinador": "Carlos Aimar", "jogadores": [
    {"nome": "Villanueva", "linha": "G", "forca": 76, "idade": 27},
    {"nome": "Prats", "linha": "G", "forca": 77, "idade": 24, "potencial": 79, "pe": "direito"},
+   {"nome": "Aragoneses", "linha": "G", "forca": 65, "idade": 18, "potencial": 73, "pe": "direito"},
    {"nome": "Míchel Salgado", "linha": "D", "forca": 75, "idade": 19, "potencial": 89, "posicao": "LD", "tambem": ["MD"], "pe": "direito"},
    {"nome": "Alejo", "linha": "D", "forca": 77, "idade": 27, "posicao": "LD", "pe": "direito"},
    {"nome": "Patxi Salinas", "linha": "D", "forca": 79, "idade": 31, "posicao": "ZAG", "pe": "esquerdo"},

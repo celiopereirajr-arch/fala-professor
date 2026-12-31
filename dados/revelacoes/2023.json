@@ -55,7 +55,7 @@
   {"clube": "Palmeiras", "nome": "Luis Guilherme", "linha": "M", "forca": 73, "idade": 17, "potencial": 82, "posicao": "MD", "pe": "esquerdo"},
   {"clube": "Grêmio", "nome": "Nathan Fernandes", "linha": "A", "forca": 73, "idade": 18, "potencial": 80, "posicao": "PD", "pe": "direito"},
   {"clube": "Atlético-MG", "nome": "Alisson Santana", "linha": "A", "forca": 73, "idade": 18, "potencial": 80, "posicao": "PD", "pe": "esquerdo"},
-  {"clube": "Cruzeiro", "nome": "Kaiki Bruno", "linha": "D", "forca": 73, "idade": 20, "potencial": 80, "posicao": "LE"},
+  {"clube": "Cruzeiro", "nome": "Kaiki Bruno", "linha": "D", "forca": 73, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Fluminense", "nome": "Kauã Elias", "linha": "A", "forca": 73, "idade": 17, "potencial": 82, "posicao": "CA", "pe": "direito"}
  ]
 }

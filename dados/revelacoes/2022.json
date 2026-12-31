@@ -24,7 +24,7 @@
   {"clube": "Juventus", "nome": "Kenan Yıldız", "linha": "A", "forca": 72, "idade": 17, "potencial": 90, "posicao": "PE", "tambem": ["MO"], "pe": "os dois", "pais": "Turquia"},
   {"clube": "Juventus", "nome": "Dean Huijsen", "linha": "D", "forca": 71, "idade": 17, "potencial": 89, "posicao": "ZAG", "pe": "os dois", "pais": "Espanha"},
   {"clube": "Milan", "nome": "De Ketelaere", "linha": "M", "forca": 79, "idade": 21, "potencial": 86, "posicao": "MO", "tambem": ["SA", "MC", "PE", "CA"], "pe": "esquerdo", "pais": "Bélgica"},
-  {"clube": "Lazio", "nome": "Luca Romero", "linha": "A", "forca": 73, "idade": 17, "potencial": 78, "pais": "Argentina"},
+  {"clube": "Lazio", "nome": "Luca Romero", "linha": "A", "forca": 73, "idade": 17, "potencial": 78, "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Roma", "nome": "Benjamin Tahirović", "linha": "M", "forca": 72, "idade": 19, "potencial": 79, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Bósnia"},
   {"clube": "Fiorentina", "nome": "Michael Kayode", "linha": "D", "forca": 72, "idade": 18, "potencial": 83, "posicao": "LD", "pe": "direito"},
   {"clube": "Bayern", "nome": "Mathys Tel", "linha": "A", "forca": 75, "idade": 17, "potencial": 85, "posicao": "CA", "pe": "direito", "pais": "França"},

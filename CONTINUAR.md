@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **10.0** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.1** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -11,7 +11,7 @@ Resumo do que foi decidido até a versão **10.0** (31/12/2026). O jogo está no
 5. Publicar no artefato `claude/index.html` e `claude/dados.js`.
 6. Ler no log da montagem do Vercel as linhas `SUGESTAO` e `SUGESTOES por decidir`. Contar ao Celito; ele decide. A decisão fica em `dados/sugestoes.json`. **Não são lidas desde a 8.9.**
 
-Correção de jogador de 1995 que tem que valer também em carreira em andamento: `dados/correcoes1995.json`. A cada leva nova, trocar a marca `v91` por `v92` (e assim por diante) em todos os lugares em que aparece em `fonte/jogo/`, senão a carreira acha que já aplicou. Antes, tirar de `sai` quem voltou aos dados: a leva inteira roda de novo e apagaria esse jogador.
+Correção de jogador de 1995 que tem que valer também em carreira em andamento: `dados/correcoes1995.json`. A cada leva nova, trocar a marca `v92` por `v93` (e assim por diante) em todos os lugares em que aparece em `fonte/jogo/`, senão a carreira acha que já aplicou. Antes, tirar de `sai` quem voltou aos dados: a leva inteira roda de novo e apagaria esse jogador.
 
 ## Decisões que valem sempre
 
@@ -28,10 +28,15 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Treinadores: cada time começa com o real de 1995 e há sempre um de fora, que assume quando o jogador é demitido ou recusa um convite. Saem no ano em que pararam ou morreram; ex-jogadores entram quando começaram de verdade.
 - A carreira passa de 2026 sem jogadores novos, até o número mínimo, e termina com um parabéns e "Confira a sua história". Essa tela fica como está.
 - Lateral por dentro: de 2010 em diante, lateral de origem na LE ou na LD, de pé trocado, com o ponta do mesmo lado de pé natural. Não exige posição alternativa no meio, e lateral escalado de volante ou meia não conta. Rende 20% a mais que o bônus normal do cartão. Não explicar isso no jogo. Teste: `ferramentas/testes/lateral.py`.
+- Mezzala: meia aberto (ME ou MD) de pé trocado, com o meia central mais perto dele de pé natural daquele lado. Vale desde 1995, não conta ambidestro nem lateral. Teste: `ferramentas/testes/mezzala.py`.
+- Recomeçar carreira (Editor e tela final): leva o caderno, as medalhas e o nível; elenco e o que o time aprendeu começam do zero. A carreira antiga continua salva, e um resumo dela fica em `S.arq`, em História, Feitos. Teste: `ferramentas/testes/recomeco.py`.
+- Vários treinadores no mesmo aparelho: boa ideia, mas não agora.
 - Os cartões do caderno ficam em `S.cn`; `S.cd` é a lista de treinadores. Até a 9.7 dividiam o mesmo lugar e as medalhas sumiam ao reabrir a carreira. Teste: `ferramentas/testes/medalhas.py`.
 - Dicas do caderno mostram a pista, não a resposta.
 - História em subdivisões; tela comprida se divide.
 - Desenhos dos goleiros e ícones dos troféus ficam como estão.
+- Pés que ainda faltam: o Celito vai buscar. Lista tirada dos dados: quem não tem `pe`. Celta começa com 16 jogadores; Mariano Hoyas, Tárraga e Desio esperam o pé para entrar.
+- Clément (Lyon, 2000) deve ser o Jérémy Clément, de 1984: a idade e o ano não batem. Conferir antes de mexer.
 - Jogador sem pé conhecido: destro só quando o Celito mandou (os quatro da 9.5).
 - Pessoal, de portfólio, sem fins comerciais. Um repositório por jogo.
 
@@ -47,4 +52,5 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Alguns sites bloqueiam leitura automática (national-football-teams, zerozero, ogol, leballonrond, cruzeiropedia): usar só o que aparece na busca, sem insistir.
 - Não repetir consultas em massa à Wikimedia.
 - Não abrir arquivos cifrados do Football Manager (`.fmf`) nem baixar o Championship Manager 01/02.
+- Para o pé, deram certo: a ficha da Wikipédia em português, a propriedade P8006 do Wikidata, o FotMob e as bases FIFA 07 a 14 (Big-Data-FC/datasets no GitHub).
 - Bases já usadas: Transfermarkt compilado por salimt, FIFA/EA FC, Championship Manager 97/98, Wikidata, imprensa da época.

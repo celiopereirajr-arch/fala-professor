@@ -4,7 +4,7 @@
   {"clube": "Napoli", "nome": "Alex Meret", "linha": "G", "forca": 79, "idade": 21, "potencial": 86, "pe": "esquerdo"},
   {"clube": "Sampdoria", "nome": "Emil Audero", "linha": "G", "forca": 78, "idade": 21, "potencial": 82, "pe": "direito", "pais": "Indonésia"},
   {"clube": "Borussia Dortmund", "nome": "Manuel Akanji", "linha": "D", "forca": 80, "idade": 22, "potencial": 87, "posicao": "ZAG", "pe": "direito", "pais": "Suíça"},
-  {"clube": "Borussia Dortmund", "nome": "Jacob Bruun Larsen", "linha": "M", "forca": 75, "idade": 19, "potencial": 79, "posicao": "PE", "tambem": ["MD", "CA"], "pais": "Dinamarca"},
+  {"clube": "Borussia Dortmund", "nome": "Jacob Bruun Larsen", "linha": "M", "forca": 75, "idade": 19, "potencial": 79, "posicao": "PE", "tambem": ["MD", "CA"], "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Rangers", "nome": "Ryan Kent", "linha": "A", "forca": 77, "idade": 21, "potencial": 81, "posicao": "PE", "tambem": ["MD"], "pe": "direito", "pais": "Inglaterra"},
   {"clube": "Rangers", "nome": "Connor Goldson", "linha": "D", "forca": 78, "idade": 25, "potencial": 80, "posicao": "ZAG", "pe": "direito", "pais": "Inglaterra"},
   {"clube": "Feyenoord", "nome": "Justin Bijlow", "linha": "G", "forca": 74, "idade": 20, "potencial": 83, "pe": "direito"},
@@ -12,7 +12,7 @@
   {"clube": "Atlético de Madrid", "nome": "Rodri Hernández", "linha": "M", "forca": 82, "idade": 22, "potencial": 95, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Chelsea", "nome": "Kepa Arrizabalaga", "linha": "G", "forca": 81, "idade": 23, "potencial": 84, "pe": "direito", "pais": "Espanha"},
   {"clube": "Real Madrid", "nome": "Sergio Reguilón", "linha": "D", "forca": 77, "idade": 21, "potencial": 83, "posicao": "LE", "pe": "esquerdo"},
-  {"clube": "Real Madrid", "nome": "Fede Valverde", "linha": "M", "forca": 78, "idade": 20, "potencial": 91, "posicao": "MC", "tambem": ["MD", "LD", "VOL"], "pais": "Uruguai"},
+  {"clube": "Real Madrid", "nome": "Fede Valverde", "linha": "M", "forca": 78, "idade": 20, "potencial": 91, "posicao": "MC", "tambem": ["MD", "LD", "VOL"], "pe": "direito", "pais": "Uruguai"},
   {"clube": "Barcelona", "nome": "Riqui Puig", "linha": "M", "forca": 73, "idade": 19, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Valencia", "nome": "Lee Kang-in", "linha": "M", "forca": 73, "idade": 17, "potencial": 84, "posicao": "PD", "tambem": ["MO", "ME"], "pe": "esquerdo", "pais": "Coreia do Sul"},
   {"clube": "Betis", "nome": "Loren Morón", "linha": "A", "forca": 77, "idade": 24, "potencial": 79, "posicao": "CA", "pe": "direito"},
@@ -29,7 +29,7 @@
   {"clube": "Inter", "nome": "Lautaro Martínez", "linha": "A", "forca": 80, "idade": 21, "potencial": 91, "posicao": "CA", "pe": "direito", "pais": "Argentina"},
   {"clube": "Inter", "nome": "Federico Dimarco", "linha": "D", "forca": 74, "idade": 20, "potencial": 87, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo"},
   {"clube": "Lazio", "nome": "Joaquín Correa", "linha": "A", "forca": 80, "idade": 24, "potencial": 82, "posicao": "SA", "tambem": ["MO", "ME", "MD", "CA"], "pe": "direito", "pais": "Argentina"},
-  {"clube": "Roma", "nome": "Nicolò Zaniolo", "linha": "M", "forca": 77, "idade": 19, "potencial": 84, "posicao": "MO", "tambem": ["PD", "MD"]},
+  {"clube": "Roma", "nome": "Nicolò Zaniolo", "linha": "M", "forca": 77, "idade": 19, "potencial": 84, "posicao": "MO", "tambem": ["PD", "MD"], "pe": "esquerdo"},
   {"clube": "Roma", "nome": "Bryan Cristante", "linha": "M", "forca": 80, "idade": 23, "potencial": 84, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito"},
   {"clube": "Fiorentina", "nome": "Dušan Vlahović", "linha": "A", "forca": 74, "idade": 18, "potencial": 87, "posicao": "CA", "pe": "esquerdo", "pais": "Sérvia"},
   {"clube": "Parma", "nome": "Alessandro Bastoni", "linha": "D", "forca": 75, "idade": 19, "potencial": 90, "posicao": "ZAG", "pe": "esquerdo"},
@@ -66,6 +66,6 @@
   {"clube": "Atlético-MG", "nome": "Emerson Royal", "linha": "D", "forca": 75, "idade": 19, "potencial": 82, "posicao": "LD", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Murilo Cerqueira", "linha": "D", "forca": 75, "idade": 21, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Ibañez", "linha": "D", "forca": 74, "idade": 19, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Internacional", "nome": "Nico López", "linha": "A", "forca": 79, "idade": 24, "potencial": 81, "posicao": "PD", "tambem": ["PE", "MO", "CA"], "pais": "Uruguai"}
+  {"clube": "Internacional", "nome": "Nico López", "linha": "A", "forca": 79, "idade": 24, "potencial": 81, "posicao": "PD", "tambem": ["PE", "MO", "CA"], "pe": "esquerdo", "pais": "Uruguai"}
  ]
 }

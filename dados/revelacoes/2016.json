@@ -49,7 +49,7 @@
   {"clube": "Ajax", "nome": "Justin Kluivert", "linha": "A", "forca": 74, "idade": 17, "potencial": 84, "posicao": "PD", "tambem": ["MO", "ME", "PE"], "pe": "direito"},
   {"clube": "Porto", "nome": "Diogo Jota", "linha": "A", "forca": 78, "idade": 19, "potencial": 88, "posicao": "PE", "tambem": ["CA"], "pe": "direito"},
   {"clube": "Porto", "nome": "Felipe Monteiro", "linha": "D", "forca": 80, "idade": 27, "potencial": 83, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
-  {"clube": "Benfica", "nome": "Álex Grimaldo", "linha": "D", "forca": 78, "idade": 20, "potencial": 88, "posicao": "LE", "tambem": ["ME"], "pais": "Espanha"},
+  {"clube": "Benfica", "nome": "Álex Grimaldo", "linha": "D", "forca": 78, "idade": 20, "potencial": 88, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo", "pais": "Espanha"},
   {"clube": "Sporting", "nome": "Bas Dost", "linha": "A", "forca": 83, "idade": 27, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Holanda"},
   {"clube": "Celtic", "nome": "Moussa Dembélé", "linha": "A", "forca": 79, "idade": 20, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "França"},
   {"clube": "Celtic", "nome": "Scott Sinclair", "linha": "M", "forca": 80, "idade": 27, "potencial": 81, "posicao": "ME", "pe": "direito", "pais": "Inglaterra"},

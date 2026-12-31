@@ -43,7 +43,7 @@
    {"nome": "Del Piero", "linha": "A", "forca": 90, "idade": 20, "potencial": 96, "posicao": "SA", "tambem": ["MO", "ME", "PE", "CA"], "pe": "direito"},
    {"nome": "Vialli", "linha": "A", "forca": 91, "idade": 31, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Ravanelli", "linha": "A", "forca": 89, "idade": 26, "posicao": "CA", "pe": "esquerdo"},
-   {"nome": "Padovano", "linha": "A", "forca": 82, "idade": 29, "posicao": "PE"},
+   {"nome": "Padovano", "linha": "A", "forca": 82, "idade": 29, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Lombardo", "linha": "A", "forca": 84, "idade": 29, "posicao": "PD", "pe": "direito"}
   ]},
   {"nome": "Inter", "cores": ["#0b4ea2", "#111111"], "lugares": 85000, "treinador": "Ottavio Bianchi", "jogadores": [
@@ -182,7 +182,7 @@
    {"nome": "Salsano", "linha": "M", "forca": 76, "idade": 32, "posicao": "MC"},
    {"nome": "Invernizzi", "linha": "M", "forca": 76, "idade": 32},
    {"nome": "Mancini", "linha": "A", "forca": 91, "idade": 30, "posicao": "SA", "tambem": ["MO", "CA"], "pe": "direito"},
-   {"nome": "Maniero", "linha": "A", "forca": 80, "idade": 22, "potencial": 84, "posicao": "CA"},
+   {"nome": "Maniero", "linha": "A", "forca": 80, "idade": 22, "potencial": 84, "posicao": "CA", "pe": "direito"},
    {"nome": "Bellucci", "linha": "A", "forca": 77, "idade": 20, "potencial": 80, "posicao": "CA", "pe": "direito"},
    {"nome": "Carparelli", "linha": "A", "forca": 69, "idade": 19, "potencial": 75, "posicao": "SA", "pe": "direito"}
   ]}

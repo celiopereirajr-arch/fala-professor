@@ -30,7 +30,7 @@
   {"nome": "Barcelona", "cores": ["#a01445", "#1b4595"], "lugares": 115000, "treinador": "Johan Cruyff", "jogadores": [
    {"nome": "Busquets", "linha": "G", "forca": 78, "idade": 28},
    {"nome": "Lopetegui", "linha": "G", "forca": 77, "idade": 28},
-   {"nome": "Nadal", "linha": "D", "forca": 86, "idade": 29, "posicao": "ZAG", "tambem": ["VOL"]},
+   {"nome": "Nadal", "linha": "D", "forca": 86, "idade": 29, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito"},
    {"nome": "Abelardo", "linha": "D", "forca": 85, "idade": 25, "potencial": 87, "posicao": "ZAG", "tambem": ["LD", "VOL"], "pe": "direito"},
    {"nome": "Ferrer", "linha": "D", "forca": 85, "idade": 25, "potencial": 86, "posicao": "LD", "pe": "direito"},
    {"nome": "Sergi", "linha": "D", "forca": 86, "idade": 23, "potencial": 89, "posicao": "LE", "pe": "esquerdo"},
@@ -45,7 +45,7 @@
    {"nome": "Roger García", "linha": "M", "forca": 76, "idade": 18, "potencial": 82, "posicao": "MO", "tambem": ["ME"], "pe": "esquerdo"},
    {"nome": "De la Peña", "linha": "M", "forca": 80, "idade": 19, "potencial": 87, "posicao": "MO", "tambem": ["VOL", "SA"], "pe": "direito"},
    {"nome": "Kodro", "linha": "A", "forca": 85, "idade": 28, "posicao": "CA", "pe": "direito", "pais": "Bósnia"},
-   {"nome": "Jordi Cruyff", "linha": "A", "forca": 82, "idade": 21, "potencial": 83, "posicao": "PE", "pais": "Holanda"},
+   {"nome": "Jordi Cruyff", "linha": "A", "forca": 82, "idade": 21, "potencial": 83, "posicao": "PE", "pe": "direito", "pais": "Holanda"},
    {"nome": "Óscar García", "linha": "A", "forca": 80, "idade": 22, "potencial": 83, "posicao": "SA", "tambem": ["MO"], "pe": "direito"},
    {"nome": "Angoy", "linha": "G", "forca": 73, "idade": 29},
    {"nome": "Cuéllar", "linha": "A", "forca": 78, "idade": 22, "potencial": 80, "posicao": "PE", "pe": "esquerdo"}

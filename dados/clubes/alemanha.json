@@ -88,7 +88,7 @@
    {"nome": "Rost", "linha": "G", "forca": 74, "idade": 22, "potencial": 85, "pe": "direito"},
    {"nome": "Beiersdorfer", "linha": "D", "forca": 78, "idade": 31, "posicao": "ZAG"},
    {"nome": "Ramzy", "linha": "D", "forca": 77, "idade": 18, "potencial": 85, "posicao": "ZAG", "pe": "direito", "pais": "Egito"},
-   {"nome": "Júnior Baiano", "linha": "D", "forca": 81, "idade": 23, "potencial": 84, "posicao": "ZAG", "pais": "Brasil"},
+   {"nome": "Júnior Baiano", "linha": "D", "forca": 81, "idade": 25, "potencial": 84, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
    {"nome": "Borowka", "linha": "D", "forca": 78, "idade": 33, "posicao": "ZAG"},
    {"nome": "Lellek", "linha": "D", "forca": 74, "idade": 24, "potencial": 76},
    {"nome": "Wolter", "linha": "D", "forca": 78, "idade": 32, "posicao": "ZAG"},

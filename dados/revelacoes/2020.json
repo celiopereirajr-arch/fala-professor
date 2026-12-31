@@ -17,6 +17,7 @@
   {"clube": "Valencia", "nome": "Yunus Musah", "linha": "M", "forca": 73, "idade": 17, "potencial": 83, "posicao": "MC", "tambem": ["VOL", "MO", "ME", "MD"], "pe": "direito", "pais": "Estados Unidos"},
   {"clube": "Betis", "nome": "Rodri Sánchez", "linha": "M", "forca": 74, "idade": 20, "potencial": 80, "posicao": "PD", "pe": "esquerdo"},
   {"clube": "Celta", "nome": "Gabri Veiga", "linha": "M", "forca": 72, "idade": 18, "potencial": 84, "posicao": "MO", "pe": "direito"},
+  {"clube": "Celta", "nome": "Miguel Baeza", "linha": "M", "forca": 70, "idade": 20, "potencial": 76, "posicao": "MC", "pe": "esquerdo", "antes": 2022},
   {"clube": "Manchester United", "nome": "Amad Diallo", "linha": "A", "forca": 75, "idade": 18, "potencial": 86, "posicao": "PD", "tambem": ["MO"], "pe": "esquerdo", "pais": "Costa do Marfim"},
   {"clube": "Arsenal", "nome": "Gabriel Magalhães", "linha": "D", "forca": 80, "idade": 22, "potencial": 89, "posicao": "ZAG", "pe": "esquerdo", "pais": "Brasil"},
   {"clube": "Arsenal", "nome": "Emile Smith Rowe", "linha": "M", "forca": 77, "idade": 20, "potencial": 82, "posicao": "MO", "tambem": ["PE", "PD"], "pe": "direito"},
@@ -43,6 +44,7 @@
   {"clube": "PSV", "nome": "Noni Madueke", "linha": "A", "forca": 74, "idade": 18, "potencial": 86, "posicao": "PD", "tambem": ["CA"], "pe": "esquerdo", "pais": "Inglaterra"},
   {"clube": "Porto", "nome": "Evanilson", "linha": "A", "forca": 77, "idade": 20, "potencial": 86, "posicao": "CA", "pe": "direito", "pais": "Brasil"},
   {"clube": "Porto", "nome": "Taremi", "linha": "A", "forca": 83, "idade": 28, "potencial": 86, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Irã"},
+  {"clube": "Porto", "nome": "Francisco Conceição", "linha": "A", "forca": 72, "idade": 17, "potencial": 86, "posicao": "PD", "tambem": ["MO"], "pe": "esquerdo", "antes": 2023},
   {"clube": "Benfica", "nome": "Darwin Núñez", "linha": "A", "forca": 80, "idade": 21, "potencial": 86, "posicao": "CA", "pe": "direito", "pais": "Uruguai"},
   {"clube": "Benfica", "nome": "Gonçalo Ramos", "linha": "A", "forca": 75, "idade": 19, "potencial": 87, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
   {"clube": "Sporting", "nome": "Pedro Gonçalves", "linha": "M", "forca": 81, "idade": 22, "potencial": 86, "posicao": "PE", "tambem": ["MO", "PD"], "pe": "direito"},
@@ -53,7 +55,6 @@
   {"clube": "River Plate", "nome": "Enzo Fernández", "linha": "M", "forca": 75, "idade": 19, "potencial": 90, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito"},
   {"clube": "Flamengo", "nome": "João Gomes", "linha": "M", "forca": 74, "idade": 19, "potencial": 85, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Santos", "nome": "Ângelo Gabriel", "linha": "A", "forca": 72, "idade": 15, "potencial": 81, "posicao": "PD", "pe": "esquerdo"},
-  {"clube": "São Paulo", "nome": "Brenner Souza", "linha": "A", "forca": 76, "idade": 20, "potencial": 81, "posicao": "CA", "pe": "direito"},
   {"clube": "Corinthians", "nome": "Lucas Piton", "linha": "D", "forca": 74, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Danilo Santos", "linha": "M", "forca": 77, "idade": 19, "potencial": 85, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Patrick de Paula", "linha": "M", "forca": 77, "idade": 21, "potencial": 79, "posicao": "VOL", "pe": "esquerdo"},
@@ -64,6 +65,7 @@
   {"clube": "Fluminense", "nome": "André Trindade", "linha": "M", "forca": 74, "idade": 19, "potencial": 84, "posicao": "VOL", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Martinelli Santos", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Internacional", "nome": "Yuri Alberto", "linha": "A", "forca": 77, "idade": 19, "potencial": 84, "posicao": "CA", "pe": "direito"},
-  {"clube": "Internacional", "nome": "Caio Vidal", "linha": "A", "forca": 73, "idade": 20, "potencial": 76, "posicao": "PE", "pe": "direito"}
+  {"clube": "Internacional", "nome": "Caio Vidal", "linha": "A", "forca": 73, "idade": 20, "potencial": 76, "posicao": "PE", "pe": "direito"},
+  {"clube": "Internacional", "nome": "Johnny Cardoso", "linha": "M", "forca": 72, "idade": 18, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Estados Unidos", "antes": 2022}
  ]
 }

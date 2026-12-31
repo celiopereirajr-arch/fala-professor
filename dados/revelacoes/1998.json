@@ -35,6 +35,7 @@
   {"clube": "Cruzeiro", "nome": "Geovanni", "linha": "M", "forca": 74, "idade": 18, "potencial": 81, "posicao": "MO", "pe": "direito"},
   {"clube": "Internacional", "nome": "Lúcio", "linha": "D", "forca": 79, "idade": 20, "potencial": 88, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Monaco", "nome": "Sagnol", "linha": "D", "forca": 84, "idade": 21, "potencial": 84, "posicao": "LD", "pe": "direito"},
+  {"clube": "Monaco", "nome": "Julien Rodriguez", "linha": "D", "forca": 71, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2002},
   {"clube": "Bayern", "nome": "Salihamidžić", "linha": "D", "forca": 82, "idade": 21, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "Bósnia"},
   {"clube": "Bayern", "nome": "Linke", "linha": "D", "forca": 83, "idade": 28, "potencial": 84, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito", "antes": 1996},
   {"clube": "Bayern", "nome": "Jeremies", "linha": "M", "forca": 83, "idade": 24, "potencial": 87, "posicao": "VOL", "pe": "direito", "antes": 1996},
@@ -80,6 +81,7 @@
   {"clube": "Valencia", "nome": "Ilie", "linha": "A", "forca": 85, "idade": 24, "potencial": 87, "posicao": "SA", "tambem": ["CA"], "pe": "direito", "pais": "Romênia"},
   {"clube": "Vasco", "nome": "Henrique", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Zaragoza", "nome": "Mondragón", "linha": "G", "forca": 85, "idade": 27, "potencial": 86, "pe": "direito", "pais": "Colômbia", "antes": 1996},
-  {"clube": "Juventus", "nome": "Perrotta", "linha": "M", "forca": 75, "idade": 20, "potencial": 82, "posicao": "MO", "tambem": ["MC", "ME", "MD"], "pe": "direito", "antes": 2002}
+  {"clube": "Juventus", "nome": "Perrotta", "linha": "M", "forca": 75, "idade": 20, "potencial": 82, "posicao": "MO", "tambem": ["MC", "ME", "MD"], "pe": "direito", "antes": 2002},
+  {"clube": "Juventus", "nome": "Zalayeta", "linha": "A", "forca": 72, "idade": 19, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Uruguai", "antes": 2003}
  ]
 }

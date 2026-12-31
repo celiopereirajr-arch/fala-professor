@@ -38,11 +38,9 @@
   {"clube": "Lyon", "nome": "Malick Fofana", "linha": "A", "forca": 75, "idade": 18, "potencial": 86, "posicao": "PE", "pe": "direito", "pais": "Bélgica"},
   {"clube": "Ajax", "nome": "Mika Godts", "linha": "A", "forca": 72, "idade": 18, "potencial": 85, "posicao": "PE", "pe": "direito", "pais": "Bélgica"},
   {"clube": "PSV", "nome": "Malik Tillman", "linha": "M", "forca": 78, "idade": 21, "potencial": 84, "posicao": "MO", "tambem": ["MC", "PE", "CA"], "pe": "direito", "pais": "Estados Unidos"},
-  {"clube": "Porto", "nome": "Francisco Conceição", "linha": "A", "forca": 77, "idade": 20, "potencial": 86, "posicao": "PD", "tambem": ["MO"], "pe": "esquerdo"},
   {"clube": "Benfica", "nome": "Orkun Kökçü", "linha": "M", "forca": 81, "idade": 22, "potencial": 85, "posicao": "MC", "tambem": ["MO"], "pe": "os dois", "pais": "Turquia"},
   {"clube": "Sporting", "nome": "Gyökeres", "linha": "A", "forca": 84, "idade": 25, "potencial": 90, "posicao": "CA", "tambem": ["ME", "MD"], "pe": "direito", "pais": "Suécia"},
   {"clube": "Celtic", "nome": "Yang Hyun-jun", "linha": "A", "forca": 74, "idade": 21, "potencial": 78, "posicao": "PD", "tambem": ["PE"], "pe": "direito", "pais": "Coreia do Sul"},
-  {"clube": "Galatasaray", "nome": "Victor Nelsson", "linha": "D", "forca": 79, "idade": 24, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Boca Juniors", "nome": "Aaron Anselmino", "linha": "D", "forca": 73, "idade": 18, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Kevin Zenón", "linha": "M", "forca": 76, "idade": 22, "potencial": 80, "posicao": "PE", "pe": "esquerdo"},
   {"clube": "River Plate", "nome": "Claudio Echeverri", "linha": "M", "forca": 74, "idade": 17, "potencial": 84, "posicao": "MO", "pe": "direito"},
@@ -56,6 +54,7 @@
   {"clube": "Grêmio", "nome": "Nathan Fernandes", "linha": "A", "forca": 73, "idade": 18, "potencial": 80, "posicao": "PD", "pe": "direito"},
   {"clube": "Atlético-MG", "nome": "Alisson Santana", "linha": "A", "forca": 73, "idade": 18, "potencial": 80, "posicao": "PD", "pe": "esquerdo"},
   {"clube": "Cruzeiro", "nome": "Kaiki Bruno", "linha": "D", "forca": 73, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
-  {"clube": "Fluminense", "nome": "Kauã Elias", "linha": "A", "forca": 73, "idade": 17, "potencial": 82, "posicao": "CA", "pe": "direito"}
+  {"clube": "Fluminense", "nome": "Kauã Elias", "linha": "A", "forca": 73, "idade": 17, "potencial": 82, "posicao": "CA", "pe": "direito"},
+  {"clube": "Deportivo", "nome": "David Mella", "linha": "A", "forca": 74, "idade": 18, "potencial": 82, "posicao": "PD", "pe": "esquerdo", "antes": 2025}
  ]
 }

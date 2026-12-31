@@ -37,7 +37,6 @@
   {"clube": "Monaco", "nome": "Thomas Lemar", "linha": "M", "forca": 78, "idade": 19, "potencial": 86, "posicao": "MO", "tambem": ["SA", "MC", "ME", "MD"], "pe": "esquerdo"},
   {"clube": "Monaco", "nome": "Kylian Mbappé", "linha": "A", "forca": 76, "idade": 16, "potencial": 97, "posicao": "CA", "tambem": ["PE", "PD"], "pe": "direito"},
   {"clube": "Marseille", "nome": "Georges-Kévin Nkoudou", "linha": "A", "forca": 77, "idade": 20, "potencial": 79, "posicao": "PE", "pe": "direito", "pais": "Camarões"},
-  {"clube": "Lyon", "nome": "Rachid Ghezzal", "linha": "M", "forca": 77, "idade": 23, "potencial": 81, "posicao": "PD", "tambem": ["PE"], "pe": "esquerdo", "pais": "Argélia"},
   {"clube": "Ajax", "nome": "Donny van de Beek", "linha": "M", "forca": 75, "idade": 18, "potencial": 87, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito"},
   {"clube": "Ajax", "nome": "André Onana", "linha": "G", "forca": 75, "idade": 19, "potencial": 86, "pe": "direito", "pais": "Camarões"},
   {"clube": "PSV", "nome": "Steven Bergwijn", "linha": "A", "forca": 74, "idade": 17, "potencial": 85, "posicao": "PE", "tambem": ["PD"], "pe": "direito"},

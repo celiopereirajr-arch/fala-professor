@@ -14,6 +14,7 @@
   {"clube": "Rangers", "nome": "Steven Naismith", "linha": "A", "forca": 76, "idade": 20, "potencial": 81, "posicao": "SA", "tambem": ["MO", "CA", "ME"], "pe": "direito"},
   {"clube": "Feyenoord", "nome": "Luigi Bruins", "linha": "M", "forca": 74, "idade": 20, "potencial": 76, "posicao": "MO", "tambem": ["ME"], "pe": "direito"},
   {"clube": "Sevilla", "nome": "Seydou Keita", "linha": "M", "forca": 82, "idade": 27, "potencial": 85, "posicao": "VOL", "tambem": ["MC", "ME"], "pe": "esquerdo", "pais": "Mali"},
+  {"clube": "Sevilla", "nome": "Federico Fazio", "linha": "D", "forca": 72, "idade": 20, "potencial": 82, "posicao": "ZAG", "pe": "direito", "pais": "Argentina", "antes": 2011},
   {"clube": "Ajax", "nome": "Luis Suárez", "linha": "A", "forca": 83, "idade": 20, "potencial": 96, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Uruguai"},
   {"clube": "Bayern", "nome": "Toni Kroos", "linha": "M", "forca": 76, "idade": 17, "potencial": 95, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito"},
   {"clube": "Inter", "nome": "Balotelli", "linha": "A", "forca": 76, "idade": 17, "potencial": 89, "posicao": "CA", "pe": "direito"},
@@ -51,6 +52,7 @@
   {"clube": "Palmeiras", "nome": "Henrique Adriano", "linha": "D", "forca": 78, "idade": 20, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Internacional", "nome": "Taison", "linha": "A", "forca": 75, "idade": 19, "potencial": 86, "posicao": "PE", "tambem": ["MO", "ME"], "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Boselli", "linha": "A", "forca": 74, "idade": 22, "potencial": 83, "posicao": "CA", "pe": "direito"},
-  {"clube": "Grêmio", "nome": "Cássio Ramos", "linha": "G", "forca": 72, "idade": 20, "potencial": 86, "pe": "esquerdo"}
+  {"clube": "Grêmio", "nome": "Cássio Ramos", "linha": "G", "forca": 72, "idade": 20, "potencial": 86, "pe": "esquerdo"},
+  {"clube": "Zaragoza", "nome": "Javier Paredes", "linha": "D", "forca": 73, "idade": 25, "potencial": 77, "posicao": "LE", "pe": "esquerdo", "antes": 2011}
  ]
 }

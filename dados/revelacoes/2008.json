@@ -27,6 +27,7 @@
   {"clube": "Manchester United", "nome": "Welbeck", "linha": "A", "forca": 74, "idade": 17, "potencial": 84, "posicao": "CA", "tambem": ["ME", "PE", "SA"], "pe": "direito"},
   {"clube": "Newcastle", "nome": "Coloccini", "linha": "D", "forca": 81, "idade": 26, "potencial": 84, "posicao": "ZAG", "pe": "direito", "pais": "Argentina"},
   {"clube": "Middlesbrough", "nome": "Joe Bennett", "linha": "D", "forca": 72, "idade": 18, "potencial": 79, "posicao": "LE", "pe": "esquerdo"},
+  {"clube": "Middlesbrough", "nome": "Marvin Emnes", "linha": "A", "forca": 71, "idade": 20, "potencial": 77, "posicao": "PD", "tambem": ["CA", "MO"], "pe": "direito", "pais": "Holanda", "antes": 2010},
   {"clube": "Liverpool", "nome": "Ngog", "linha": "A", "forca": 74, "idade": 19, "potencial": 79, "posicao": "CA", "pe": "direito", "pais": "França"},
   {"clube": "Monaco", "nome": "Nkoulou", "linha": "D", "forca": 75, "idade": 18, "potencial": 85, "posicao": "ZAG", "pe": "direito", "pais": "Camarões"},
   {"clube": "Monaco", "nome": "Ruffier", "linha": "G", "forca": 77, "idade": 21, "potencial": 86, "pe": "direito"},
@@ -34,11 +35,9 @@
   {"clube": "Valencia", "nome": "Pablo Hernández", "linha": "M", "forca": 77, "idade": 23, "potencial": 85, "posicao": "PD", "tambem": ["MO", "ME"], "pe": "direito"},
   {"clube": "Betis", "nome": "Mehmet Aurélio", "linha": "M", "forca": 80, "idade": 30, "potencial": 80, "posicao": "VOL", "pe": "direito", "pais": "Turquia"},
   {"clube": "Deportivo", "nome": "Aranzubia", "linha": "G", "forca": 80, "idade": 28, "potencial": 82, "pe": "direito"},
-  {"clube": "Ajax", "nome": "Urby Emanuelson", "linha": "D", "forca": 78, "idade": 22, "potencial": 83, "posicao": "LE", "tambem": ["MC", "VOL", "ME"], "pe": "esquerdo"},
   {"clube": "Ajax", "nome": "Van der Wiel", "linha": "D", "forca": 75, "idade": 20, "potencial": 84, "posicao": "LD", "tambem": ["ZAG"], "pe": "direito"},
   {"clube": "PSV", "nome": "Marcellis", "linha": "D", "forca": 74, "idade": 20, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Benfica", "nome": "Sidnei", "linha": "D", "forca": 75, "idade": 18, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
-  {"clube": "Sporting", "nome": "Yannick Djaló", "linha": "A", "forca": 77, "idade": 22, "potencial": 81, "posicao": "SA", "tambem": ["MD", "MO"], "pe": "direito"},
   {"clube": "Celtic", "nome": "Samaras", "linha": "A", "forca": 78, "idade": 23, "potencial": 82, "posicao": "PE", "tambem": ["CA"], "pe": "direito", "pais": "Grécia"},
   {"clube": "Botafogo", "nome": "Wellington Paulista", "linha": "A", "forca": 78, "idade": 24, "potencial": 79, "posicao": "CA", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Guilherme Gusmão", "linha": "A", "forca": 77, "idade": 19, "potencial": 82, "posicao": "CA", "pe": "os dois"},
@@ -51,6 +50,7 @@
   {"clube": "Boca Juniors", "nome": "Mouche", "linha": "A", "forca": 74, "idade": 21, "potencial": 80, "posicao": "PD", "tambem": ["PE", "CA"], "pe": "esquerdo"},
   {"clube": "Atlético-MG", "nome": "Renan Oliveira", "linha": "M", "forca": 73, "idade": 18, "potencial": 77, "posicao": "ME", "pe": "direito"},
   {"clube": "Celta", "nome": "Michu", "linha": "A", "forca": 76, "idade": 22, "potencial": 85, "posicao": "CA", "tambem": ["MO"], "pe": "esquerdo"},
-  {"clube": "Kaiserslautern", "nome": "Lakić", "linha": "A", "forca": 77, "idade": 24, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Croácia"}
+  {"clube": "Kaiserslautern", "nome": "Lakić", "linha": "A", "forca": 77, "idade": 24, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Croácia"},
+  {"clube": "West Ham", "nome": "Freddie Sears", "linha": "A", "forca": 70, "idade": 18, "potencial": 77, "posicao": "CA", "tambem": ["MD", "ME"], "pe": "direito", "antes": 2010}
  ]
 }

@@ -60,7 +60,6 @@
   {"clube": "São Paulo", "nome": "Éder Militão", "linha": "D", "forca": 76, "idade": 19, "potencial": 90, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
   {"clube": "Corinthians", "nome": "Pedrinho Victor", "linha": "M", "forca": 75, "idade": 19, "potencial": 81, "posicao": "MD", "pe": "esquerdo"},
   {"clube": "Botafogo", "nome": "Matheus Fernandes", "linha": "M", "forca": 74, "idade": 19, "potencial": 79, "posicao": "VOL", "pe": "direito"},
-  {"clube": "Atlético-MG", "nome": "Marcos Rocha", "linha": "D", "forca": 78, "idade": 28, "potencial": 79, "posicao": "LD", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Raniel", "linha": "A", "forca": 74, "idade": 21, "potencial": 77, "pe": "direito"},
   {"clube": "Fluminense", "nome": "Pedro Guilherme", "linha": "A", "forca": 75, "idade": 20, "potencial": 85, "posicao": "CA", "pe": "direito"},
   {"clube": "Internacional", "nome": "Iago Borduchi", "linha": "D", "forca": 75, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"}

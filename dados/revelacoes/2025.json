@@ -57,8 +57,6 @@
   {"clube": "Sevilla", "nome": "José Ángel Carmona", "linha": "D", "forca": 79, "idade": 23, "potencial": 83, "posicao": "LD", "tambem": ["ZAG"], "pe": "direito"},
   {"clube": "Sevilla", "nome": "Akor Adams", "linha": "A", "forca": 78, "idade": 25, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Nigéria"},
   {"clube": "Zaragoza", "nome": "Pau Sans", "linha": "A", "forca": 76, "idade": 20, "potencial": 82, "posicao": "PD", "tambem": ["CA"], "pe": "direito"},
-  {"clube": "Deportivo", "nome": "Yeremay Hernández", "linha": "A", "forca": 79, "idade": 22, "potencial": 84, "posicao": "PE", "pe": "direito"},
-  {"clube": "Deportivo", "nome": "David Mella", "linha": "A", "forca": 77, "idade": 20, "potencial": 82, "posicao": "PD", "pe": "esquerdo"},
   {"clube": "Betis", "nome": "Valentín Gómez", "linha": "D", "forca": 79, "idade": 22, "potencial": 84, "posicao": "ZAG", "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Betis", "nome": "Nelson Deossa", "linha": "M", "forca": 78, "idade": 25, "potencial": 80, "posicao": "MC", "pe": "esquerdo", "pais": "Colômbia"},
   {"clube": "Celta", "nome": "Javi Rodríguez", "linha": "D", "forca": 79, "idade": 22, "potencial": 82, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},

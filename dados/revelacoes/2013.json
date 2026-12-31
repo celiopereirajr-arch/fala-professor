@@ -60,6 +60,7 @@
   {"clube": "Cruzeiro", "nome": "Everton Ribeiro", "linha": "M", "forca": 82, "idade": 24, "potencial": 86, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Cruzeiro", "nome": "Ricardo Goulart", "linha": "M", "forca": 80, "idade": 22, "potencial": 84, "posicao": "MO", "tambem": ["CA"], "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Mayke", "linha": "D", "forca": 76, "idade": 20, "potencial": 81, "posicao": "LD", "pe": "direito"},
+  {"clube": "Cruzeiro", "nome": "Alisson Euler", "linha": "A", "forca": 72, "idade": 20, "potencial": 80, "posicao": "PD", "pe": "direito", "antes": 2016},
   {"clube": "Atlético-MG", "nome": "Jemerson", "linha": "D", "forca": 74, "idade": 21, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Samuel Rosa", "linha": "A", "forca": 73, "idade": 22, "potencial": 76, "posicao": "CA", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Wesley Lopes", "linha": "M", "forca": 76, "idade": 26, "potencial": 77, "posicao": "MD", "pe": "direito"},

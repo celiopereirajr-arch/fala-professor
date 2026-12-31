@@ -49,6 +49,7 @@
   {"clube": "Deportivo", "nome": "Songo'o", "linha": "G", "forca": 85, "idade": 32, "potencial": 86, "pe": "direito", "pais": "Camarões"},
   {"clube": "Borussia Dortmund", "nome": "Lambert", "linha": "M", "forca": 81, "idade": 27, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Escócia"},
   {"clube": "Sevilla", "nome": "Velasco", "linha": "D", "forca": 71, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2000},
-  {"clube": "Flamengo", "nome": "Bruno Quadros", "linha": "D", "forca": 70, "idade": 19, "potencial": 76, "posicao": "ZAG", "pe": "direito", "antes": 2001}
+  {"clube": "Flamengo", "nome": "Bruno Quadros", "linha": "D", "forca": 70, "idade": 19, "potencial": 76, "posicao": "ZAG", "pe": "direito", "antes": 2001},
+  {"clube": "Newcastle", "nome": "Robert", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "França", "antes": 1999}
  ]
 }

@@ -3,7 +3,6 @@
  "jogadores": [
   {"clube": "Napoli", "nome": "Zieliński", "linha": "M", "forca": 80, "idade": 22, "potencial": 86, "posicao": "MC", "tambem": ["MO"], "pe": "direito", "pais": "Polônia"},
   {"clube": "Napoli", "nome": "Milik", "linha": "A", "forca": 80, "idade": 22, "potencial": 84, "posicao": "CA", "pe": "esquerdo", "pais": "Polônia"},
-  {"clube": "Sampdoria", "nome": "Quagliarella", "linha": "A", "forca": 82, "idade": 33, "potencial": 83, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
   {"clube": "Sampdoria", "nome": "Karol Linetty", "linha": "M", "forca": 77, "idade": 21, "potencial": 80, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Polônia"},
   {"clube": "Borussia Dortmund", "nome": "Raphaël Guerreiro", "linha": "D", "forca": 80, "idade": 22, "potencial": 85, "posicao": "LE", "tambem": ["MC", "ME"], "pe": "esquerdo", "pais": "Portugal"},
   {"clube": "PSG", "nome": "Thomas Meunier", "linha": "D", "forca": 79, "idade": 24, "potencial": 82, "posicao": "LD", "tambem": ["MD"], "ala": true, "pe": "direito", "pais": "Bélgica"},
@@ -58,6 +57,7 @@
   {"clube": "Flamengo", "nome": "Lucas Paquetá", "linha": "M", "forca": 74, "idade": 18, "potencial": 88, "posicao": "MO", "tambem": ["MC", "ME"], "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Felipe Vizeu", "linha": "A", "forca": 74, "idade": 19, "potencial": 78, "posicao": "CA", "pe": "esquerdo"},
   {"clube": "Vasco", "nome": "Douglas Luiz", "linha": "M", "forca": 74, "idade": 18, "potencial": 86, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
+  {"clube": "Vasco", "nome": "Yago Pikachu", "linha": "D", "forca": 74, "idade": 24, "potencial": 78, "posicao": "LD", "tambem": ["MD"], "pe": "direito", "antes": 2018},
   {"clube": "Botafogo", "nome": "Bruno Silva Santos", "linha": "M", "forca": 75, "idade": 29, "potencial": 75, "posicao": "VOL", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Ribamar", "linha": "A", "forca": 73, "idade": 19, "potencial": 76, "posicao": "CA", "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "David Neres", "linha": "A", "forca": 75, "idade": 19, "potencial": 84, "posicao": "PD", "tambem": ["PE"], "pe": "esquerdo"},
@@ -67,7 +67,6 @@
   {"clube": "Palmeiras", "nome": "Yerry Mina", "linha": "D", "forca": 81, "idade": 21, "potencial": 85, "posicao": "ZAG", "pe": "direito", "pais": "Colômbia"},
   {"clube": "Grêmio", "nome": "Arthur Melo", "linha": "M", "forca": 76, "idade": 20, "potencial": 85, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
   {"clube": "Atlético-MG", "nome": "Cazares", "linha": "M", "forca": 78, "idade": 24, "potencial": 80, "posicao": "MO", "tambem": ["MC"], "pe": "direito", "pais": "Equador"},
-  {"clube": "Cruzeiro", "nome": "Alisson Euler", "linha": "A", "forca": 76, "idade": 23, "potencial": 80, "posicao": "PD", "pe": "direito"},
   {"clube": "Internacional", "nome": "Andrigo", "linha": "M", "forca": 73, "idade": 21, "potencial": 76, "posicao": "PD", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Richarlison", "linha": "A", "forca": 76, "idade": 19, "potencial": 87, "posicao": "CA", "tambem": ["ME", "MD", "PE"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Wendel Silva", "linha": "M", "forca": 75, "idade": 19, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"}

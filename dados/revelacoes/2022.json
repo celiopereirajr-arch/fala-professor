@@ -9,6 +9,7 @@
   {"clube": "Feyenoord", "nome": "Santiago Giménez", "linha": "A", "forca": 78, "idade": 21, "potencial": 86, "posicao": "CA", "pe": "esquerdo", "pais": "México"},
   {"clube": "Feyenoord", "nome": "Quinten Timber", "linha": "M", "forca": 76, "idade": 21, "potencial": 85, "posicao": "MC", "pe": "direito"},
   {"clube": "Feyenoord", "nome": "Dávid Hancko", "linha": "D", "forca": 80, "idade": 24, "potencial": 85, "posicao": "LE", "tambem": ["ZAG"], "pe": "esquerdo", "pais": "Eslováquia"},
+  {"clube": "Feyenoord", "nome": "Igor Paixão", "linha": "A", "forca": 76, "idade": 22, "potencial": 84, "posicao": "PE", "pe": "direito", "pais": "Brasil", "antes": 2024},
   {"clube": "Real Madrid", "nome": "Álvaro Rodríguez", "linha": "A", "forca": 72, "idade": 18, "potencial": 79, "posicao": "CA", "pe": "esquerdo", "pais": "Uruguai"},
   {"clube": "Barcelona", "nome": "Pablo Torre", "linha": "M", "forca": 74, "idade": 19, "potencial": 80, "posicao": "MO", "pe": "direito"},
   {"clube": "Valencia", "nome": "Javi Guerra", "linha": "M", "forca": 74, "idade": 19, "potencial": 84, "posicao": "MC", "pe": "direito"},
@@ -54,11 +55,10 @@
   {"clube": "Atlético-MG", "nome": "Rubens Dias", "linha": "M", "forca": 75, "idade": 21, "potencial": 80, "posicao": "MC", "pe": "esquerdo"},
   {"clube": "Cruzeiro", "nome": "Geovane Jesus", "linha": "D", "forca": 73, "idade": 21, "potencial": 78, "posicao": "LD", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Alexsander Gomes", "linha": "M", "forca": 73, "idade": 18, "potencial": 80, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo"},
-  {"clube": "Internacional", "nome": "Johnny Cardoso", "linha": "M", "forca": 75, "idade": 20, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Estados Unidos"},
   {"clube": "Kaiserslautern", "nome": "Terrence Boyd", "linha": "A", "forca": 76, "idade": 31, "potencial": 76, "posicao": "CA", "pe": "direito", "pais": "Estados Unidos"},
   {"clube": "Werder Bremen", "nome": "Marvin Ducksch", "linha": "A", "forca": 79, "idade": 28, "potencial": 80, "posicao": "CA", "pe": "direito"},
   {"clube": "Lyon", "nome": "Mamadou Sarr", "linha": "D", "forca": 71, "idade": 17, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Parma", "nome": "Adrián Bernabé", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo", "pais": "Espanha"},
-  {"clube": "Celta", "nome": "Miguel Baeza", "linha": "M", "forca": 73, "idade": 22, "potencial": 76, "posicao": "MC", "pe": "esquerdo"}
+  {"clube": "Internacional", "nome": "Vitão", "linha": "D", "forca": 75, "idade": 22, "potencial": 80, "posicao": "ZAG", "pe": "direito", "antes": 2024}
  ]
 }

@@ -18,17 +18,15 @@
   {"clube": "Juventus", "nome": "Paul Pogba", "linha": "M", "forca": 77, "idade": 19, "potencial": 90, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito", "pais": "França"},
   {"clube": "Milan", "nome": "El Shaarawy", "linha": "A", "forca": 79, "idade": 19, "potencial": 85, "posicao": "PE", "tambem": ["PD"], "pe": "direito"},
   {"clube": "Lyon", "nome": "Umtiti", "linha": "D", "forca": 77, "idade": 18, "potencial": 88, "posicao": "ZAG", "pe": "esquerdo"},
-  {"clube": "Porto", "nome": "James Rodríguez", "linha": "M", "forca": 80, "idade": 21, "potencial": 89, "posicao": "MO", "tambem": ["MC", "MD", "PD"], "pe": "esquerdo", "pais": "Colômbia"},
+  {"clube": "Lyon", "nome": "Rachid Ghezzal", "linha": "M", "forca": 72, "idade": 20, "potencial": 81, "posicao": "PD", "tambem": ["PE"], "pe": "esquerdo", "pais": "Argélia", "antes": 2015},
   {"clube": "Porto", "nome": "Alex Sandro", "linha": "D", "forca": 79, "idade": 21, "potencial": 87, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo", "pais": "Brasil"},
   {"clube": "Benfica", "nome": "Jan Oblak", "linha": "G", "forca": 79, "idade": 19, "potencial": 94, "pe": "direito", "pais": "Eslovênia"},
   {"clube": "Internacional", "nome": "Fred Rodrigues", "linha": "M", "forca": 76, "idade": 19, "potencial": 85, "posicao": "VOL", "tambem": ["MO", "MC"], "pe": "os dois"},
   {"clube": "Barcelona", "nome": "Marc Bartra", "linha": "D", "forca": 75, "idade": 21, "potencial": 84, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
   {"clube": "Real Madrid", "nome": "Jesé", "linha": "A", "forca": 75, "idade": 19, "potencial": 83, "posicao": "CA", "tambem": ["ME", "MD", "PE"], "pe": "direito"},
-  {"clube": "Atlético de Madrid", "nome": "Diego Costa", "linha": "A", "forca": 82, "idade": 23, "potencial": 90, "posicao": "CA", "pe": "direito"},
   {"clube": "Atlético de Madrid", "nome": "Saúl Ñíguez", "linha": "M", "forca": 73, "idade": 17, "potencial": 88, "posicao": "MD", "tambem": ["MC", "ME"], "pe": "esquerdo"},
   {"clube": "Valencia", "nome": "Paco Alcácer", "linha": "A", "forca": 74, "idade": 19, "potencial": 85, "posicao": "CA", "pe": "direito"},
   {"clube": "Betis", "nome": "Rubén Pérez", "linha": "M", "forca": 74, "idade": 23, "potencial": 78, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
-  {"clube": "Celta", "nome": "Joselu", "linha": "A", "forca": 75, "idade": 22, "potencial": 84, "posicao": "CA", "pe": "direito"},
   {"clube": "Chelsea", "nome": "Eden Hazard", "linha": "M", "forca": 86, "idade": 21, "potencial": 95, "posicao": "PE", "tambem": ["SA"], "pe": "direito", "pais": "Bélgica"},
   {"clube": "Chelsea", "nome": "César Azpilicueta", "linha": "D", "forca": 81, "idade": 22, "potencial": 89, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "direito", "pais": "Espanha"},
   {"clube": "Manchester United", "nome": "Nick Powell", "linha": "M", "forca": 73, "idade": 18, "potencial": 78, "posicao": "MO", "tambem": ["CA", "MC"], "pe": "direito"},
@@ -62,7 +60,6 @@
   {"clube": "Palmeiras", "nome": "Hernán Barcos", "linha": "A", "forca": 80, "idade": 28, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Argentina"},
   {"clube": "Botafogo", "nome": "Vitinho", "linha": "A", "forca": 73, "idade": 18, "potencial": 82, "posicao": "CA", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Botafogo", "nome": "Dória", "linha": "D", "forca": 74, "idade": 17, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo"},
-  {"clube": "Fluminense", "nome": "Marcos Júnior", "linha": "A", "forca": 73, "idade": 19, "potencial": 79, "posicao": "CA", "tambem": ["MO"], "pe": "direito"},
-  {"clube": "Grêmio", "nome": "Fernando Lucas", "linha": "M", "forca": 77, "idade": 20, "potencial": 85, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"}
+  {"clube": "Fluminense", "nome": "Marcos Júnior", "linha": "A", "forca": 73, "idade": 19, "potencial": 79, "posicao": "CA", "tambem": ["MO"], "pe": "direito"}
  ]
 }

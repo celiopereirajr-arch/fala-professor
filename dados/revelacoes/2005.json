@@ -2,7 +2,6 @@
  "ano": 2005,
  "jogadores": [
   {"clube": "PSG", "nome": "Clément Chantôme", "linha": "M", "forca": 73, "idade": 17, "potencial": 79, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
-  {"clube": "Bordeaux", "nome": "Rio Mavuba", "linha": "M", "forca": 78, "idade": 21, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Feyenoord", "nome": "Royston Drenthe", "linha": "M", "forca": 74, "idade": 18, "potencial": 81, "posicao": "PE", "pe": "esquerdo"},
   {"clube": "Sevilla", "nome": "Diego Capel", "linha": "M", "forca": 73, "idade": 17, "potencial": 80, "posicao": "PE", "pe": "esquerdo"},
   {"clube": "Sevilla", "nome": "Ivica Dragutinović", "linha": "D", "forca": 80, "idade": 29, "potencial": 80, "posicao": "ZAG", "pe": "esquerdo", "pais": "Sérvia"},
@@ -13,6 +12,7 @@
   {"clube": "Werder Bremen", "nome": "Naldo", "linha": "D", "forca": 81, "idade": 22, "potencial": 87, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
   {"clube": "Ajax", "nome": "Huntelaar", "linha": "A", "forca": 84, "idade": 22, "potencial": 90, "posicao": "CA", "pe": "direito"},
   {"clube": "Ajax", "nome": "Vermaelen", "linha": "D", "forca": 77, "idade": 19, "potencial": 87, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "pais": "Bélgica"},
+  {"clube": "Ajax", "nome": "Urby Emanuelson", "linha": "D", "forca": 74, "idade": 19, "potencial": 83, "posicao": "LE", "tambem": ["MC", "VOL", "ME"], "pe": "esquerdo", "antes": 2008},
   {"clube": "Porto", "nome": "Lisandro López", "linha": "A", "forca": 82, "idade": 22, "potencial": 88, "posicao": "CA", "pe": "direito", "pais": "Argentina"},
   {"clube": "Sporting", "nome": "Nani", "linha": "M", "forca": 77, "idade": 18, "potencial": 89, "posicao": "PE", "tambem": ["MO", "MD", "PD"], "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Palacio", "linha": "A", "forca": 80, "idade": 23, "potencial": 87, "posicao": "SA", "tambem": ["CA", "PD", "PE"], "pe": "direito"},

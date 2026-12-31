@@ -13,7 +13,7 @@
   {"clube": "Santos", "nome": "Robinho", "linha": "A", "forca": 80, "idade": 18, "potencial": 92, "posicao": "SA", "pe": "direito"},
   {"clube": "Vasco", "nome": "Thiago Maciel", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "LD", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Fabiano Eller", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "ZAG", "pe": "esquerdo"},
-  {"clube": "Flamengo", "nome": "Da Silva", "linha": "M", "forca": 76, "idade": 24, "potencial": 77, "posicao": "MO"},
+  {"clube": "Flamengo", "nome": "Da Silva", "linha": "M", "forca": 76, "idade": 24, "potencial": 77, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Jônatas", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Roger Guerreiro", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Botafogo", "nome": "Ruy", "linha": "D", "forca": 76, "idade": 24, "potencial": 77, "posicao": "LD", "pe": "direito"},

@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **10.3** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.4** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -35,7 +35,7 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Dicas do caderno mostram a pista, não a resposta.
 - História em subdivisões; tela comprida se divide.
 - Desenhos dos goleiros e ícones dos troféus ficam como estão.
-- Pés que ainda faltam: o Celito vai buscar. Lista tirada dos dados: quem não tem `pe`. Celta começa com 17 jogadores; Mariano Hoyas e Tárraga esperam o pé para entrar. Warmuz (Monaco): canhoto segundo a zerozero, ainda sem confirmar.
+- Pés que ainda faltam: o Celito vai buscar. Lista tirada dos dados: quem não tem `pe`. Celta começa com 17 jogadores; Mariano Hoyas e Tárraga esperam o pé para entrar. Warmuz (Monaco) e Da Silva (Flamengo 2002) estão como canhotos por decisão do Celito, sem confirmação (a fonte do Da Silva fala de outro jogador).
 - Brasileiros que surgem entre 1996 e 2003: vários entram aos 20 ou 24 anos já no clube em que estavam só em 2004. Seis foram para o ano certo na 10.3 (Hélcio, Fábio Pinto, Reginaldo Araújo, Rico, Danilo Gomes e Juan Maldonado). Falta decidir se o resto muda.
 - Idade errada: corrigir nos dados e acrescentar uma linha em `IDCERTA` (`05-diretoria-e-propostas.js`), trocando a marca `S.nasc` por um número maior. A idade certa vale também nas carreiras em andamento. Teste: `ferramentas/testes/idades.py`.
 - Jogador sem pé conhecido: destro só quando o Celito mandou (os quatro da 9.5).

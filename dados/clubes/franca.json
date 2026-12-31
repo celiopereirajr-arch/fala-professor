@@ -1,7 +1,7 @@
 {
  "pais": "França",
  "clubes": [
-  {"nome": "PSG", "cores": ["#14305f", "#d6172b"], "lugares": 48000, "jogadores": [
+  {"nome": "PSG", "cores": ["#14305f", "#d6172b"], "lugares": 48000, "treinador": "Luis Fernandez", "jogadores": [
    {"nome": "Lama", "linha": "G", "forca": 88, "idade": 32, "pe": "direito"},
    {"nome": "Luc Borrelli", "linha": "G", "forca": 73, "idade": 30},
    {"nome": "Le Guen", "linha": "D", "forca": 82, "idade": 31, "posicao": "ZAG", "pe": "esquerdo"},
@@ -20,7 +20,7 @@
    {"nome": "Dely Valdés", "linha": "A", "forca": 83, "idade": 28, "posicao": "CA", "pe": "direito", "pais": "Panamá"},
    {"nome": "Nouma", "linha": "A", "forca": 78, "idade": 23, "posicao": "CA"}
   ]},
-  {"nome": "Monaco", "cores": ["#d9202b", "#ffffff"], "lugares": 18000, "jogadores": [
+  {"nome": "Monaco", "cores": ["#d9202b", "#ffffff"], "lugares": 18000, "treinador": "Jean Tigana", "jogadores": [
    {"nome": "Barthez", "linha": "G", "forca": 85, "idade": 24, "potencial": 91, "pe": "esquerdo"},
    {"nome": "Piveteau", "linha": "G", "forca": 76, "idade": 29},
    {"nome": "Thuram", "linha": "D", "forca": 87, "idade": 23, "potencial": 95, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
@@ -39,7 +39,7 @@
    {"nome": "Henry", "linha": "A", "forca": 77, "idade": 17, "potencial": 96, "posicao": "CA", "tambem": ["MO", "PE", "SA"], "pe": "os dois"},
    {"nome": "Trezeguet", "linha": "A", "forca": 73, "idade": 17, "potencial": 92, "posicao": "CA", "tambem": ["SA"], "pe": "direito"}
   ]},
-  {"nome": "Marseille", "cores": ["#ffffff", "#28a3dd"], "lugares": 45000, "jogadores": [
+  {"nome": "Marseille", "cores": ["#ffffff", "#28a3dd"], "lugares": 45000, "treinador": "Henri Stambouli", "jogadores": [
    {"nome": "Alain Casanova", "linha": "G", "forca": 75, "idade": 33},
    {"nome": "Jambay", "linha": "D", "forca": 75, "idade": 20, "posicao": "LD", "pe": "direito"},
    {"nome": "Casoni", "linha": "D", "forca": 78, "idade": 33, "posicao": "ZAG", "pe": "esquerdo"},
@@ -55,7 +55,7 @@
    {"nome": "Pascal Camadini", "linha": "A", "forca": 74, "idade": 23, "posicao": "CA"},
    {"nome": "Toifilou Maoulida", "linha": "A", "forca": 71, "idade": 16, "potencial": 80, "posicao": "CA", "pe": "direito"}
   ]},
-  {"nome": "Bordeaux", "cores": ["#14264f", "#ffffff"], "lugares": 35000, "jogadores": [
+  {"nome": "Bordeaux", "cores": ["#14264f", "#ffffff"], "lugares": 35000, "treinador": "Slavoljub Muslin", "jogadores": [
    {"nome": "Huard", "linha": "G", "forca": 82, "idade": 28},
    {"nome": "Sansone", "linha": "G", "forca": 73, "idade": 29},
    {"nome": "Lizarazu", "linha": "D", "forca": 86, "idade": 25, "potencial": 91, "posicao": "LE", "pe": "esquerdo"},
@@ -74,7 +74,7 @@
    {"nome": "Tholot", "linha": "A", "forca": 79, "idade": 31, "posicao": "CA"},
    {"nome": "Anselin", "linha": "A", "forca": 72, "idade": 18}
   ]},
-  {"nome": "Lyon", "cores": ["#ffffff", "#1a3d8f"], "lugares": 41000, "jogadores": [
+  {"nome": "Lyon", "cores": ["#ffffff", "#1a3d8f"], "lugares": 41000, "treinador": "Guy Stéphan", "jogadores": [
    {"nome": "Coupet", "linha": "G", "forca": 77, "idade": 22, "potencial": 88, "pe": "direito"},
    {"nome": "Pascal Olmeta", "linha": "G", "forca": 77, "idade": 34},
    {"nome": "Laville", "linha": "D", "forca": 78, "idade": 21, "potencial": 82, "posicao": "ZAG", "pe": "direito"},

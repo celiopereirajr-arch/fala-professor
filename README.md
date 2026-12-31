@@ -44,6 +44,7 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 | `ala` | `true` se foi ala |
 | `pe` | `direito`, `esquerdo` ou `os dois`. Se não se sabe, o campo não aparece |
 | `pais` | Só quando não é o país do clube |
+| `treinador` | No clube, ao lado de `lugares`: quem estava no banco em agosto de 1995 |
 | `clube` | Só nas revelações: o clube onde aparece |
 
 **O que muda numa carreira já começada:** posição, pé e país valem logo. Força, idade e jogadores novos de 1995 só valem em carreiras novas, porque cada carreira guarda o seu próprio elenco. As revelações de um ano entram em qualquer carreira que ainda não chegou lá.

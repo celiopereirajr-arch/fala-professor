@@ -1,7 +1,7 @@
 {
  "pais": "Turquia",
  "clubes": [
-  {"nome": "Galatasaray", "cores": ["#a6192e", "#fdb913"], "lugares": 24000, "jogadores": [
+  {"nome": "Galatasaray", "cores": ["#a6192e", "#fdb913"], "lugares": 24000, "treinador": "Graeme Souness", "jogadores": [
    {"nome": "Hayrettin", "linha": "G", "forca": 77, "idade": 32},
    {"nome": "Nezih", "linha": "G", "forca": 72, "idade": 27},
    {"nome": "Bülent", "linha": "D", "forca": 80, "idade": 27, "posicao": "ZAG", "tambem": ["LD"]},

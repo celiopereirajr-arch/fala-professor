@@ -29,7 +29,7 @@ const tcTxt=(T=S.tc,c=S.me)=>{if(!T)return'';if(T.w===c)return'Campeão';let u=T
 // Fim do teu jogo da Taça: dinheiro, direção e nome
 function acabaTc(){const[m,s]=my(),t=m.t,k=S.tc.k,f=fase(k),o=m.h===s?m.a:m.h,casa=m.h===s&&!m.n,me0=me(),dif=power(S.me)-power(o.c);fechaMeu();regista();
  const oc=clamp((.62+f*.06+S.conf/500)*Math.pow((22+(5-me0.d0)*6)/S.tk,1.3),.05,1),gate=m.n?me0.cap*.5*S.tk:casa?Math.min(me0.cap,torcida())*oc*S.tk:0;S.log.unshift(`Taça, ${FTC[f].toLowerCase()}: ${S.t[m.h.c].n} ${m.h.g} x ${m.a.g} ${S.t[m.a.c].n}`);fechaTc(G.ms);let pz=0;
- if(t.w!=null){const g=t.w===S.me;if(g)pz=PTC[f];else if(f===5)pz=22e5;S.conf=clamp(S.conf+(g?clamp(5-dif*.5,1,9)+(f===5?8:0):-clamp(4+dif*.8,0,10)/S.board.p),0,100);S.rep=clamp(S.rep+(g?clamp(1-dif*.12,.2,2.5)+(f===5?6:0):-clamp(dif*.15,0,1.5)),3,99)}
+ if(t.w!=null){const g=t.w===S.me;if(g)pz=PTC[f];else if(f===5)pz=22e5;S.conf=clamp(S.conf+(g?clamp(5-dif*.5,1,9)+(f===5?8:0):-clamp(4+dif*.8,0,10)/S.board.p),0,100);S.rep=clamp(S.rep+(g?clamp(1-dif*.12,.2,2.5)+(f===5?respTc(me0.d0):0):-clamp(dif*.15,0,1.5)),3,99)}
  G.fin=Math.round(gate+pz);S.cash+=G.fin;const dg=t.p?` nos pênaltis (${Math.max(...t.p)} a ${Math.min(...t.p)})`:t.gf?' pelos gols fora de casa':'';
  G.res=t.w==null?(f<5?'Falta o jogo de volta.':''):t.w===S.me?(f===5?`Campeão da Taça${dg}!`:`Você passou${dg}! Próxima fase: ${FTC[f+1].toLowerCase()}.`):f===5?`Vice da Taça. ${art0(S.t[t.w].n)==='a'?'A':'O'} ${S.t[t.w].n} levou a taça${dg}.`:`Eliminado${dg}. Quem segue é ${art0(S.t[t.w].n)==='a'?'a':'o'} ${S.t[t.w].n}.`;
  G.dp=null;G.fim=true;tcAnda();S.log=S.log.slice(0,20);save()}

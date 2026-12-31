@@ -1,7 +1,7 @@
 {
  "pais": "Alemanha",
  "clubes": [
-  {"nome": "Bayern", "cores": ["#d4122a", "#ffffff"], "lugares": 63000, "jogadores": [
+  {"nome": "Bayern", "cores": ["#d4122a", "#ffffff"], "lugares": 63000, "treinador": "Otto Rehhagel", "jogadores": [
    {"nome": "Kahn", "linha": "G", "forca": 89, "idade": 26, "potencial": 95, "pe": "direito"},
    {"nome": "Scheuer", "linha": "G", "forca": 74, "idade": 34},
    {"nome": "Matthäus", "linha": "D", "forca": 90, "idade": 34, "posicao": "ZAG", "tambem": ["VOL", "MC"], "pe": "direito"},
@@ -21,7 +21,7 @@
    {"nome": "Zickler", "linha": "A", "forca": 77, "idade": 21, "posicao": "CA", "tambem": ["PD"], "pe": "direito"},
    {"nome": "Kostadinov", "linha": "A", "forca": 82, "idade": 28, "posicao": "CA", "tambem": ["MO", "MD", "PD", "SA"], "pe": "direito", "pais": "Bulgária"}
   ]},
-  {"nome": "Borussia Dortmund", "cores": ["#f9e000", "#111111"], "lugares": 43000, "jogadores": [
+  {"nome": "Borussia Dortmund", "cores": ["#f9e000", "#111111"], "lugares": 43000, "treinador": "Ottmar Hitzfeld", "jogadores": [
    {"nome": "Klos", "linha": "G", "forca": 86, "idade": 23, "pe": "direito"},
    {"nome": "De Beer", "linha": "G", "forca": 76, "idade": 28},
    {"nome": "Sammer", "linha": "D", "forca": 93, "idade": 27, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito"},
@@ -41,7 +41,7 @@
    {"nome": "Tanko", "linha": "A", "forca": 74, "idade": 18, "posicao": "CA", "pe": "direito", "pais": "Gana"},
    {"nome": "Herrlich", "linha": "A", "forca": 84, "idade": 23, "posicao": "CA", "pe": "direito"}
   ]},
-  {"nome": "Leverkusen", "cores": ["#e32219", "#111111"], "lugares": 22000, "jogadores": [
+  {"nome": "Leverkusen", "cores": ["#e32219", "#111111"], "lugares": 22000, "treinador": "Erich Ribbeck", "jogadores": [
    {"nome": "Heinen", "linha": "G", "forca": 80, "idade": 24, "pe": "direito"},
    {"nome": "Vollborn", "linha": "G", "forca": 78, "idade": 32},
    {"nome": "Wörns", "linha": "D", "forca": 82, "idade": 23, "posicao": "ZAG", "pe": "direito"},
@@ -58,7 +58,7 @@
    {"nome": "Völler", "linha": "A", "forca": 83, "idade": 35, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Feldhoff", "linha": "A", "forca": 75, "idade": 21, "posicao": "CA", "pe": "direito"}
   ]},
-  {"nome": "Kaiserslautern", "cores": ["#b5121b", "#ffffff"], "lugares": 38000, "jogadores": [
+  {"nome": "Kaiserslautern", "cores": ["#b5121b", "#ffffff"], "lugares": 38000, "treinador": "Friedel Rausch", "jogadores": [
    {"nome": "Reinke", "linha": "G", "forca": 80, "idade": 26, "pe": "direito"},
    {"nome": "Gerald Ehrmann", "linha": "G", "forca": 78, "idade": 36},
    {"nome": "Kadlec", "linha": "D", "forca": 84, "idade": 31, "posicao": "ZAG", "pe": "esquerdo", "pais": "República Tcheca"},
@@ -76,7 +76,7 @@
    {"nome": "Marschall", "linha": "A", "forca": 82, "idade": 29, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Wegmann", "linha": "A", "forca": 77, "idade": 25, "posicao": "CA"}
   ]},
-  {"nome": "Werder Bremen", "cores": ["#1d8a4e", "#ffffff"], "lugares": 42000, "jogadores": [
+  {"nome": "Werder Bremen", "cores": ["#1d8a4e", "#ffffff"], "lugares": 42000, "treinador": "Aad de Mos", "jogadores": [
    {"nome": "Reck", "linha": "G", "forca": 82, "idade": 30},
    {"nome": "Rost", "linha": "G", "forca": 74, "idade": 22, "potencial": 84, "pe": "direito"},
    {"nome": "Beiersdorfer", "linha": "D", "forca": 78, "idade": 31, "posicao": "ZAG"},

@@ -1,7 +1,7 @@
 {
  "pais": "Escócia",
  "clubes": [
-  {"nome": "Celtic", "cores": ["#0c8a4a", "#ffffff"], "lugares": 47000, "jogadores": [
+  {"nome": "Celtic", "cores": ["#0c8a4a", "#ffffff"], "lugares": 47000, "treinador": "Tommy Burns", "jogadores": [
    {"nome": "Gordon Marshall", "linha": "G", "forca": 76, "idade": 31},
    {"nome": "Bonner", "linha": "G", "forca": 74, "idade": 35, "pais": "Irlanda"},
    {"nome": "McNamara", "linha": "D", "forca": 76, "idade": 21, "potencial": 84, "posicao": "LD", "tambem": ["MD"], "pe": "direito"},
@@ -20,7 +20,7 @@
    {"nome": "Andy Walker", "linha": "A", "forca": 77, "idade": 30, "posicao": "CA"},
    {"nome": "McLaughlin", "linha": "A", "forca": 74, "idade": 22, "posicao": "PE"}
   ]},
-  {"nome": "Rangers", "cores": ["#1b45a0", "#ffffff"], "lugares": 50000, "jogadores": [
+  {"nome": "Rangers", "cores": ["#1b45a0", "#ffffff"], "lugares": 50000, "treinador": "Walter Smith", "jogadores": [
    {"nome": "Goram", "linha": "G", "forca": 85, "idade": 31, "pe": "direito"},
    {"nome": "Billy Thomson", "linha": "G", "forca": 73, "idade": 37},
    {"nome": "Gough", "linha": "D", "forca": 82, "idade": 33, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},

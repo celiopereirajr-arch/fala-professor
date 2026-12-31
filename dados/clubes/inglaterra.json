@@ -1,7 +1,7 @@
 {
  "pais": "Inglaterra",
  "clubes": [
-  {"nome": "Manchester United", "cores": ["#d81e2c", "#ffffff"], "lugares": 55000, "jogadores": [
+  {"nome": "Manchester United", "cores": ["#d81e2c", "#ffffff"], "lugares": 55000, "treinador": "Alex Ferguson", "jogadores": [
    {"nome": "Schmeichel", "linha": "G", "forca": 93, "idade": 31, "pe": "direito", "pais": "Dinamarca"},
    {"nome": "Pilkington", "linha": "G", "forca": 73, "idade": 21, "pe": "direito"},
    {"nome": "Gary Neville", "linha": "D", "forca": 82, "idade": 20, "potencial": 88, "posicao": "LD", "tambem": ["ZAG", "VOL"], "pe": "direito"},
@@ -21,7 +21,7 @@
    {"nome": "Andy Cole", "linha": "A", "forca": 87, "idade": 23, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "McClair", "linha": "A", "forca": 78, "idade": 31, "posicao": "SA", "pe": "direito", "pais": "Escócia"}
   ]},
-  {"nome": "Arsenal", "cores": ["#e02027", "#ffffff"], "lugares": 38000, "jogadores": [
+  {"nome": "Arsenal", "cores": ["#e02027", "#ffffff"], "lugares": 38000, "treinador": "Bruce Rioch", "jogadores": [
    {"nome": "Seaman", "linha": "G", "forca": 90, "idade": 31, "pe": "direito"},
    {"nome": "Bartram", "linha": "G", "forca": 73, "idade": 27},
    {"nome": "Adams", "linha": "D", "forca": 89, "idade": 28, "posicao": "ZAG", "pe": "direito"},
@@ -40,7 +40,7 @@
    {"nome": "Hartson", "linha": "A", "forca": 78, "idade": 20, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "País de Gales"},
    {"nome": "Dickov", "linha": "A", "forca": 73, "idade": 22, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Escócia"}
   ]},
-  {"nome": "Chelsea", "cores": ["#1c3f94", "#ffffff"], "lugares": 35000, "jogadores": [
+  {"nome": "Chelsea", "cores": ["#1c3f94", "#ffffff"], "lugares": 35000, "treinador": "Glenn Hoddle", "jogadores": [
    {"nome": "Kharin", "linha": "G", "forca": 82, "idade": 27, "pais": "Rússia"},
    {"nome": "Hitchcock", "linha": "G", "forca": 76, "idade": 32},
    {"nome": "Clarke", "linha": "D", "forca": 80, "idade": 31, "posicao": "LD", "pe": "direito", "pais": "Escócia"},
@@ -59,7 +59,7 @@
    {"nome": "Spencer", "linha": "A", "forca": 80, "idade": 24, "posicao": "CA", "tambem": ["MO", "SA"], "pais": "Escócia"},
    {"nome": "Furlong", "linha": "A", "forca": 76, "idade": 26, "posicao": "CA", "pe": "direito"}
   ]},
-  {"nome": "Liverpool", "cores": ["#c8102e", "#f4d03f"], "lugares": 41000, "jogadores": [
+  {"nome": "Liverpool", "cores": ["#c8102e", "#f4d03f"], "lugares": 41000, "treinador": "Roy Evans", "jogadores": [
    {"nome": "David James", "linha": "G", "forca": 82, "idade": 25},
    {"nome": "Warner", "linha": "G", "forca": 73, "idade": 25},
    {"nome": "McAteer", "linha": "D", "forca": 81, "idade": 24, "posicao": "LD", "tambem": ["MD", "VOL", "MC"], "pe": "direito", "pais": "Irlanda"},
@@ -78,7 +78,7 @@
    {"nome": "Collymore", "linha": "A", "forca": 86, "idade": 24, "posicao": "CA", "pe": "direito"},
    {"nome": "Rush", "linha": "A", "forca": 82, "idade": 33, "posicao": "CA", "pe": "direito", "pais": "País de Gales"}
   ]},
-  {"nome": "Newcastle", "cores": ["#111111", "#ffffff"], "lugares": 36000, "jogadores": [
+  {"nome": "Newcastle", "cores": ["#111111", "#ffffff"], "lugares": 36000, "treinador": "Kevin Keegan", "jogadores": [
    {"nome": "Hislop", "linha": "G", "forca": 82, "idade": 26, "pe": "direito", "pais": "Trinidad e Tobago"},
    {"nome": "Srníček", "linha": "G", "forca": 79, "idade": 27, "pais": "República Tcheca"},
    {"nome": "Philippe Albert", "linha": "D", "forca": 84, "idade": 28, "posicao": "ZAG", "tambem": ["VOL"], "pe": "esquerdo", "pais": "Bélgica"},
@@ -97,7 +97,7 @@
    {"nome": "Kitson", "linha": "A", "forca": 76, "idade": 24, "posicao": "CA", "pe": "direito"},
    {"nome": "Huckerby", "linha": "A", "forca": 72, "idade": 19, "potencial": 80, "posicao": "SA", "pe": "direito"}
   ]},
-  {"nome": "Blackburn", "cores": ["#1f4fa3", "#ffffff"], "lugares": 31000, "jogadores": [
+  {"nome": "Blackburn", "cores": ["#1f4fa3", "#ffffff"], "lugares": 31000, "treinador": "Ray Harford", "jogadores": [
    {"nome": "Flowers", "linha": "G", "forca": 86, "idade": 28},
    {"nome": "Mimms", "linha": "G", "forca": 74, "idade": 31},
    {"nome": "Hendry", "linha": "D", "forca": 84, "idade": 29, "posicao": "ZAG", "pe": "direito", "pais": "Escócia"},
@@ -116,7 +116,7 @@
    {"nome": "Sutton", "linha": "A", "forca": 85, "idade": 22, "posicao": "CA", "pe": "esquerdo"},
    {"nome": "Newell", "linha": "A", "forca": 78, "idade": 30, "posicao": "CA"}
   ]},
-  {"nome": "West Ham", "cores": ["#7a263a", "#8fc9ea"], "lugares": 26000, "jogadores": [
+  {"nome": "West Ham", "cores": ["#7a263a", "#8fc9ea"], "lugares": 26000, "treinador": "Harry Redknapp", "jogadores": [
    {"nome": "Mikloško", "linha": "G", "forca": 82, "idade": 33, "pais": "República Tcheca"},
    {"nome": "Sealey", "linha": "G", "forca": 74, "idade": 37},
    {"nome": "Dicks", "linha": "D", "forca": 81, "idade": 27, "posicao": "LE", "pe": "esquerdo"},
@@ -135,7 +135,7 @@
    {"nome": "Dowie", "linha": "A", "forca": 77, "idade": 30, "posicao": "CA", "pais": "Irlanda do Norte"},
    {"nome": "Williamson", "linha": "A", "forca": 74, "idade": 21}
   ]},
-  {"nome": "Middlesbrough", "cores": ["#e11b22", "#ffffff"], "lugares": 30000, "jogadores": [
+  {"nome": "Middlesbrough", "cores": ["#e11b22", "#ffffff"], "lugares": 30000, "treinador": "Bryan Robson", "jogadores": [
    {"nome": "Gary Walsh", "linha": "G", "forca": 77, "idade": 27},
    {"nome": "Miller", "linha": "G", "forca": 76, "idade": 26, "pe": "direito"},
    {"nome": "Cox", "linha": "D", "forca": 76, "idade": 23, "posicao": "LD", "pe": "direito"},

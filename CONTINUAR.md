@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **9.7** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **9.8** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -27,6 +27,7 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Gestor financeiro: um botão, com o conselho num balão de fala.
 - Treinadores: cada time começa com o real de 1995 e há sempre um de fora, que assume quando o jogador é demitido ou recusa um convite. Saem no ano em que pararam ou morreram; ex-jogadores entram quando começaram de verdade.
 - A carreira passa de 2026 sem jogadores novos, até o número mínimo, e termina com um parabéns e "Confira a sua história". Essa tela fica como está.
+- Lateral por dentro: de 2010 em diante, lateral de origem na LE ou na LD, de pé trocado, com o ponta do mesmo lado de pé natural. Não exige posição alternativa no meio, e lateral escalado de volante ou meia não conta. Rende 20% a mais que o bônus normal do cartão. Não explicar isso no jogo. Teste: `ferramentas/testes/lateral.py`.
 - Dicas do caderno mostram a pista, não a resposta.
 - História em subdivisões; tela comprida se divide.
 - Desenhos dos goleiros e ícones dos troféus ficam como estão.

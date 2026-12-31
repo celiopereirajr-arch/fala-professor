@@ -11,6 +11,8 @@ function libUI(){const sl=slots(S.form),L=lay(S.form,sl),k=lbI(S.xi,sl,S.form),l
 const MEDAL=['','Bronze','Prata','Ouro','Platina'],COLUNA=['','À moda','O diferencial da época','À frente do seu tempo','À frente do seu tempo, e com resultado'],BONUS=[0,.045,.095,.13];
 const casaB=v=>[0,3,7,12,19,27,36,47,60,75].filter(q=>v>=q).length,xp=()=>S.xp??=(S.hist||[]).filter(h=>h.pos===1).length*2,nvl=()=>casaB(xp()),forcaT=()=>(nvl()-1)*.12;
 const zona=q=>q.o+(q.x<35?'e':q.x>65?'d':'c');
+// Lateral por dentro: lateral de pé trocado na LE ou na LD, com o ponta do mesmo lado de pé natural
+const invertido=(C,q)=>{const n=sr(q.p),f=pe(q.p);if(q.o!=='D'||q.p.o!=='D'||!(n&&'ed'.includes(n)||ala(q.p))||f!=='D'&&f!=='E')return false;const e=f==='D';return q.k===(e?'e':'d')&&C.some(a=>a.o==='A'&&(e?a.x<40:a.x>60)&&pe(a.p)===(e?'E':'D'))};
 function ideias(s,C,t){const y=S.y,o={},n=k=>C.filter(q=>q.o===k).length,dD=n('D'),dM=n('M'),dA=n('A'),fora=C.filter(q=>q.o!=='G'),cen=q=>q.x>27&&q.x<73,L=k=>sr(k)||'-';
  if(MODA().filter(f=>f===s.f).length>1&&fora.length===10&&fora.every(q=>q.q>=.95)&&(S.coh??50)>=72)o.moda=null;
  const al=C.filter(q=>q.o==='M'&&!cen(q)&&'ed'.includes(L(q.p)));if(dD===3&&al.length>=2)o.alas=null;
@@ -19,7 +21,7 @@ function ideias(s,C,t){const y=S.y,o={},n=k=>C.filter(q=>q.o===k).length,dD=n('D
  const as=C.filter(q=>q.o==='A').sort((a,b)=>Math.abs(a.x-50)-Math.abs(b.x-50)),cf=as.slice(0,2-dA%2).find(q=>q.p.o==='M');if(cf)o.falso9=cf.i;
  const rg=C.find(q=>q.k==='v'&&'colr'.includes(L(q.p)));if(rg&&dD>=3)o.regista=rg.i;
  const mz=C.find(q=>q.o==='D'&&q.p.o==='M'&&(q.k?q.k==='z':cen(q)));if(mz&&s.sty>=0)o.constroi=mz.i;
- const pd=C.find(q=>q.o==='M'&&cen(q)&&'ed'.includes(L(q.p)));if(pd&&dD>=3)o.pordentro=pd.i;
+ const pd=y>=2010&&C.find(q=>invertido(C,q));if(pd)o.pordentro=pd.i;
  if(s.sty>0&&(media(C.map(q=>q.p.e))||0)>=82)o.pressao=null;
  if(s.sty<0&&S.olh?.dif>1&&C.some(q=>q.o==='A'&&!cen(q)))o.contra=null;
  if(t&&S.olh&&s.sty<=0){const m=sombra(C,S.olh,t);if(m?.ok)o.marca=m.m}
@@ -39,7 +41,7 @@ const domina=k=>S.tt?.[k]?.v||0;
 // Quanto pesa tudo isto no jogo: quanto criamos e quanto seguramos
 const BASEP=[.92,.89],CERTO=1.14;
 function peso(m){const[s,t]=m.h.c===S.me?[m.h,m.a]:[m.a,m.h],o=S.olh?.k&&S.olh.k===G.ok?S.olh:null,C=campo(s),on=G.id=ideias(s,C,t),md=media(C.map(q=>q.p.s))||75;let[p,q]=BASEP,fa=0,fd=0;
- for(const k in on){const i=IDEIA[k],v=domina(k),w=on[k]==null?1:clamp(.75+(get(on[k]).s-md)/22,.35,1.15),f=v<.3?-.025:BONUS[i.t(S.y)]*w*(.25+.75*Math.min(1,(v-.3)/.7));fa+=f*i.a;fd+=f*i.d}
+ for(const k in on){const i=IDEIA[k],v=domina(k),w=on[k]==null?1:clamp(.75+(get(on[k]).s-md)/22,.35,1.15),f=v<.3?-.025:BONUS[i.t(S.y)]*w*(.25+.75*Math.min(1,(v-.3)/.7))*(k==='pordentro'?1.2:1);fa+=f*i.a;fd+=f*i.d}
  p*=clamp(1+fa,.92,1.22);q*=clamp(1+fd,.92,1.22);
  if(o){const r=G.re=responde(C,o,s,t);if(r[0])p*=CERTO;if(r[1])q*=CERTO;if(o.dif>2){if(s.sty>0)q*=.95;if(s.sty<0)q*=1.03}else if(o.dif<-3&&s.sty<0&&o.a!=='contra')p*=.97}
  {const k=lbI(s.xi,s.sl,s.f);if(k>0){const g=libG(get(s.xi[k])),n=S.y<=1998?.7:0;p*=1+n*[-.02,0,.02][g]-(n?0:.015);q*=1+n*[-.01,.02,.04][g]-(n||s.sl.filter(z=>z==='D').length!==4?0:.02)}if(S.td)q*=1.012}

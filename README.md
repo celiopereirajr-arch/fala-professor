@@ -60,3 +60,7 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 ## Fontes
 
 Transfermarkt (compilado por salimt), bases de FIFA/EA FC, Championship Manager 97/98, Wikidata e imprensa da época. Bandeiras: flag-icons (licença MIT).
+
+## Continuar o projeto
+
+`CONTINUAR.md` tem as decisões, a rotina de publicação e o que falta. Testes: `ferramentas/testar.sh`.

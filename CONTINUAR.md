@@ -1,0 +1,49 @@
+# Para continuar o Fala, Professor! 95
+
+Resumo do que foi decidido até a versão **9.5** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+
+## Como publicar uma versão
+
+1. Mexer em `fonte/jogo/*.js`, `fonte/estilo.css` ou `dados/`. Subir a versão em `dados/jogo.json`.
+2. `ferramentas/testar.sh`. A lista de erros de cada teste tem que sair vazia (`[]`). Precisa de Python com Playwright e do Chromium em `/opt/pw-browsers`.
+3. Olhar a tela no celular (390 e 320 de largura), nos temas claro e escuro.
+4. `python3 ferramentas/ptbr.py .`, commit na `main` e push. O Vercel publica sozinho em cerca de um minuto.
+5. Publicar no artefato `claude/index.html` e `claude/dados.js`.
+6. Ler no log da montagem do Vercel as linhas `SUGESTAO` e `SUGESTOES por decidir`. Contar ao Celito; ele decide. A decisão fica em `dados/sugestoes.json`. **Não são lidas desde a 8.9.**
+
+Correção de jogador de 1995 que tem que valer também em carreira em andamento: `dados/correcoes1995.json`. A cada leva nova, trocar a marca `v90` por `v91` (e assim por diante) em todos os lugares em que aparece em `fonte/jogo/`, senão a carreira acha que já aplicou.
+
+## Decisões que valem sempre
+
+- Começa em 1995/96, com 60 clubes em seis divisões. As divisões saem do ranking de 1995 (`dados/ranking.json`). Jogadores novos até 2026/27, todos reais.
+- Tudo liberado, sem versão paga. Não é só Brasil.
+- Nenhum clube pode começar com elenco magro, na casa dos 14 jogadores. Mas "colocar nome só por colocar" também não.
+- Mercado simples: jogador não recusa proposta.
+- Lesões raras e calmas. O botão de líbero fica.
+- Diretoria: pode cobrar, mas não demite time vivo na tabela. Só demite por resultado depois de 8 rodadas e 8 jogos no clube. Aviso grande quando o cargo está em risco.
+- Botões de ficar e assumir usam as cores do clube. Troca de clube pede confirmação.
+- Gestor financeiro: um botão, com o conselho num balão de fala.
+- Treinadores: cada time começa com o real de 1995 e há sempre um de fora, que assume quando o jogador é demitido ou recusa um convite. Saem no ano em que pararam ou morreram; ex-jogadores entram quando começaram de verdade.
+- A carreira passa de 2026 sem jogadores novos, até o número mínimo, e termina com um parabéns e "Confira a sua história". Essa tela fica como está.
+- Dicas do caderno mostram a pista, não a resposta.
+- História em subdivisões; tela comprida se divide.
+- Desenhos dos goleiros e ícones dos troféus ficam como estão.
+- Jogador sem pé conhecido: destro só quando o Celito mandou (os quatro da 9.5).
+- Pessoal, de portfólio, sem fins comerciais. Um repositório por jogo.
+
+## O que falta
+
+- **Línguas:** por último, e só depois que o Celito aprovar o texto em português.
+
+**Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
+- Marquinhos (São Paulo) chegar só em 2004.
+- Meta da diretoria duas posições mais folgada na primeira temporada depois de subir.
+- Com o cargo em risco, convites só de clubes da mesma divisão ou de baixo.
+- Achar o lateral que o Flamengo tinha de verdade em 1995.
+
+## Cuidados com fontes
+
+- Alguns sites bloqueiam leitura automática (national-football-teams, zerozero, ogol, leballonrond, cruzeiropedia): usar só o que aparece na busca, sem insistir.
+- Não repetir consultas em massa à Wikimedia.
+- Não abrir arquivos cifrados do Football Manager (`.fmf`) nem baixar o Championship Manager 01/02.
+- Bases já usadas: Transfermarkt compilado por salimt, FIFA/EA FC, Championship Manager 97/98, Wikidata, imprensa da época.

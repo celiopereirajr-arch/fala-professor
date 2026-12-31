@@ -8,6 +8,7 @@
   {"clube": "Juventus", "nome": "Montero", "linha": "D", "forca": 85, "idade": 25, "potencial": 85, "posicao": "ZAG", "pe": "esquerdo", "pais": "Uruguai"},
   {"clube": "Lazio", "nome": "Nedvěd", "linha": "M", "forca": 83, "idade": 24, "potencial": 92, "posicao": "ME", "tambem": ["VOL", "MC", "MO", "SA"], "pe": "os dois", "pais": "República Tcheca"},
   {"clube": "Parma", "nome": "Zé Maria", "linha": "D", "forca": 79, "idade": 23, "potencial": 82, "posicao": "LD", "pe": "direito", "pais": "Brasil"},
+  {"clube": "Parma", "nome": "Mario Stanić", "linha": "A", "forca": 83, "idade": 24, "potencial": 84, "posicao": "PD", "pe": "direito", "pais": "Croácia"},
   {"clube": "Juventus", "nome": "Vieri", "linha": "A", "forca": 83, "idade": 23, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo"},
   {"clube": "Fluminense", "nome": "César", "linha": "M", "forca": 73, "idade": 22, "potencial": 82, "posicao": "MC", "pe": "esquerdo"},
   {"clube": "Roma", "nome": "Candela", "linha": "D", "forca": 80, "idade": 22, "potencial": 86, "posicao": "LE", "pe": "os dois", "pais": "França"},
@@ -35,6 +36,7 @@
   {"clube": "Betis", "nome": "Benjamín", "linha": "M", "forca": 77, "idade": 24, "potencial": 79, "posicao": "MD", "pe": "esquerdo"},
   {"clube": "Marseille", "nome": "Ecker", "linha": "D", "forca": 77, "idade": 26, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Bayern", "nome": "Élber", "linha": "A", "forca": 85, "idade": 24, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Brasil"},
+  {"clube": "Bayern", "nome": "Samuel Kuffour", "linha": "D", "forca": 77, "idade": 20, "potencial": 84, "posicao": "ZAG", "pe": "direito", "pais": "Gana"},
   {"clube": "Boca Juniors", "nome": "Traverso", "linha": "D", "forca": 80, "idade": 25, "potencial": 81, "posicao": "ZAG", "tambem": ["VOL"], "pe": "esquerdo"},
   {"clube": "River Plate", "nome": "Salas", "linha": "A", "forca": 83, "idade": 21, "potencial": 83, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo", "pais": "Chile"},
   {"clube": "Corinthians", "nome": "Edílson", "linha": "A", "forca": 84, "idade": 25, "potencial": 87, "posicao": "SA", "tambem": ["CA"], "pe": "direito"},
@@ -42,6 +44,7 @@
   {"clube": "PSG", "nome": "Leonardo Araújo", "linha": "M", "forca": 87, "idade": 26, "potencial": 89, "posicao": "ME", "tambem": ["LE", "MO"], "pe": "esquerdo", "pais": "Brasil"},
   {"clube": "Bordeaux", "nome": "Laslandes", "linha": "A", "forca": 81, "idade": 24, "potencial": 84, "posicao": "CA", "pe": "direito"},
   {"clube": "Bordeaux", "nome": "Ibrahim Ba", "linha": "M", "forca": 81, "idade": 23, "potencial": 85, "posicao": "MD", "pe": "direito"},
+  {"clube": "Bordeaux", "nome": "Cyril Domoraud", "linha": "D", "forca": 81, "idade": 25, "potencial": 83, "posicao": "ZAG", "pe": "direito", "pais": "Costa do Marfim"},
   {"clube": "Rangers", "nome": "Albertz", "linha": "M", "forca": 82, "idade": 25, "potencial": 84, "posicao": "ME", "pe": "esquerdo", "pais": "Alemanha"},
   {"clube": "Rangers", "nome": "Joachim Björklund", "linha": "D", "forca": 80, "idade": 25, "potencial": 82, "posicao": "ZAG", "pe": "direito", "pais": "Suécia"},
   {"clube": "Sampdoria", "nome": "Ferron", "linha": "G", "forca": 80, "idade": 31, "potencial": 80, "pe": "direito"},
@@ -53,6 +56,7 @@
   {"clube": "Ajax", "nome": "Babangida", "linha": "A", "forca": 82, "idade": 22, "potencial": 84, "posicao": "PD", "pe": "direito", "pais": "Nigéria"},
   {"clube": "Deportivo", "nome": "Songo'o", "linha": "G", "forca": 85, "idade": 32, "potencial": 86, "pe": "direito", "pais": "Camarões"},
   {"clube": "Borussia Dortmund", "nome": "Lambert", "linha": "M", "forca": 81, "idade": 27, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Escócia"},
+  {"clube": "Borussia Dortmund", "nome": "Jörg Heinrich", "linha": "D", "forca": 83, "idade": 27, "potencial": 84, "posicao": "LE", "pe": "direito"},
   {"clube": "Sevilla", "nome": "Velasco", "linha": "D", "forca": 71, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2000},
   {"clube": "Flamengo", "nome": "Bruno Quadros", "linha": "D", "forca": 70, "idade": 19, "potencial": 76, "posicao": "ZAG", "pe": "direito", "antes": 2001},
   {"clube": "Flamengo", "nome": "Gilberto", "linha": "D", "forca": 77, "idade": 20, "potencial": 84, "posicao": "LE", "pe": "esquerdo"},
@@ -64,6 +68,8 @@
   {"clube": "Barcelona", "nome": "Laurent Blanc", "linha": "D", "forca": 86, "idade": 31, "potencial": 87, "posicao": "ZAG", "pe": "direito", "pais": "França"},
   {"clube": "Grêmio", "nome": "Mauro Galvão", "linha": "D", "forca": 83, "idade": 35, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Guarani", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 23, "potencial": 88, "posicao": "CA", "pe": "esquerdo", "antes": 1998},
-  {"clube": "Guarani", "nome": "Renato Dirnei", "linha": "M", "forca": 73, "idade": 17, "potencial": 84, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "antes": 2004}
+  {"clube": "Guarani", "nome": "Renato Dirnei", "linha": "M", "forca": 73, "idade": 17, "potencial": 84, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "antes": 2004},
+  {"clube": "Real Madrid", "nome": "Bodo Illgner", "linha": "G", "forca": 85, "idade": 29, "potencial": 86, "pe": "direito", "pais": "Alemanha"},
+  {"clube": "Inter", "nome": "Jocelyn Angloma", "linha": "D", "forca": 83, "idade": 31, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "França"}
  ]
 }

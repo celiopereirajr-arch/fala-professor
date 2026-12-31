@@ -2,6 +2,7 @@
  "ano": 2006,
  "jogadores": [
   {"clube": "Borussia Dortmund", "nome": "Nuri Şahin", "linha": "M", "forca": 76, "idade": 17, "potencial": 85, "posicao": "MC", "tambem": ["VOL"], "pe": "esquerdo", "pais": "Turquia"},
+  {"clube": "Borussia Dortmund", "nome": "Alexander Frei", "linha": "A", "forca": 83, "idade": 27, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Suíça"},
   {"clube": "Bordeaux", "nome": "Fernando Menegazzo", "linha": "M", "forca": 79, "idade": 25, "potencial": 81, "posicao": "VOL", "pe": "direito", "pais": "Brasil"},
   {"clube": "Blackburn", "nome": "David Bentley", "linha": "M", "forca": 79, "idade": 21, "potencial": 82, "posicao": "MD", "tambem": ["SA"], "pe": "direito"},
   {"clube": "Rangers", "nome": "Charlie Adam", "linha": "M", "forca": 75, "idade": 20, "potencial": 82, "posicao": "MC", "tambem": ["MO", "VOL"], "pe": "esquerdo"},
@@ -11,6 +12,7 @@
   {"clube": "Atlético de Madrid", "nome": "José Manuel Jurado", "linha": "M", "forca": 77, "idade": 20, "potencial": 84, "posicao": "MO", "pe": "direito"},
   {"clube": "Valencia", "nome": "David Silva", "linha": "M", "forca": 80, "idade": 20, "potencial": 94, "posicao": "MO", "tambem": ["MC", "ME", "SA"], "pe": "esquerdo"},
   {"clube": "Deportivo", "nome": "Filipe Luís", "linha": "D", "forca": 77, "idade": 21, "potencial": 89, "posicao": "LE", "pe": "esquerdo", "pais": "Brasil"},
+  {"clube": "Deportivo", "nome": "Antonio Barragán", "linha": "D", "forca": 74, "idade": 19, "potencial": 82, "posicao": "LD", "pe": "direito"},
   {"clube": "Roma", "nome": "Vučinić", "linha": "A", "forca": 82, "idade": 22, "potencial": 87, "posicao": "CA", "pe": "direito", "pais": "Montenegro"},
   {"clube": "Roma", "nome": "Marco Cassetti", "linha": "D", "forca": 80, "idade": 29, "potencial": 81, "posicao": "LD", "pe": "direito"},
   {"clube": "Juventus", "nome": "Marchisio", "linha": "M", "forca": 77, "idade": 20, "potencial": 89, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
@@ -43,11 +45,13 @@
   {"clube": "Galatasaray", "nome": "Mehmet Topal", "linha": "M", "forca": 76, "idade": 20, "potencial": 83, "posicao": "VOL", "tambem": ["ZAG"], "pe": "direito"},
   {"clube": "River Plate", "nome": "Belluschi", "linha": "M", "forca": 79, "idade": 23, "potencial": 82, "posicao": "MO", "tambem": ["MC", "MD", "SA"], "pe": "direito"},
   {"clube": "River Plate", "nome": "Augusto Fernández", "linha": "M", "forca": 74, "idade": 20, "potencial": 82, "posicao": "MC", "tambem": ["VOL", "MD"], "pe": "direito"},
+  {"clube": "River Plate", "nome": "Juan Pablo Carrizo", "linha": "G", "forca": 77, "idade": 22, "potencial": 82, "pe": "direito"},
   {"clube": "Santos", "nome": "Kléber Corrêa", "linha": "D", "forca": 80, "idade": 26, "potencial": 82, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Santos", "nome": "Jonas", "linha": "A", "forca": 79, "idade": 22, "potencial": 84, "posicao": "SA", "pe": "direito"},
   {"clube": "Santos", "nome": "Wellington Paulista", "linha": "A", "forca": 74, "idade": 22, "potencial": 79, "posicao": "CA", "pe": "direito", "antes": 2008},
   {"clube": "São Paulo", "nome": "Miranda", "linha": "D", "forca": 80, "idade": 21, "potencial": 89, "posicao": "ZAG", "pe": "direito"},
   {"clube": "São Paulo", "nome": "Breno", "linha": "D", "forca": 75, "idade": 16, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "São Paulo", "nome": "André Dias", "linha": "D", "forca": 78, "idade": 27, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Juninho", "linha": "D", "forca": 77, "idade": 24, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Kaiserslautern", "nome": "Marcel Ziemer", "linha": "A", "forca": 73, "idade": 21, "potencial": 78, "posicao": "CA", "pe": "direito"},
   {"clube": "Celta", "nome": "Roberto Lago", "linha": "D", "forca": 73, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
@@ -71,10 +75,12 @@
   {"clube": "Liverpool", "nome": "Emiliano Insúa", "linha": "D", "forca": 72, "idade": 17, "potencial": 83, "posicao": "LE", "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Cruzeiro", "nome": "Thiago Heleno", "linha": "D", "forca": 70, "idade": 18, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Marcelo Grohe", "linha": "G", "forca": 76, "idade": 19, "potencial": 84, "pe": "direito"},
+  {"clube": "Grêmio", "nome": "Germán Herrera", "linha": "A", "forca": 76, "idade": 23, "potencial": 80, "posicao": "CA", "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Werder Bremen", "nome": "Peter Niemeyer", "linha": "M", "forca": 75, "idade": 23, "potencial": 79, "posicao": "VOL", "pe": "direito"},
   {"clube": "Celtic", "nome": "Gary Caldwell", "linha": "D", "forca": 80, "idade": 24, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Benfica", "nome": "Konstantinos Katsouranis", "linha": "M", "forca": 83, "idade": 27, "potencial": 84, "posicao": "VOL", "pe": "direito", "pais": "Grécia"},
   {"clube": "Real Madrid", "nome": "Miguel Torres", "linha": "D", "forca": 74, "idade": 20, "potencial": 81, "posicao": "LD", "pe": "direito"},
-  {"clube": "Betis", "nome": "Fernando Vega", "linha": "D", "forca": 75, "idade": 22, "potencial": 80, "posicao": "LE", "pe": "esquerdo"}
+  {"clube": "Betis", "nome": "Fernando Vega", "linha": "D", "forca": 75, "idade": 22, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
+  {"clube": "Inter", "nome": "Fabio Grosso", "linha": "D", "forca": 83, "idade": 29, "potencial": 84, "posicao": "LE", "pe": "esquerdo"}
  ]
 }

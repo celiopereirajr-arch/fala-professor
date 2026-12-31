@@ -103,6 +103,7 @@
   {"clube": "São Paulo", "nome": "Júlio Baptista", "linha": "M", "forca": 75, "idade": 19, "potencial": 86, "posicao": "MO", "tambem": ["VOL", "MC", "SA", "CA"], "pe": "os dois"},
   {"clube": "PSG", "nome": "Pochettino", "linha": "D", "forca": 81, "idade": 29, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Argentina"},
   {"clube": "PSG", "nome": "Fiorèse", "linha": "M", "forca": 76, "idade": 26, "potencial": 77, "posicao": "PD", "pe": "direito", "antes": 1999},
+  {"clube": "PSG", "nome": "Bartholomew Ogbeche", "linha": "A", "forca": 68, "idade": 17, "potencial": 79, "posicao": "CA", "pe": "direito", "pais": "Nigéria"},
   {"clube": "Borussia Dortmund", "nome": "Rosický", "linha": "M", "forca": 81, "idade": 20, "potencial": 90, "posicao": "MO", "tambem": ["MD"], "pe": "os dois", "pais": "República Tcheca"},
   {"clube": "Borussia Dortmund", "nome": "Koller", "linha": "A", "forca": 85, "idade": 28, "potencial": 86, "posicao": "CA", "pe": "direito", "pais": "República Tcheca"},
   {"clube": "Borussia Dortmund", "nome": "Kehl", "linha": "M", "forca": 78, "idade": 21, "potencial": 83, "posicao": "VOL", "tambem": ["ZAG", "MC"], "pe": "esquerdo"},
@@ -118,10 +119,14 @@
   {"clube": "River Plate", "nome": "Cavenaghi", "linha": "A", "forca": 77, "idade": 18, "potencial": 86, "posicao": "CA", "pe": "direito"},
   {"clube": "River Plate", "nome": "Demichelis", "linha": "D", "forca": 76, "idade": 20, "potencial": 86, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Barcelona", "nome": "Motta", "linha": "M", "forca": 74, "idade": 18, "potencial": 86, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo", "pais": "Itália", "antes": 2003},
+  {"clube": "Barcelona", "nome": "Fernando Navarro", "linha": "D", "forca": 76, "idade": 19, "potencial": 84, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "PSV", "nome": "Vennegoor of Hesselink", "linha": "A", "forca": 78, "idade": 22, "potencial": 82, "posicao": "CA", "pe": "direito", "antes": 2003},
   {"clube": "Milan", "nome": "Massimo Donati", "linha": "M", "forca": 78, "idade": 20, "potencial": 85, "posicao": "VOL", "pe": "direito"},
   {"clube": "Milan", "nome": "Javi Moreno", "linha": "A", "forca": 83, "idade": 27, "potencial": 84, "posicao": "CA", "pe": "esquerdo", "pais": "Espanha"},
+  {"clube": "Milan", "nome": "Cosmin Contra", "linha": "D", "forca": 82, "idade": 26, "potencial": 83, "posicao": "LD", "pe": "direito", "pais": "Romênia"},
   {"clube": "Zaragoza", "nome": "Luciano Galletti", "linha": "A", "forca": 77, "idade": 21, "potencial": 83, "posicao": "PD", "pe": "direito", "pais": "Argentina"},
-  {"clube": "Flamengo", "nome": "Felipe Melo", "linha": "M", "forca": 77, "idade": 18, "potencial": 87, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "antes": 2003}
+  {"clube": "Flamengo", "nome": "Felipe Melo", "linha": "M", "forca": 77, "idade": 18, "potencial": 87, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "antes": 2003},
+  {"clube": "Chelsea", "nome": "Carlton Cole", "linha": "A", "forca": 74, "idade": 18, "potencial": 84, "posicao": "CA", "pe": "direito"},
+  {"clube": "Juventus", "nome": "Cristian Zenoni", "linha": "D", "forca": 83, "idade": 24, "potencial": 84, "posicao": "LD", "pe": "direito"}
  ]
 }

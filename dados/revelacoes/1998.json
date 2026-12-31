@@ -36,6 +36,8 @@
   {"clube": "Internacional", "nome": "Lúcio", "linha": "D", "forca": 79, "idade": 20, "potencial": 88, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Monaco", "nome": "Sagnol", "linha": "D", "forca": 84, "idade": 21, "potencial": 84, "posicao": "LD", "pe": "direito"},
   {"clube": "Monaco", "nome": "Julien Rodriguez", "linha": "D", "forca": 71, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2002},
+  {"clube": "Monaco", "nome": "Sabri Lamouchi", "linha": "M", "forca": 82, "idade": 27, "potencial": 83, "posicao": "MC", "pe": "direito"},
+  {"clube": "Monaco", "nome": "Christanval", "linha": "D", "forca": 75, "idade": 20, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Bayern", "nome": "Salihamidžić", "linha": "D", "forca": 82, "idade": 21, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "Bósnia"},
   {"clube": "Bayern", "nome": "Linke", "linha": "D", "forca": 83, "idade": 28, "potencial": 84, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito", "antes": 1996},
   {"clube": "Bayern", "nome": "Jeremies", "linha": "M", "forca": 83, "idade": 24, "potencial": 87, "posicao": "VOL", "pe": "direito", "antes": 1996},
@@ -97,6 +99,7 @@
   {"clube": "Sevilla", "nome": "Nicolás Olivera", "linha": "A", "forca": 73, "idade": 20, "potencial": 80, "posicao": "SA", "pe": "os dois", "pais": "Uruguai"},
   {"clube": "Bordeaux", "nome": "Hervé Alicarte", "linha": "D", "forca": 78, "idade": 24, "potencial": 79, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Roma", "nome": "Pierre Womé", "linha": "D", "forca": 76, "idade": 19, "potencial": 84, "posicao": "LE", "pe": "esquerdo", "pais": "Camarões"},
-  {"clube": "São Paulo", "nome": "Edu", "linha": "A", "forca": 75, "idade": 19, "potencial": 83, "posicao": "SA", "pe": "direito", "antes": 2003}
+  {"clube": "São Paulo", "nome": "Edu", "linha": "A", "forca": 75, "idade": 19, "potencial": 83, "posicao": "SA", "pe": "direito", "antes": 2003},
+  {"clube": "Borussia Dortmund", "nome": "Sergej Barbarez", "linha": "M", "forca": 81, "idade": 27, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "Bósnia"}
  ]
 }

@@ -63,6 +63,7 @@
   {"clube": "Santos", "nome": "Gabriel Bontempo", "linha": "M", "forca": 73, "idade": 19, "potencial": 81, "posicao": "MC", "tambem": ["MO"], "pe": "direito"},
   {"clube": "São Paulo", "nome": "Lucas Ferreira", "linha": "A", "forca": 73, "idade": 18, "potencial": 81, "posicao": "PD", "pe": "esquerdo"},
   {"clube": "Corinthians", "nome": "Breno Bidon", "linha": "M", "forca": 75, "idade": 19, "potencial": 84, "posicao": "MC", "pe": "esquerdo"},
+  {"clube": "Corinthians", "nome": "Rodrigo Garro", "linha": "M", "forca": 81, "idade": 26, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Palmeiras", "nome": "Vitor Reis", "linha": "D", "forca": 76, "idade": 18, "potencial": 85, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Gustavo Martins", "linha": "D", "forca": 74, "idade": 22, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Thiago Almada", "linha": "M", "forca": 82, "idade": 23, "potencial": 85, "posicao": "PE", "tambem": ["MO"], "pe": "direito", "pais": "Argentina"},

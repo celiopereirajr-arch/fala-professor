@@ -58,6 +58,7 @@
   {"clube": "Lyon", "nome": "Marlet", "linha": "A", "forca": 78, "idade": 26, "potencial": 79, "posicao": "CA", "pe": "direito", "antes": 1998},
   {"clube": "Lyon", "nome": "Govou", "linha": "A", "forca": 76, "idade": 21, "potencial": 82, "posicao": "PD", "pe": "direito", "antes": 2003},
   {"clube": "Lyon", "nome": "Patrick Müller", "linha": "D", "forca": 82, "idade": 24, "potencial": 83, "posicao": "ZAG", "pe": "direito", "pais": "Suíça"},
+  {"clube": "Lyon", "nome": "Eric Deflandre", "linha": "D", "forca": 80, "idade": 27, "potencial": 81, "posicao": "LD", "pe": "direito", "pais": "Bélgica"},
   {"clube": "Ajax", "nome": "Van der Vaart", "linha": "M", "forca": 76, "idade": 17, "potencial": 91, "posicao": "MO", "tambem": ["MC", "SA"], "pe": "esquerdo"},
   {"clube": "Ajax", "nome": "Galásek", "linha": "M", "forca": 80, "idade": 27, "potencial": 81, "posicao": "VOL", "tambem": ["ZAG", "MC"], "pe": "direito", "pais": "República Tcheca", "antes": 1997},
   {"clube": "Ajax", "nome": "Pasanen", "linha": "D", "forca": 70, "idade": 19, "potencial": 80, "posicao": "ZAG", "pe": "direito", "pais": "Finlândia", "antes": 2001},
@@ -84,6 +85,7 @@
   {"clube": "Rangers", "nome": "Kenny Miller", "linha": "A", "forca": 78, "idade": 21, "potencial": 84, "posicao": "CA", "pe": "direito"},
   {"clube": "Sevilla", "nome": "Pablo Alfaro", "linha": "D", "forca": 78, "idade": 31, "potencial": 78, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Sevilla", "nome": "Javi Navarro", "linha": "D", "forca": 78, "idade": 26, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "Sevilla", "nome": "David Castedo", "linha": "D", "forca": 75, "idade": 26, "potencial": 76, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Zaragoza", "nome": "Láinez", "linha": "G", "forca": 76, "idade": 27, "potencial": 78, "pe": "direito"},
   {"clube": "Napoli", "nome": "Amauri", "linha": "A", "forca": 73, "idade": 20, "potencial": 84, "posicao": "CA", "pe": "direito"},
   {"clube": "Napoli", "nome": "Fontana", "linha": "G", "forca": 84, "idade": 33, "potencial": 85, "pe": "direito", "antes": 1996},
@@ -99,11 +101,13 @@
   {"clube": "Fiorentina", "nome": "Moretti", "linha": "D", "forca": 72, "idade": 19, "potencial": 83, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "antes": 2001},
   {"clube": "PSV", "nome": "Kežman", "linha": "A", "forca": 76, "idade": 21, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Sérvia", "antes": 2003},
   {"clube": "Kaiserslautern", "nome": "Grammozis", "linha": "D", "forca": 71, "idade": 22, "potencial": 75, "pe": "direito", "pais": "Grécia", "antes": 2002},
+  {"clube": "Kaiserslautern", "nome": "Vratislav Lokvenc", "linha": "A", "forca": 80, "idade": 27, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "República Tcheca"},
   {"clube": "Juventus", "nome": "Michele Paramatti", "linha": "D", "forca": 79, "idade": 32, "potencial": 80, "posicao": "LE", "pe": "os dois"},
   {"clube": "Newcastle", "nome": "Lomana LuaLua", "linha": "A", "forca": 75, "idade": 20, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "RD Congo"},
   {"clube": "Porto", "nome": "Cândido Costa", "linha": "A", "forca": 74, "idade": 19, "potencial": 82, "posicao": "PD", "pe": "direito"},
   {"clube": "PSG", "nome": "Sylvain Distin", "linha": "D", "forca": 78, "idade": 23, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Parma", "nome": "Patrick Mboma", "linha": "A", "forca": 81, "idade": 30, "potencial": 82, "posicao": "CA", "pe": "esquerdo", "pais": "Camarões"},
-  {"clube": "Cruzeiro", "nome": "Jefferson", "linha": "G", "forca": 77, "idade": 17, "potencial": 88, "pe": "esquerdo", "antes": 2003}
+  {"clube": "Cruzeiro", "nome": "Jefferson", "linha": "G", "forca": 77, "idade": 17, "potencial": 88, "pe": "esquerdo", "antes": 2003},
+  {"clube": "Palmeiras", "nome": "Rodrigo Taddei", "linha": "A", "forca": 77, "idade": 20, "potencial": 84, "posicao": "PD", "pe": "direito"}
  ]
 }

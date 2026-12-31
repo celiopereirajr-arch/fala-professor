@@ -114,6 +114,7 @@
   {"clube": "Cruzeiro", "nome": "Jefferson", "linha": "G", "forca": 77, "idade": 17, "potencial": 88, "pe": "esquerdo", "antes": 2003},
   {"clube": "Palmeiras", "nome": "Rodrigo Taddei", "linha": "A", "forca": 77, "idade": 20, "potencial": 84, "posicao": "PD", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Tuta", "linha": "A", "forca": 79, "idade": 26, "potencial": 80, "posicao": "CA", "pe": "direito"},
+  {"clube": "Palmeiras", "nome": "Basílio", "linha": "A", "forca": 80, "idade": 28, "potencial": 81, "posicao": "SA", "pe": "direito", "antes": 2004},
   {"clube": "Feyenoord", "nome": "Johan Elmander", "linha": "A", "forca": 74, "idade": 19, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Suécia"}
  ]
 }

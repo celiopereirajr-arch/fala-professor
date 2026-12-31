@@ -116,7 +116,8 @@
   ["Oulida", "D", 1975, "M", 21, 78],
   ["Faber", "D", 1967, "D", 23, 80],
   ["Vink", "D", 1968, "M", 24, 80],
-  ["Rob Maas", "D", 1970, "M", 25, 78]
+  ["Rob Maas", "D", 1970, "M", 25, 78],
+  ["Agnaldo", "D", 1969, "D", 27, 0]
  ],
  "sai": [
   ["Cláudio", "D", 1968, "ZAG", "Brasil"],
@@ -492,6 +493,7 @@
   ["Cássio", "D", 1971, "LE", "Brasil"],
   ["Delfí", "D", 1970, "LD", "Espanha"],
   ["Soler", "M", 1965, "VOL", "Espanha"],
-  ["Sanjuán", "D", 1971, "", "Espanha"]
+  ["Sanjuán", "D", 1971, "", "Espanha"],
+  ["Clóvis", "A", 1971, "CA", "Brasil"]
  ]
 }

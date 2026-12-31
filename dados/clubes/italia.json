@@ -135,7 +135,7 @@
    {"nome": "Padalino", "linha": "D", "forca": 79, "idade": 23, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Carnasciali", "linha": "D", "forca": 79, "idade": 28, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Serena", "linha": "D", "forca": 78, "idade": 24, "potencial": 82, "posicao": "LE", "pe": "esquerdo"},
-   {"nome": "Pioli", "linha": "D", "forca": 78, "idade": 29, "posicao": "ZAG"},
+   {"nome": "Pioli", "linha": "D", "forca": 78, "idade": 29, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Rui Costa", "linha": "M", "forca": 88, "idade": 23, "potencial": 93, "posicao": "MO", "tambem": ["MC"], "pe": "direito", "pais": "Portugal"},
    {"nome": "Schwarz", "linha": "M", "forca": 84, "idade": 26, "potencial": 85, "posicao": "MC", "tambem": ["ME", "VOL"], "pe": "esquerdo", "pais": "Suécia"},
    {"nome": "Cois", "linha": "M", "forca": 77, "idade": 23, "potencial": 79, "posicao": "VOL", "pe": "direito"},

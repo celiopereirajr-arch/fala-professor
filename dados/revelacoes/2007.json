@@ -110,6 +110,7 @@
   {"clube": "Boca Juniors", "nome": "Álvaro González", "linha": "M", "forca": 80, "idade": 23, "potencial": 84, "posicao": "MC", "pe": "direito", "pais": "Uruguai"},
   {"clube": "Boca Juniors", "nome": "Gabriel Paletta", "linha": "D", "forca": 77, "idade": 21, "potencial": 83, "posicao": "ZAG", "pe": "direito", "pais": "Itália"},
   {"clube": "Boca Juniors", "nome": "Leandro Gracián", "linha": "M", "forca": 77, "idade": 25, "potencial": 79, "posicao": "MO", "pe": "direito"},
+  {"clube": "Boca Juniors", "nome": "Cristian Chávez", "linha": "M", "forca": 75, "idade": 21, "potencial": 81, "posicao": "MO", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Cássio Ramos", "linha": "G", "forca": 72, "idade": 20, "potencial": 86, "pe": "esquerdo"},
   {"clube": "Grêmio", "nome": "Carlos Eduardo", "linha": "M", "forca": 77, "idade": 20, "potencial": 84, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Zaragoza", "nome": "Javier Paredes", "linha": "D", "forca": 73, "idade": 25, "potencial": 77, "posicao": "LE", "pe": "esquerdo", "antes": 2011},

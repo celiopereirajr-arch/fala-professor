@@ -53,7 +53,7 @@
   {"clube": "Milan", "nome": "Davide Calabria", "linha": "D", "forca": 77, "idade": 19, "potencial": 85, "posicao": "LD", "pe": "direito"},
   {"clube": "Milan", "nome": "Juraj Kucka", "linha": "M", "forca": 83, "idade": 28, "potencial": 84, "posicao": "MC", "pe": "direito", "pais": "Eslováquia"},
   {"clube": "Juventus", "nome": "Dybala", "linha": "A", "forca": 83, "idade": 21, "potencial": 90, "posicao": "SA", "tambem": ["MO", "CA"], "pe": "esquerdo", "pais": "Argentina"},
-  {"clube": "Juventus", "nome": "Rugani Daniele", "linha": "D", "forca": 77, "idade": 21, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "Juventus", "nome": "Daniele Rugani", "linha": "D", "forca": 77, "idade": 21, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Juventus", "nome": "Simone Zaza", "linha": "A", "forca": 84, "idade": 24, "potencial": 85, "posicao": "CA", "pe": "esquerdo"},
   {"clube": "Inter", "nome": "Marcelo Brozović", "linha": "M", "forca": 80, "idade": 22, "potencial": 87, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Croácia"},
   {"clube": "Inter", "nome": "Jeison Murillo", "linha": "D", "forca": 81, "idade": 23, "potencial": 85, "posicao": "ZAG", "pe": "direito", "pais": "Colômbia"},

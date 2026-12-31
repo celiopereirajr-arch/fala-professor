@@ -123,7 +123,7 @@
    {"nome": "Slater", "linha": "M", "forca": 76, "idade": 26, "potencial": 77, "posicao": "MC"},
    {"nome": "Billy McKinlay", "linha": "M", "forca": 77, "idade": 26, "potencial": 78, "posicao": "MC", "pe": "direito", "pais": "Escócia"},
    {"nome": "Shearer", "linha": "A", "forca": 94, "idade": 24, "potencial": 95, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-   {"nome": "Sutton", "linha": "A", "forca": 85, "idade": 22, "potencial": 87, "posicao": "CA", "pe": "esquerdo"},
+   {"nome": "Sutton", "linha": "A", "forca": 85, "idade": 22, "potencial": 87, "posicao": "CA", "pe": "direito"},
    {"nome": "Newell", "linha": "A", "forca": 78, "idade": 30, "posicao": "CA", "pe": "direito"},
    {"nome": "Warhurst", "linha": "M", "forca": 76, "idade": 25, "potencial": 77, "posicao": "MC", "pe": "direito"},
    {"nome": "Coughlan", "linha": "D", "forca": 66, "idade": 20, "potencial": 72, "posicao": "ZAG", "pe": "direito", "pais": "Irlanda"}

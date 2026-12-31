@@ -52,7 +52,7 @@
    {"nome": "Nowotny", "linha": "D", "forca": 77, "idade": 21, "potencial": 90, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "direito"},
    {"nome": "Münch", "linha": "D", "forca": 77, "idade": 23, "potencial": 79, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Schuster", "linha": "M", "forca": 84, "idade": 35, "posicao": "MC", "tambem": ["VOL", "ZAG"], "pe": "direito"},
-   {"nome": "Paulo Sérgio", "linha": "M", "forca": 84, "idade": 26, "potencial": 87, "posicao": "PD", "tambem": ["ME", "PE"], "pe": "esquerdo", "pais": "Brasil"},
+   {"nome": "Paulo Sérgio", "linha": "M", "forca": 84, "idade": 26, "potencial": 87, "posicao": "PD", "tambem": ["ME", "PE"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Ramelow", "linha": "M", "forca": 75, "idade": 21, "potencial": 86, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
    {"nome": "Lehnhoff", "linha": "M", "forca": 77, "idade": 32, "posicao": "ME", "pe": "direito"},
    {"nome": "Hapal", "linha": "M", "forca": 78, "idade": 26, "potencial": 79, "posicao": "ME", "pe": "esquerdo", "pais": "República Tcheca"},

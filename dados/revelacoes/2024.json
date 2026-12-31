@@ -34,6 +34,7 @@
   {"clube": "Juventus", "nome": "Teun Koopmeiners", "linha": "M", "forca": 85, "idade": 26, "potencial": 86, "posicao": "MO", "pe": "esquerdo", "pais": "Holanda"},
   {"clube": "Juventus", "nome": "Khéphren Thuram", "linha": "M", "forca": 82, "idade": 23, "potencial": 86, "posicao": "MC", "pe": "direito", "pais": "França"},
   {"clube": "Lazio", "nome": "Nuno Tavares", "linha": "D", "forca": 80, "idade": 24, "potencial": 82, "posicao": "LE", "tambem": ["LD", "ME"], "pe": "esquerdo", "pais": "Portugal"},
+  {"clube": "Lazio", "nome": "Boulaye Dia", "linha": "A", "forca": 81, "idade": 28, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Senegal"},
   {"clube": "Roma", "nome": "Matías Soulé", "linha": "A", "forca": 77, "idade": 21, "potencial": 85, "posicao": "PD", "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Roma", "nome": "Manu Koné", "linha": "M", "forca": 81, "idade": 23, "potencial": 85, "posicao": "MC", "pe": "direito", "pais": "França"},
   {"clube": "Roma", "nome": "Artem Dovbyk", "linha": "A", "forca": 84, "idade": 27, "potencial": 85, "posicao": "CA", "pe": "esquerdo", "pais": "Ucrânia"},
@@ -56,6 +57,7 @@
   {"clube": "Sporting", "nome": "Geovany Quenda", "linha": "M", "forca": 76, "idade": 17, "potencial": 87, "posicao": "MD", "pe": "esquerdo"},
   {"clube": "Celtic", "nome": "Arne Engels", "linha": "M", "forca": 77, "idade": 21, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Bélgica"},
   {"clube": "Galatasaray", "nome": "Osimhen", "linha": "A", "forca": 87, "idade": 25, "potencial": 89, "posicao": "CA", "pe": "direito", "pais": "Nigéria"},
+  {"clube": "Galatasaray", "nome": "Roland Sallai", "linha": "D", "forca": 81, "idade": 27, "potencial": 82, "posicao": "LD", "pe": "direito", "pais": "Hungria"},
   {"clube": "Boca Juniors", "nome": "Milton Delgado", "linha": "M", "forca": 73, "idade": 19, "potencial": 83, "posicao": "VOL", "pe": "direito"},
   {"clube": "River Plate", "nome": "Franco Mastantuono", "linha": "M", "forca": 76, "idade": 17, "potencial": 89, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Evertton Araújo", "linha": "M", "forca": 73, "idade": 21, "potencial": 78, "posicao": "VOL", "pe": "direito"},
@@ -64,6 +66,7 @@
   {"clube": "São Paulo", "nome": "Lucas Ferreira", "linha": "A", "forca": 73, "idade": 18, "potencial": 81, "posicao": "PD", "pe": "esquerdo"},
   {"clube": "Corinthians", "nome": "Breno Bidon", "linha": "M", "forca": 75, "idade": 19, "potencial": 84, "posicao": "MC", "pe": "esquerdo"},
   {"clube": "Corinthians", "nome": "Rodrigo Garro", "linha": "M", "forca": 81, "idade": 26, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "Argentina"},
+  {"clube": "Corinthians", "nome": "Igor Coronado", "linha": "M", "forca": 78, "idade": 32, "potencial": 79, "posicao": "MO", "pe": "direito", "pais": "Itália"},
   {"clube": "Palmeiras", "nome": "Vitor Reis", "linha": "D", "forca": 76, "idade": 18, "potencial": 85, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Gustavo Martins", "linha": "D", "forca": 74, "idade": 22, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Thiago Almada", "linha": "M", "forca": 82, "idade": 23, "potencial": 85, "posicao": "PE", "tambem": ["MO"], "pe": "direito", "pais": "Argentina"},
@@ -77,6 +80,7 @@
   {"clube": "West Ham", "nome": "Crysencio Summerville", "linha": "A", "forca": 80, "idade": 23, "potencial": 84, "posicao": "PE", "pe": "direito", "pais": "Holanda"},
   {"clube": "Lyon", "nome": "Georges Mikautadze", "linha": "A", "forca": 83, "idade": 24, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Geórgia"},
   {"clube": "Vasco", "nome": "Juan Sforza", "linha": "M", "forca": 74, "idade": 22, "potencial": 79, "posicao": "VOL", "pe": "esquerdo", "pais": "Argentina"},
-  {"clube": "Feyenoord", "nome": "Anis Hadj Moussa", "linha": "A", "forca": 77, "idade": 22, "potencial": 82, "posicao": "PD", "pe": "esquerdo", "pais": "Argélia"}
+  {"clube": "Feyenoord", "nome": "Anis Hadj Moussa", "linha": "A", "forca": 77, "idade": 22, "potencial": 82, "posicao": "PD", "pe": "esquerdo", "pais": "Argélia"},
+  {"clube": "Feyenoord", "nome": "In-beom Hwang", "linha": "M", "forca": 81, "idade": 28, "potencial": 82, "posicao": "VOL", "pe": "os dois", "pais": "Coreia do Sul"}
  ]
 }

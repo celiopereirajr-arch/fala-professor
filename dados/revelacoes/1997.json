@@ -97,6 +97,7 @@
   {"clube": "Guarani", "nome": "Rubens Cardoso", "linha": "D", "forca": 70, "idade": 20, "potencial": 76, "posicao": "LE", "pe": "esquerdo", "antes": 2001},
   {"clube": "Arsenal", "nome": "Matthew Upson", "linha": "D", "forca": 75, "idade": 18, "potencial": 85, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Arsenal", "nome": "Luís Boa Morte", "linha": "M", "forca": 76, "idade": 20, "potencial": 83, "posicao": "ME", "pe": "esquerdo", "pais": "Portugal"},
+  {"clube": "Arsenal", "nome": "Alexander Manninger", "linha": "G", "forca": 74, "idade": 20, "potencial": 81, "pe": "direito", "pais": "Áustria"},
   {"clube": "Lyon", "nome": "Steed Malbranque", "linha": "M", "forca": 71, "idade": 17, "potencial": 82, "posicao": "MC", "pe": "direito"},
   {"clube": "Chelsea", "nome": "Celestine Babayaro", "linha": "D", "forca": 74, "idade": 19, "potencial": 82, "posicao": "LE", "pe": "esquerdo", "pais": "Nigéria"},
   {"clube": "West Ham", "nome": "Trevor Sinclair", "linha": "A", "forca": 80, "idade": 24, "potencial": 81, "posicao": "PE", "pe": "direito"},
@@ -108,6 +109,7 @@
   {"clube": "Betis", "nome": "Fernando", "linha": "M", "forca": 79, "idade": 26, "potencial": 80, "posicao": "ME", "pe": "esquerdo"},
   {"clube": "Celta", "nome": "Goran Djorovic", "linha": "D", "forca": 80, "idade": 26, "potencial": 81, "posicao": "ZAG", "pe": "os dois", "pais": "Sérvia"},
   {"clube": "Barcelona", "nome": "Ruud Hesp", "linha": "G", "forca": 81, "idade": 32, "potencial": 82, "pe": "direito", "pais": "Holanda"},
-  {"clube": "Milan", "nome": "Francesco Coco", "linha": "D", "forca": 76, "idade": 20, "potencial": 83, "posicao": "LE", "pe": "direito"}
+  {"clube": "Milan", "nome": "Francesco Coco", "linha": "D", "forca": 76, "idade": 20, "potencial": 83, "posicao": "LE", "pe": "direito"},
+  {"clube": "PSG", "nome": "Édouard Cissé", "linha": "M", "forca": 72, "idade": 19, "potencial": 80, "posicao": "VOL", "pe": "direito"}
  ]
 }

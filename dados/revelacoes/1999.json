@@ -20,6 +20,7 @@
   {"clube": "Deportivo", "nome": "Makaay", "linha": "A", "forca": 84, "idade": 24, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Holanda"},
   {"clube": "Werder Bremen", "nome": "Pizarro", "linha": "A", "forca": 82, "idade": 20, "potencial": 85, "posicao": "CA", "pe": "direito", "pais": "Peru"},
   {"clube": "Kaiserslautern", "nome": "Klose", "linha": "A", "forca": 74, "idade": 21, "potencial": 91, "posicao": "CA", "pe": "direito"},
+  {"clube": "Kaiserslautern", "nome": "Igli Tare", "linha": "A", "forca": 78, "idade": 26, "potencial": 79, "posicao": "CA", "pe": "direito", "pais": "Albânia"},
   {"clube": "Real Madrid", "nome": "Casillas", "linha": "G", "forca": 78, "idade": 18, "potencial": 96, "pe": "esquerdo"},
   {"clube": "Real Madrid", "nome": "Helguera", "linha": "D", "forca": 83, "idade": 24, "potencial": 84, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito"},
   {"clube": "Barcelona", "nome": "Puyol", "linha": "D", "forca": 77, "idade": 21, "potencial": 93, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},

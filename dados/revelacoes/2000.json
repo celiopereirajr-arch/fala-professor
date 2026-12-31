@@ -81,6 +81,7 @@
   {"clube": "Bordeaux", "nome": "Smertin", "linha": "M", "forca": 76, "idade": 25, "potencial": 77, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Rússia", "antes": 1999},
   {"clube": "Bordeaux", "nome": "Marc Wilmots", "linha": "M", "forca": 81, "idade": 31, "potencial": 81, "posicao": "MO", "tambem": ["ME"], "pe": "direito", "pais": "Bélgica", "antes": 1999},
   {"clube": "Bordeaux", "nome": "Pauleta", "linha": "A", "forca": 86, "idade": 27, "potencial": 86, "posicao": "CA", "pe": "direito", "pais": "Portugal", "antes": 2003},
+  {"clube": "Bordeaux", "nome": "Pascal Feindouno", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "MO", "pe": "direito", "pais": "Guiné"},
   {"clube": "Blackburn", "nome": "Friedel", "linha": "G", "forca": 84, "idade": 29, "potencial": 86, "pe": "direito", "pais": "Estados Unidos"},
   {"clube": "Blackburn", "nome": "Craig Short", "linha": "D", "forca": 77, "idade": 32, "potencial": 77, "posicao": "ZAG", "pe": "os dois"},
   {"clube": "Rangers", "nome": "Ricksen", "linha": "D", "forca": 78, "idade": 24, "potencial": 80, "posicao": "LD", "pe": "direito", "pais": "Holanda"},
@@ -102,6 +103,7 @@
   {"clube": "Monaco", "nome": "Abidal", "linha": "D", "forca": 80, "idade": 20, "potencial": 89, "posicao": "LE", "tambem": ["ZAG"], "pe": "esquerdo"},
   {"clube": "Fiorentina", "nome": "Moretti", "linha": "D", "forca": 72, "idade": 19, "potencial": 83, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "antes": 2001},
   {"clube": "PSV", "nome": "Kežman", "linha": "A", "forca": 76, "idade": 21, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Sérvia", "antes": 2003},
+  {"clube": "PSV", "nome": "Kevin Hofland", "linha": "D", "forca": 76, "idade": 21, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Kaiserslautern", "nome": "Grammozis", "linha": "D", "forca": 71, "idade": 22, "potencial": 75, "pe": "direito", "pais": "Grécia", "antes": 2002},
   {"clube": "Kaiserslautern", "nome": "Vratislav Lokvenc", "linha": "A", "forca": 80, "idade": 27, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "República Tcheca"},
   {"clube": "Juventus", "nome": "Michele Paramatti", "linha": "D", "forca": 79, "idade": 32, "potencial": 80, "posicao": "LE", "pe": "os dois"},
@@ -111,6 +113,7 @@
   {"clube": "Parma", "nome": "Patrick Mboma", "linha": "A", "forca": 81, "idade": 30, "potencial": 82, "posicao": "CA", "pe": "esquerdo", "pais": "Camarões"},
   {"clube": "Cruzeiro", "nome": "Jefferson", "linha": "G", "forca": 77, "idade": 17, "potencial": 88, "pe": "esquerdo", "antes": 2003},
   {"clube": "Palmeiras", "nome": "Rodrigo Taddei", "linha": "A", "forca": 77, "idade": 20, "potencial": 84, "posicao": "PD", "pe": "direito"},
-  {"clube": "Palmeiras", "nome": "Tuta", "linha": "A", "forca": 79, "idade": 26, "potencial": 80, "posicao": "CA", "pe": "direito"}
+  {"clube": "Palmeiras", "nome": "Tuta", "linha": "A", "forca": 79, "idade": 26, "potencial": 80, "posicao": "CA", "pe": "direito"},
+  {"clube": "Feyenoord", "nome": "Johan Elmander", "linha": "A", "forca": 74, "idade": 19, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Suécia"}
  ]
 }

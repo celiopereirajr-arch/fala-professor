@@ -57,6 +57,7 @@
   {"clube": "Atlético de Madrid", "nome": "Valerón", "linha": "M", "forca": 81, "idade": 23, "potencial": 88, "posicao": "MO", "pe": "direito"},
   {"clube": "Deportivo", "nome": "Scaloni", "linha": "M", "forca": 78, "idade": 20, "potencial": 79, "posicao": "MD", "tambem": ["LD"], "pe": "direito", "pais": "Argentina"},
   {"clube": "Sporting", "nome": "Duscher", "linha": "M", "forca": 80, "idade": 19, "potencial": 81, "posicao": "VOL", "pe": "direito", "pais": "Argentina"},
+  {"clube": "Sporting", "nome": "Facundo Quiroga", "linha": "D", "forca": 74, "idade": 20, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Argentina"},
   {"clube": "River Plate", "nome": "Saviola", "linha": "A", "forca": 78, "idade": 16, "potencial": 87, "posicao": "SA", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Corinthians", "nome": "Cris", "linha": "D", "forca": 76, "idade": 21, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
   {"clube": "PSV", "nome": "Lucius", "linha": "D", "forca": 74, "idade": 21, "potencial": 78, "posicao": "LD", "pe": "direito"},

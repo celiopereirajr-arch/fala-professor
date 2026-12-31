@@ -154,6 +154,7 @@
   {"clube": "Palmeiras", "nome": "Magrão", "linha": "M", "forca": 74, "idade": 21, "potencial": 80, "posicao": "MC", "pe": "direito", "antes": 2003},
   {"clube": "Palmeiras", "nome": "Lopes Tigrão", "linha": "M", "forca": 73, "idade": 21, "potencial": 79, "posicao": "MO", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Thiago Matias", "linha": "D", "forca": 70, "idade": 18, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "Palmeiras", "nome": "Juninho", "linha": "M", "forca": 76, "idade": 23, "potencial": 80, "posicao": "MC", "pe": "direito"},
   {"clube": "Feyenoord", "nome": "Johan Elmander", "linha": "A", "forca": 74, "idade": 19, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Suécia"},
   {"clube": "Feyenoord", "nome": "Emerton", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "MD", "tambem": ["LD"], "ala": true, "pe": "direito", "antes": 2003, "pais": "Austrália"},
   {"clube": "Feyenoord", "nome": "Arco Jochemsen", "linha": "D", "forca": 78, "idade": 29, "potencial": 79, "posicao": "LD", "pe": "direito"},

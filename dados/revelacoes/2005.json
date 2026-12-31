@@ -140,6 +140,7 @@
   {"clube": "Santos", "nome": "Danilinho", "linha": "A", "forca": 71, "idade": 18, "potencial": 81, "posicao": "SA", "tambem": ["MD"], "pe": "direito", "antes": 2006},
   {"clube": "Santos", "nome": "Tcheco", "linha": "M", "forca": 77, "idade": 29, "potencial": 78, "posicao": "MC", "pe": "os dois", "antes": 2006},
   {"clube": "Botafogo", "nome": "Diguinho", "linha": "M", "forca": 75, "idade": 22, "potencial": 80, "posicao": "VOL", "pe": "direito"},
+  {"clube": "Botafogo", "nome": "Júlio César Jacobi", "linha": "G", "forca": 71, "idade": 19, "potencial": 81, "pe": "direito"},
   {"clube": "Borussia Dortmund", "nome": "Philipp Degen", "linha": "D", "forca": 75, "idade": 22, "potencial": 80, "posicao": "LD", "pe": "direito", "pais": "Suíça"},
   {"clube": "Borussia Dortmund", "nome": "Matthew Amoah", "linha": "A", "forca": 80, "idade": 25, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Gana"}
  ]

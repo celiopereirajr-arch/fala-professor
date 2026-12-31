@@ -1,4 +1,4 @@
-// A cada montagem no Vercel: apaga as sugestões já decididas (dados/sugestoes.json) e escreve as que faltam decidir no registo da montagem.
+// A cada montagem no Vercel: apaga as sugestões já decididas (dados/sugestoes.json) e escreve as que faltam decidir no log da montagem.
 // Nunca impede o site de sair.
 import fs from 'node:fs';
 try{const{list,get,del}=await import('@vercel/blob'),ja=new Set(JSON.parse(fs.readFileSync(new URL('../dados/sugestoes.json',import.meta.url),'utf8')).decididas.map(d=>d.chave)),b=[];let c;

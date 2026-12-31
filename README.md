@@ -10,11 +10,11 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 
 | Pasta | O que tem |
 |---|---|
-| `dados/clubes/` | Um ficheiro por país: os clubes e quem jogava neles em 1995. |
-| `dados/revelacoes/` | Um ficheiro por ano, de 1996 a 2026: quem aparece e em que clube. |
+| `dados/clubes/` | Um arquivo por país: os clubes e quem jogava neles em 1995. |
+| `dados/revelacoes/` | Um arquivo por ano, de 1996 a 2026: quem aparece e em que clube. |
 | `dados/treinadores.json` | Os treinadores que chegam depois de 1995, com o ano e o clube onde começaram, e o ano em que cada um parou. |
 | `dados/paises.json` | Os países, pela ordem em que as bandeiras estão na imagem. |
-| `dados/esquemas.json` | Posições, esquemas e quanto cada posição rende noutra. |
+| `dados/esquemas.json` | Posições, esquemas e quanto cada posição rende em outra. |
 | `dados/ideias.json` | Os cartões do caderno do treinador. |
 | `dados/epocas.json` | O que muda no futebol em cada ano: notas táticas e notícias. |
 | `dados/treinos.json`, `dados/listas.json` | Treinos da semana; quem foi líbero e que goleiro aparece nos pênaltis. |
@@ -28,8 +28,8 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 
 ## Corrigir um jogador
 
-1. Abra o ficheiro do país (`dados/clubes/brasil.json`) ou do ano em que ele aparece (`dados/revelacoes/2009.json`).
-2. Mude o que está errado e grave (Commit) no ramo `main`.
+1. Abra o arquivo do país (`dados/clubes/brasil.json`) ou do ano em que ele aparece (`dados/revelacoes/2009.json`).
+2. Mude o que está errado e salve (Commit) na branch `main`.
 3. O site atualiza sozinho em cerca de um minuto. Se houver um erro de escrita, a montagem para, explica onde está, e o site fica na versão anterior.
 
 ```json
@@ -40,9 +40,9 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 |---|---|
 | `linha` | `G` goleiro, `D` defesa, `M` meio, `A` ataque |
 | `forca`, `potencial` | De 40 a 99. O potencial pode faltar |
-| `idade` | A idade no ano do ficheiro |
+| `idade` | A idade no ano do arquivo |
 | `posicao` | `ZAG` `LE` `LD` `VOL` `MC` `MO` `ME` `MD` `PE` `PD` `SA` `CA`. Goleiro não leva |
-| `tambem` | Outras posições em que jogou a sério |
+| `tambem` | Outras posições em que jogou de verdade |
 | `ala` | `true` se foi ala |
 | `pe` | `direito`, `esquerdo` ou `os dois`. Se não se sabe, o campo não aparece |
 | `pais` | Só quando não é o país do clube |
@@ -51,7 +51,7 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 
 **O que muda numa carreira já começada:** posição, pé e país valem logo. Força, idade e jogadores novos de 1995 só valem em carreiras novas, porque cada carreira guarda o seu próprio elenco. As revelações de um ano entram em qualquer carreira que ainda não chegou lá.
 
-**Não mude a ordem dos clubes:** as carreiras guardadas dependem dela.
+**Não mude a ordem dos clubes:** as carreiras salvas dependem dela.
 
 ## Montar no computador
 

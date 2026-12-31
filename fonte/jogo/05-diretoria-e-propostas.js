@@ -7,17 +7,17 @@ function ctx(){if(!S.v90){S.v90=1;corrige95()}if(!S.v82){S.v82=1;if(S.y===1995)c
 const rank=c=>S.t.filter(t=>t.d0===S.t[c].d0).sort((a,b)=>power(b.id)-power(a.id)).findIndex(t=>t.id===c)+1;
 const goal=()=>clamp(rank(S.me)-S.board.a,1,9),posOf=c=>table(S.t[c].d0).indexOf(S.t[c])+1;
 const mood=v=>v>=72?'encantada':v>=54?'tranquila':v>=40?'atenta':v>=27?'impaciente':'por um fio';
-// O clube precisa de um motivo: ficou sem treinador ou está a render bem menos do que devia
+// O clube precisa de um motivo: ficou sem treinador ou está rendendo bem menos do que devia
 const under=t=>posOf(t.id)>=5&&posOf(t.id)-rank(t.id)>=2,motive=t=>S.vac.includes(t.id)||S.r>4&&under(t);
-// Valor que o treinador precisa de ter para um clube deste tamanho pensar nele
+// Valor que o treinador precisa ter para um clube deste tamanho pensar nele
 const fameFor=c=>clamp(14+(power(c)-75)*4.2,5,92);
 const inReach=(t,x=0)=>S.rep+x>=fameFor(t.id)&&t.d0>=me().d0-(S.rep>=75||S.rep-fameFor(S.me)>=18?2:1);
-// A proposta tem de fazer sentido para os dois: tu mereces a chamada e a mudança muda mesmo alguma coisa
+// A proposta tem que fazer sentido para os dois: você merece a chamada e a mudança muda mesmo alguma coisa
 const well=()=>S.r>2?posOf(S.me)<=3||(posOf(S.me)<=goal()&&posOf(S.me)<=7):S.wl??S.conf>=50;
 function sense(t){const up=me().d0-t.d0,w=well();
  if(up>0)return w;
  if(up===0)return w&&(S.r<3||posOf(S.me)<=5)&&power(t.id)>=power(S.me)+2.5&&rank(t.id)<=rank(S.me)-4&&(S.r<3||posOf(t.id)<=posOf(S.me)+4);
- return false} // empregado, ninguém de divisão abaixo te chama: isso só acontece depois de uma demissão
+ return false} // empregado, ninguém de divisão abaixo chama você: isso só acontece depois de uma demissão
 function suitors(n,low,bonus=0){const want=power(S.me)+(S.rep-42)/11+(low?-2.5:.8),l=S.t.filter(t=>t.id!==S.me&&!S.off.some(o=>o.id===t.id)&&(low?(motive(t)||S.r<5||posOf(t.id)>=6)&&t.d0>=me().d0&&inReach(t,3):motive(t)&&sense(t)&&inReach(t,bonus+4+R()*10+(S.r>4&&posOf(t.id)>=8?6:0)))).map(t=>{const w=want+(R()-.5)*5,bad=S.r>4?Math.max(0,posOf(t.id)-rank(t.id)):0;return[t,Math.exp(-(((power(t.id)-w)/2.4)**2))*(S.vac.includes(t.id)?5:1)*(1+bad*.25)*(Math.abs(t.d0-me().d0)>2?.15:1)*(low&&t.d0<me().d0?.2:1)+1e-9]}).filter(x=>low||x[1]>.002),o=[];
  if(low&&!l.length)S.t.filter(t=>t.id!==S.me).sort((a,b)=>power(a.id)-power(b.id)).slice(0,6).forEach(t=>l.push([t,1]));
  while(o.length<n&&l.length){let z=R()*l.reduce((a,b)=>a+b[1],0),i=l.findIndex(b=>(z-=b[1])<=0);if(i<0)i=l.length-1;o.push(l.splice(i,1)[0][0])}return o}

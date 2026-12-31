@@ -4,12 +4,12 @@ const NTR=()=>S.y>=2020?5:3;
 const POSM=new Map();POS.forEach(l=>{const[k,v]=l.split('|');v.split(',').forEach(n=>POSM.set(n+'|'+k[0],k.slice(1)))});
 // Quem saiu dos dados e ainda está numa carreira guardada mantém a posição
 COR95[1].forEach(([n,o,b,k])=>k&&!POSM.has(n+b+'|'+o)&&POSM.set(n+b+'|'+o,k));
-// Função de origem, outras funções reais e se fez a ala. Sem dado, fica só a linha. O ano de nascimento separa homónimos
+// Função de origem, outras funções reais e se fez a ala. Sem dado, fica só a linha. O ano de nascimento separa homônimos
 const cod=p=>p.o==='G'?'':p.k??POSM.get(p.n+((S?.y||0)-p.a)+'|'+p.o)??POSM.get(p.n+'|'+p.o)??'',sr=p=>{const k=cod(p)[0];return SUB[k]?k:''},faz=(p,k)=>cod(p).slice(1).includes(k),ala=p=>cod(p).endsWith('+');
 // Pé de cada jogador: D direito, E esquerdo, A os dois, vazio quando não se sabe
 const PEM=new Map();PEP.forEach(l=>{const[k,v]=l.split('|');v.split(',').forEach(n=>PEM.set(n,k==='-'?'':k))});
 const pe=p=>p.pe??PEM.get(p.n+' '+p.o+((S?.y||0)-p.a))??PEM.get(p.n+' '+p.o)??'',peT=p=>({D:', destro',E:', canhoto',A:', ambidestro'})[pe(p)]||'';
-// Improvisado num lado do campo: o pé certo ajuda um pouco, o errado atrapalha quem tem de cruzar. Nunca chega para mudar de categoria para baixo
+// Improvisado num lado do campo: o pé certo ajuda um pouco, o errado atrapalha quem tem que cruzar. Nunca chega para mudar de categoria para baixo
 const comPe=(p,k,v)=>{const q=pe(p);if(!v||v>=1||!q||q==='A'||!'elpEdrqF'.includes(k)||faz(p,k))return v;if('elpE'.includes(k)===(q==='E'))return Math.min(.99,v+.01);if('pq'.includes(k))return v;return Math.max(v-.015,...[.95,.92].filter(t=>v>=t).slice(0,1))};
 const ps=p=>sr(p)?SUB[sr(p)][0]:p.o,so=p=>sr(p)?ORD.indexOf(sr(p)):99,papel=k=>k?SUB[k][0]:'';
 const outL=p=>{const s=sr(p);if(!s)return[];const l=[...cod(p).slice(1)].filter(k=>SUB[k]);[...SO].forEach(k=>{if(k!==s&&APT[k][s]>=.99&&!l.includes(k))l.push(k)});return l},outras=p=>{const l=outL(p);return l.length?`<i class="alt" aria-label="Também joga de ${l.map(papel).join(', ')}">${l.map(k=>`<s>${papel(k)}</s>`).join('')}</i>`:''},nomeP=(p,b)=>`<b class="bx"><span>${b?flag(p):''}${esc(full(p))}</span>${outras(p)}</b>`;
@@ -31,5 +31,5 @@ function casa(n,m,v){const u=Array(n+1).fill(0),w=Array(m+1).fill(0),p=Array(m+1
 const valor=(p,o,k)=>{const q=apto(p,o,k);return p.s*q*(q<.95?.8:1)*(.72+.28*p.e/100)+(!k||sr(p)===k?.4:0)};
 // Os onze que melhor servem ao esquema, com cada um na sua função
 function monta(l,f,sl=slots(f)){const L=lay(f,sl),hd=l[0]&&l[0].c===S.me&&!vis(),on=S.xi;return casa(sl.length,Math.max(sl.length,l.length),(i,j)=>{const p=l[j];if(!p)return-500;if(!hd)return valor(p,sl[i],L[i].k);const q=apto(p,sl[i],L[i].k);return(q<.5?0:q===1&&(!L[i].k||sr(p)===L[i].k)?400:q===1?360:q>=.95?300:p.o===sl[i]?200:100)+(on.includes(p.id)?30:0)+p.a}).map(j=>l[j]?.id??null)}
-// Dentro de cada linha, põe cada um na função que melhor lhe serve
+// Dentro de cada linha, coloca cada um na função em que rende melhor
 function alinha(xi,sl,f){const L=lay(f,sl),n=[...xi];for(const o of'DMA'){const J=sl.map((q,i)=>q===o?i:-1).filter(i=>i>=0);if(!J.length)continue;casa(J.length,J.length,(a,b)=>{const p=xi[J[b]]==null?null:get(xi[J[b]]);return p?apto(p,o,L[J[a]].k)*100+(sr(p)===L[J[a]].k?1:0):0}).forEach((b,a)=>n[J[a]]=xi[J[b]])}return n}

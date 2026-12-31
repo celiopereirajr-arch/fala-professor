@@ -1,4 +1,4 @@
-// Treinadores: quem estava nos 60 clubes em 1995 e quem foi chegando, cada um até ao ano em que parou (dados/treinadores.json)
+// Treinadores: quem estava nos 60 clubes em 1995 e quem foi chegando, cada um até o ano em que parou (dados/treinadores.json)
 // S.cd=[{n nome, v valor no mercado (3 a 99), d títulos por divisão, b acessos como vice por divisão, t Taças, q demissões, f ano em que parou}]
 // S.ct=[treinador de cada clube; null é você], S.cl=quem está sem clube, S.tre=quem já devia treinar mas ainda joga
 const PTT=[100,50,30,20,12,8],PTTC=80,da=n=>art0(n)==='a'?'da':'do',na=n=>art0(n)==='a'?'na':'no';
@@ -11,15 +11,15 @@ function montaTr(){S.cd=TREI.map((n,i)=>({n,v:Math.round(fameFor(i)),...zeroT(),
 // Carreiras de antes da 8.0 entram na roda agora, e o que você já ganhou conta. As de antes da 8.2 recebem quem chegou e quem parou até este ano
 function velhaTr(){if(!S.ct){montaTr();S.ctv=S.y;if(!S.sack){S.cl.push(S.ct[S.me]);S.ct[S.me]=null}}if('cf'in S){S.cl=S.cf==null?[]:[S.cf];delete S.cf;S.trY=1995}while(S.trY<S.y)virTr(S.trY+1,[],true)}
 const valoT=(o,n)=>{o.v=clamp(o.v+n,3,99)};
-// De entre os que estão sem clube, escolhe alguém do tamanho de c. Quem acabou de sair de lá só volta se não houver mais ninguém
+// Entre os que estão sem clube, escolhe alguém do tamanho de c. Quem acabou de sair de lá só volta se não houver mais ninguém
 function vemTr(c,nao){let l=S.cl.filter(i=>i!==nao);if(!l.length)l=S.cl;if(!l.length)return null;const f=fameFor(c),w=l.map(i=>Math.exp(-(((S.cd[i].v-f)/16)**2))+.01);let z=R()*w.reduce((a,b)=>a+b,0),k=w.findIndex(q=>(z-=q)<=0);const i=l[k<0?l.length-1:k];S.cl=S.cl.filter(q=>q!==i);return i}
 // Você assume c: alguém entra no clube que você deixou, e quem estava em c fica sem clube
 function sentaTr(c){if(!S.ct)montaTr();const a=S.me,x=S.ct[c];let y=null;if(a!==c&&S.ct[a]==null){y=vemTr(a);if(y!=null){S.ct[a]=y;S.log.unshift(`${S.cd[y].n} assume ${oa(S.t[a].n)} ${S.t[a].n}`)}}S.ct[c]=null;if(x!=null)S.cl.push(x);S.nc=[c,x,a!==c&&y!=null?a:null,y]}
 const caiTr=(c,saiu)=>{const o=S.cd[S.ct?.[c]];if(!o)return;valoT(o,saiu?-1:-ri(2,5));if(!saiu)o.q++};
-// Outro treinador assume c no lugar de quem lá está
+// Outro treinador assume c no lugar de quem está lá
 function trocaTr(c){const x=S.ct?.[c];if(x==null)return;const y=vemTr(c,x);if(y==null)return;if(!S.vac.includes(c))caiTr(c);S.vac=S.vac.filter(i=>i!==c);S.ct[c]=y;S.cl.push(x);S.log.unshift(`${S.cd[x].n} caiu ${na(S.t[c].n)} ${S.t[c].n}. ${S.cd[y].n} assume`)}
 // Virada do ano: quem começou a treinar nesse ano chega, de preferência ao clube onde começou, e quem parou nesse ano sai.
-// Se ainda joga aqui, larga primeiro a bola. fica = clubes campeões, que não trocam de treinador
+// Se ainda joga aqui, primeiro para de jogar. fica = clubes campeões, que não trocam de treinador
 function virTr(y,fica,velho){const nt=[],mud=[];S.trY=y;S.tre??=[];
  NTREI.filter(o=>o[0]===y||S.tre.includes(o[1])).forEach(([,n,c,j])=>{if(S.cd.some(o=>o.n===n))return;const p=j&&S.p.find(p=>p.n===j&&p.a>=28);if(p){if(velho||!canSell(p)){if(!S.tre.includes(n))S.tre.push(n);return}saiu(p,'a');S.p.splice(S.p.indexOf(p),1)}S.tre=S.tre.filter(q=>q!==n);
   const i=S.cd.push({n,v:c<0?ri(24,34):Math.round(clamp(fameFor(c),28,75)),...zeroT(),q:0})-1,x=c<0?null:S.ct[c];if(x!=null&&!fica.includes(c)){S.ct[c]=i;S.cl.push(x);mud.push(c);nt.push(`${n} ${p?'para de jogar e ':''}assume ${oa(S.t[c].n)} ${S.t[c].n} no lugar de ${S.cd[x].n}`)}else{S.cl.push(i);if(p)nt.push(`${n} para de jogar e vira treinador`)}});
@@ -41,5 +41,5 @@ function rankTr(){const f=rkV==='p'?[ptsT,titT]:[titT,ptsT],eu=meuTr(),l=[...S.c
 function popContr(){const[c,x,a,y]=S.nc;delete S.nc;save();const t=S.t[c],X=S.cd[x]?.n,d=document.createElement('div');d.className='bv';d.innerHTML=`<div role="dialog" aria-modal="true" aria-labelledby="ctt" class="ctr"><img src="${CONTR.contrato}" alt=""><h2 id="ctt">Contrato assinado</h2><p>Você assume ${oa(t.n)} <b>${esc(t.n)}</b>, na ${t.d0+1}ª divisão${X?`, no lugar de <b>${esc(X)}</b>`:''}.</p>${a!=null?`<p>${na(S.t[a].n)==='na'?'Na':'No'} ${esc(S.t[a].n)}, quem assume é ${esc(S.cd[y].n)}.</p>`:''}<button style="width:100%;min-height:50px;${corB(t)}" data-a="nojob">Começar o trabalho</button>${rever('Clube','História')}</div>`;document.body.append(d);d.querySelector('button').focus({preventScroll:true});d.scrollTop=0}
 // História completa em abas: em Clube e na tela de despedida
 const histUI=()=>`<div class="hst">${Object.entries(HST).map(([k,n])=>`<button data-a="hsv" data-v="${k}" aria-pressed="${hsV===k}">${n}</button>`).join('')}</div>${hsV==='f'?feitosUI():hsV==='r'?rankTr():hsV==='c'?`${epocas(h=>`<div class="row"><span class="g">${h.y}/${String(h.y+1).slice(2)}, ${esc(h.t)}, ${h.d}ª divisão${h.ar?'<br><span class="m">Artilheiro: '+esc(h.ar)+'</span>':''}${h.at?'<br><span class="m">Artilheiro da Taça: '+esc(h.at)+'</span>':''}${h.tc?'<br><span class="m">Taça: '+(h.tc==='Campeão'?'<b style="display:inline">campeão</b>':h.tc==='Vice'?'vice':'até '+({0:'à ',1:'aos ',2:'às ',3:'às ',4:'à '}[FTC.indexOf(h.tc==='1ª eliminatória'?FTC[0]:h.tc)]||'')+h.tc.toLowerCase())+'</span>':''}</span><span class="n">${h.pos===1?'Campeão':h.pos+'º'}</span></div>`)}`||'<p>As temporadas aparecem aqui quando terminam.</p>':contigo()||'<p>Os seus jogadores aparecem aqui depois do primeiro jogo.</p>'}`;
-// Última temporada jogada: já não há gente que chegue para os 60 clubes
+// Última temporada jogada: não há mais gente suficiente para os 60 clubes
 function fimUI(){const h=S.hist[0],n=S.hist.length;$('app').innerHTML=`<main class="start"><div class="w"><h2 style="font-size:48px">Parabéns, ${esc(S.name||'professor')}!</h2><p>Foram ${n} temporadas, de ${epo(S.hist[n-1].y)} a ${epo(h.y)}.</p><p>A última foi ${na(h.t)} ${esc(h.t)}: ${h.pos===1?'campeão':h.pos+'º lugar'} da ${h.d}ª divisão${h.tc==='Campeão'?' e campeão da Taça':''}.</p><h2>Confira a sua história</h2>${histUI()}<button class="p" data-a="menu" style="margin-top:24px">Voltar ao menu inicial</button></div></main>`}

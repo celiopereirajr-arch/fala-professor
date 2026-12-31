@@ -1,4 +1,4 @@
-// Monta o jogo a partir de dados/, fonte/ e arte/, e deixa tudo em publico/. Corre sozinho no Vercel a cada envio: node ferramentas/montar.mjs
+// Monta o jogo a partir de dados/, fonte/ e arte/, e deixa tudo em publico/. Roda sozinho no Vercel a cada envio: node ferramentas/montar.mjs
 // Se algum dado estiver errado, para aqui com uma explicação, e o site fica na versão anterior.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -41,7 +41,7 @@ for(const n in TR.ultimo_ano)if(!clubes.some(c=>c.treinador===n))mal(`treinadore
 const RK=le('ranking.json').clubes.map(o=>{const i=iC(o.nome);if(i<0)mal(`ranking.json: o clube "${o.nome}" não existe`);return i});if(new Set(RK).size!==clubes.length)mal('ranking.json: precisa ter os 60 clubes, uma vez cada');
 const NTREI=TR.chegam.map(o=>{const w=`treinadores.json: ${o.nome}`;if(!(o.ano>1995))mal(w+' precisa de um ano depois de 1995');if(o.clube&&iC(o.clube)<0)mal(`${w}: o clube "${o.clube}" não existe no jogo`);if(o.jogador&&!J.some(p=>p.nome===o.jogador))mal(`${w}: não há nenhum jogador chamado "${o.jogador}"`);if(clubes.some(c=>c.treinador===o.nome)||TR.chegam.filter(q=>q.nome===o.nome).length>1)mal(w+' aparece duas vezes');if(o.ate)FIMT[o.nome]=Math.max(o.ate,o.ano+1);return[o.ano,o.nome,o.clube?iC(o.clube):-1,o.jogador||'']});
 
-// ---------- o que se procura por nome: posição, país e pé. Quando há dois jogadores com o mesmo nome na mesma linha, o ano de nascimento separa-os
+// ---------- o que se procura por nome: posição, país e pé. Quando há dois jogadores com o mesmo nome na mesma linha, o ano de nascimento separa os dois
 const grupos=new Map();for(const p of J){const k=p.nome+'|'+p.linha;grupos.has(k)?grupos.get(k).push(p):grupos.set(k,[p])}
 const por=(campo,padrao)=>{const s={};for(const l of grupos.values()){const q=padrao(l[0]),v=l[0][campo]??'';if(v!==q)(s[v]??=[]).push([l[0],'']);
   const visto=new Map();for(const p of l){const w=p[campo]??'';if(visto.has(p.nasc)&&visto.get(p.nasc)!==w)mal(`${p.nome} (${p.linha}, nascido em ${p.nasc}) aparece duas vezes com "${campo}" diferente`);visto.set(p.nasc,w);if(w!==v&&!(s[w]||[]).some(z=>z[0].nome===p.nome&&z[0].linha===p.linha&&z[1]===p.nasc))(s[w]??=[]).push([p,p.nasc])}}return s};
@@ -74,7 +74,7 @@ const dados=[`const BASE=${bl(BASE)}`,`NOVOS=${bl(NOVOS)}`,`POS=${bl(POS)}`,`NAC
   `BAND=${j(uri('bandeiras.webp'))}`,`TREI=${j(clubes.map(c=>c.treinador))}`,`RANK=${j(RK)}`,`COR95=${j(((c)=>[c.muda,c.sai.map(([n,o,b,p,q])=>[n,o,b,p?L[p]:'',q])])(le("correcoes1995.json")))}`,`NTREI=${j(NTREI)}`,`FIMT=${j(FIMT)}`,`CONTR=${j(pasta('contratos'))}`,`GESTOR=${j(uri('gestor/escritorio.webp'))}`,`PENS70=${j(pasta('penaltis/ate-1997'))}`,`PENS98=${j(pasta('penaltis/desde-1998'))}`,`PENS70B=${j(pasta('goleiros/ate-1997-b'))}`,`PENS98B=${j(pasta('goleiros/desde-1998-b'))}`,`PENS98C=${j(pasta('goleiros/desde-1998-c'))}`,`ARB=${j(pasta('arbitros'))}`,`BANDS=${j(pasta('bandeirinhas'))}`,`VERM=${j(pasta('cartoes'))}`,`VERMT=${j(JSON.parse(txt('arte/cartoes/medidas.json')))}`].join(',\n')+';\n';
 const jogo=fs.readdirSync(R+'fonte/jogo').filter(f=>f.endsWith('.js')).sort().map(f=>txt('fonte/jogo/'+f)).join(''),troca=(t,o)=>t.replace(/@@([\w./-]+)@@/g,(m,k)=>o[k]??(k.startsWith('arte/')?txt(k).trim():(()=>{throw Error('Marca desconhecida: '+m)})()));
 const versao=le('jogo.json').versao,html=troca(txt('fonte/pagina.html'),{estilo:txt('fonte/estilo.css'),jogo:troca(jogo,{versao})});
-// publico/ é o site; claude/ é a mesma coisa para a página do Claude (sem ícones nem ficheiros à parte)
+// publico/ é o site; claude/ é a mesma coisa para a página do Claude (sem ícones nem arquivos à parte)
 const O=R+'publico/',C=R+'claude/',nome=`dados.${crypto.createHash('sha1').update(dados).digest('hex').slice(0,8)}.js`,SITE='https://falaprofessor.vercel.app/',desc='Jogo de manager de futebol: 60 clubes, seis divisões e uma prancheta, de 1995 a hoje.';
 for(const d of[O,C]){fs.rmSync(d,{recursive:true,force:true});fs.mkdirSync(d)}
 fs.writeFileSync(C+'index.html',html);fs.writeFileSync(C+'dados.js',dados);

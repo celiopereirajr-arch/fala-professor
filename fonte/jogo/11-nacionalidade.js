@@ -1,4 +1,4 @@
-// Nacionalidade: por norma a do clube onde aparece primeiro; as exceções vêm em NAC. O ano de nascimento separa homónimos
+// Nacionalidade: em geral a do clube onde aparece primeiro; as exceções vêm em NAC. O ano de nascimento separa homônimos
 const NP=NAC.map(l=>l.split('|')),NI=new Map(),PCL={};NP.forEach((q,i)=>q[2].split(',').forEach(x=>x&&NI.set(x,i)));
 {const pa={};BASE.forEach(l=>{const a=l.split('|'),i=NP.findIndex(q=>q[1]===a[1]);pa[a[0]]=i;a.slice(5).forEach((t,j)=>t.split(',').forEach(z=>{const k=z.replace(/ \d.*$/,'')+' '+P[j];if(!NI.has(k))NI.set(k,i)}))});NOVOS.forEach(l=>{const q=l.split('|'),k=q[2]+' '+q[3];if(!NI.has(k))NI.set(k,pa[q[1]])})}
 COR95[1].forEach(([n,o,b,,q])=>{const k=n+' '+o+b;if(!NI.has(k))NI.set(k,NP.findIndex(z=>z[1]===q))});

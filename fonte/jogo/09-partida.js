@@ -1,4 +1,4 @@
-// Os outros clubes jogam no que a época usa, entre três ideias a que melhor lhes serve
+// Os outros clubes jogam no que a época usa, entre três ideias a que melhor serve a eles
 const MODA=()=>{const y=S.y;return[...Array(5).fill(y<2010?'4-4-2':'4-3-3'),'4-3-3','4-3-3','3-5-2','3-5-2',...(y<2010?['4-4-2 quadrado','4-4-2 quadrado','4-4-2 losango','4-1-3-2']:['4-4-2','4-3-3 com MO','3-4-3']),...(y>=1998?Array(y>=2010?8:3).fill('4-2-3-1'):[]),...(y>=2014?['3-4-2-1','3-4-2-1']:[])]};
 function side0(c){const mine=c===S.me;let f=S.form,xi=[...S.xi];if(!mine){const l=squad(c).filter(p=>!p.x);let b=null;for(const q of new Set([pick(MODA()),pick(MODA()),pick(MODA())])){const sl=slots(q),L=lay(q,sl),x=monta(l,q),v=x.reduce((a,id,i)=>a+(id==null?0:valor(get(id),sl[i],L[i].k)),0);if(!b||v>b.v)b={v,q,x}}f=b.q;xi=b.x}return{c,f,xi,sl:slots(f),sty:mine?S.sty:ri(-1,1),sub:NTR(),g:0}}
 // Peso de cada função no ataque e na defesa. Cada esquema muda o estilo, mas nenhum ganha só por existir
@@ -13,16 +13,16 @@ let mudo=false,AC=null,gq=false,gv=false,gb=false,vel=220;try{vel=+localStorage.
 const wake=()=>{if(mudo)return;try{AC??=new(window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume().catch(()=>{})}catch(e){}};
 const gol=(s,o)=>{if(s.c===S.me||o.c===S.me)gq=true};
 const note=(f,t,d,v)=>{const o=AC.createOscillator(),g=AC.createGain();o.type='square';o.frequency.value=f;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d)};
-// Bandeira levantada: apito curto e duas notas a cair, de balde de água fria
+// Bandeira levantada: apito curto e duas notas caindo, de balde de água fria
 function toca(){const k=gq,v=gv,b=gb;gq=gv=gb=false;if(!k&&!v&&!b||mudo||!AC||AC.state!=='running')return;const t=AC.currentTime+.01;if(b){for(let i=0;i<9;i++)note(i%2?2050:2350,t+i*.026,.03,.09);[[415,330,.34,.3],[330,175,.68,.62]].forEach(([a,z,x,d])=>{const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.setValueAtTime(a,t+x);o.frequency.exponentialRampToValueAtTime(z,t+x+d);g.gain.setValueAtTime(.0001,t+x);g.gain.exponentialRampToValueAtTime(.2,t+x+.03);g.gain.exponentialRampToValueAtTime(.0001,t+x+d);o.connect(g).connect(AC.destination);o.start(t+x);o.stop(t+x+d+.02)})}if(v)[[0,6],[.24,18]].forEach(([a,n])=>{for(let i=0;i<n;i++)note(i%2?2050:2350,t+(k?.6:0)+a+i*.026,.03,.09)});if(k)[[659,0,.09],[784,.09,.09],[988,.18,.25]].forEach(([f,a,d])=>note(f,t+a,d,.12))}
 // Médias reais das cinco grandes ligas: uns 4 amarelos por jogo e, em vermelhos, 0,28 até 2005 e 0,19 de 2020 em diante
-// Pênaltis por jogo, média das ligas inglesa, italiana, alemã e espanhola: 0,27 até 2010, a subir para 0,31 com o árbitro de vídeo
+// Pênaltis por jogo, média das ligas inglesa, italiana, alemã e espanhola: 0,27 até 2010, subindo para 0,31 com o árbitro de vídeo
 const txPen=()=>(.27+.04*clamp((S.y-2010)/8,0,1))/176;
 const cartoes=()=>{const v=.28-.09*clamp((S.y-2005)/15,0,1);return[.0247,v/4/84,v*1.05]};
-// Motivo de cada desfalque: contra quem foi e o que aconteceu. A lesão combina com o tempo de paragem
+// Motivo de cada desfalque: contra quem foi e o que aconteceu. A lesão combina com o tempo parado
 const LESAO=[0,'pancada no tornozelo','entorse no tornozelo','estiramento na coxa','lesão no joelho'],CART={v:'vermelho direto',2:'segundo amarelo',3:'terceiro amarelo'};
 const motivo=p=>{const[q,k]=p.mt||[];return p.mt&&S.t[q]?`: ${p.w==='suspenso'?CART[k]:LESAO[k]} contra ${/^(Lazio|Roma|Juventus|Fiorentina|Sampdoria|Inter)$/.test(S.t[q].n)?'a':'o'} ${esc(S.t[q].n)}`:''};
-// Gols anulados e VAR no teu jogo, com as médias das ligas: parte dos pênaltis dados pelo VAR; pênaltis que ele tira e gols que ele anula, por jogo; parte dos vermelhos vinda do monitor; vermelhos que voltam a amarelo, por jogo; e parte dos gols válidos com revisão à vista
+// Gols anulados e VAR no seu jogo, com as médias das ligas: parte dos pênaltis dados pelo VAR; pênaltis que ele tira e gols que ele anula, por jogo; parte dos vermelhos vinda do monitor; vermelhos que voltam a amarelo, por jogo; e parte dos gols válidos com revisão à vista
 const varN=()=>S.y>=2017?[.25,.05,.13,.2,.01,.1]:null,BANDA=()=>S.y>=2017?.12:.2,VT={gol:1500,ouve:1900,corre:1500,monitor:2300,res:2300,band:4000,ama:1400,verm:2700};
 const revisa=(k,x,ok,o)=>{G.vr={k,f:k==='band'||k==='gol'?'gol':'ouve',x,ok:ok?1:0,...o};G.run=false};
 function autorG(s){const l=s.xi.map((id,i)=>id===null?null:[get(id),{A:6,M:2.6,D:.7,G:.01}[s.sl[i]]]).filter(Boolean);let z=R()*l.reduce((a,b)=>a+b[1]*b[0].s,0),p=l[0][0];for(const b of l){z-=b[1]*b[0].s;if(z<=0){p=b[0];break}}return p}
@@ -44,7 +44,7 @@ function passoVar(){const v=G.vr,[m]=my(),s=m[v.x],o=m[v.x==='h'?'a':'h'],nm=S.t
  save();draw();anda()}
 // Lesão em campo. ag: jogava no sacrifício e agravou
 function lesiona(m,s,k,p,mine,nm,y,ag){ag||=p.sc?1:0;let n=ag?ri(2,4):ri(1,4);
-   // Lesão leve, ou qualquer uma sem trocas: o treinador escolhe se ele sai ou se fica em campo a mancar
+   // Lesão leve, ou qualquer uma sem trocas: o treinador escolhe se ele sai ou se fica em campo mancando
    if(s.c===S.me&&!ag){const lv=n<3&&R()<.75;if(lv||!s.sub){if(lv)n=1;p.sc=lv?1:2;p.nx=n;p.w='lesionado';p.mt=[m[y].c,n];G.run=false;G.a=G.b=null;rt(m);G.ev.unshift(`${G.m}' Lesionado: ${p.n} (${nm})`);G.av={t:'les',lv:lv?1:0,esc:p.id,tx:`${p.n} lesionado`,sb:`${lv?'Lesão leve':LESAO[n][0].toUpperCase()+LESAO[n].slice(1)}. ${`Fora por ${jg(n)}`}. Se ficar em campo, rende ${lv?'menos':'bem menos'} e pode agravar.${s.sub?'':` Se sair, você fica com ${camp(s).length-1}.`}`};return}}
    delete p.sc;p.nx=n;p.w='lesionado';p.mt=[m[y].c,n];(s.out??=[]).push(p.id);
    if(s.c===S.me){s.xi[k]=null;s.lq=p.id;G.run=false;G.a=G.b=null;if(s.sub){s.les=(s.les||0)+1;G.a=k}rt(m);G.av={t:'les',tx:ag?`Piorou a lesão de ${p.n}`:`${p.n} lesionado`,sb:`${LESAO[n][0].toUpperCase()+LESAO[n].slice(1)}. Fora por ${jg(n)}. ${s.sub?'Escolha quem entra no lugar dele.':'Você não tem mais trocas: fica com '+camp(s).length+'.'}`}}

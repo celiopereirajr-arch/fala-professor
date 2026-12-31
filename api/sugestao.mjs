@@ -1,4 +1,4 @@
-// Recebe uma sugestão de quem joga e guarda-a (Vercel Blob, privado). Não guarda quem mandou.
+// Recebe uma sugestão de quem joga e guarda (Vercel Blob, privado). Não guarda quem mandou.
 // Quem lê e limpa a lista é ferramentas/sugestoes.mjs, a cada montagem do site.
 import {put} from '@vercel/blob';
 import crypto from 'node:crypto';

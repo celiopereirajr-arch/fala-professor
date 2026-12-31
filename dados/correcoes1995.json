@@ -117,7 +117,10 @@
   ["Faber", "D", 1967, "D", 23, 80],
   ["Vink", "D", 1968, "M", 24, 80],
   ["Rob Maas", "D", 1970, "M", 25, 78],
-  ["Agnaldo", "D", 1969, "D", 27, 0]
+  ["Agnaldo", "D", 1969, "D", 27, 0],
+  ["Milojević", "A", 1965, "M", 30, 0],
+  ["Dieng", "M", 1974, "D", 22, 77],
+  ["Iwan", "M", 1974, "M", 24, 77]
  ],
  "sai": [
   ["Cláudio", "D", 1968, "ZAG", "Brasil"],
@@ -494,6 +497,12 @@
   ["Delfí", "D", 1970, "LD", "Espanha"],
   ["Soler", "M", 1965, "VOL", "Espanha"],
   ["Sanjuán", "D", 1971, "", "Espanha"],
-  ["Clóvis", "A", 1971, "CA", "Brasil"]
+  ["Clóvis", "A", 1971, "CA", "Brasil"],
+  ["Slater", "M", 1969, "MC", "Inglaterra"],
+  ["Giner", "D", 1965, "ZAG", "Espanha"],
+  ["Claudio Barragán", "A", 1964, "CA", "Espanha"],
+  ["Losada", "A", 1967, "CA", "Espanha"],
+  ["Bruno Germain", "M", 1960, "VOL", "França"],
+  ["Vercruysse", "M", 1962, "MO", "França"]
  ]
 }

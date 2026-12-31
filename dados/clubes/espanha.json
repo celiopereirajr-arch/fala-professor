@@ -72,7 +72,6 @@
    {"nome": "Zubizarreta", "linha": "G", "forca": 85, "idade": 33, "pe": "direito"},
    {"nome": "Bartual", "linha": "G", "forca": 74, "idade": 23, "potencial": 76},
    {"nome": "Camarasa", "linha": "D", "forca": 81, "idade": 28, "posicao": "ZAG", "pe": "direito"},
-   {"nome": "Giner", "linha": "D", "forca": 79, "idade": 30, "posicao": "ZAG"},
    {"nome": "Otero", "linha": "D", "forca": 79, "idade": 26, "potencial": 80, "posicao": "LD", "tambem": ["ZAG", "LE"], "pe": "direito"},
    {"nome": "Romero", "linha": "D", "forca": 78, "idade": 24, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Engonga", "linha": "M", "forca": 80, "idade": 29, "posicao": "VOL", "pe": "direito"},
@@ -143,7 +142,6 @@
    {"nome": "Alfredo Santaelena", "linha": "M", "forca": 78, "idade": 28, "posicao": "MC", "pe": "direito"},
    {"nome": "Bebeto", "linha": "A", "forca": 90, "idade": 31, "posicao": "SA", "tambem": ["CA"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Manjarín", "linha": "A", "forca": 81, "idade": 25, "potencial": 82, "posicao": "PD", "pe": "direito"},
-   {"nome": "Claudio Barragán", "linha": "A", "forca": 79, "idade": 31, "posicao": "CA"},
    {"nome": "Radchenko", "linha": "A", "forca": 78, "idade": 24, "potencial": 80, "posicao": "CA", "tambem": ["PE", "SA"], "pe": "direito", "pais": "Rússia"},
    {"nome": "Elduayen", "linha": "G", "forca": 73, "idade": 30},
    {"nome": "Martín Vázquez", "linha": "M", "forca": 80, "idade": 29, "posicao": "MO", "pe": "direito"}
@@ -180,10 +178,10 @@
    {"nome": "Ratković", "linha": "M", "forca": 79, "idade": 30, "posicao": "MO", "pe": "esquerdo", "pais": "Sérvia"},
    {"nome": "Vicente", "linha": "M", "forca": 74, "idade": 26, "potencial": 75, "posicao": "VOL"},
    {"nome": "Bajčetić", "linha": "M", "forca": 77, "idade": 24, "potencial": 79, "posicao": "VOL", "pe": "os dois", "pais": "Sérvia"},
+   {"nome": "Carlos Pérez", "linha": "M", "forca": 74, "idade": 23, "potencial": 77, "posicao": "MC", "pe": "direito"},
    {"nome": "Gudelj", "linha": "A", "forca": 81, "idade": 28, "posicao": "CA", "pe": "direito", "pais": "Bósnia"},
-   {"nome": "Milojević", "linha": "A", "forca": 76, "idade": 30, "posicao": "CA", "pais": "Sérvia"},
-   {"nome": "Juan Sánchez", "linha": "A", "forca": 76, "idade": 23, "potencial": 85, "posicao": "SA", "pe": "direito"},
-   {"nome": "Losada", "linha": "A", "forca": 75, "idade": 28, "posicao": "CA"}
+   {"nome": "Milojević", "linha": "M", "forca": 76, "idade": 30, "posicao": "MC", "pais": "Sérvia"},
+   {"nome": "Juan Sánchez", "linha": "A", "forca": 76, "idade": 23, "potencial": 85, "posicao": "SA", "pe": "direito"}
   ]}
  ]
 }

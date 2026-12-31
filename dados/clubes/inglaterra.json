@@ -120,7 +120,6 @@
    {"nome": "Ripley", "linha": "M", "forca": 79, "idade": 27, "posicao": "MD", "pe": "os dois"},
    {"nome": "Wilcox", "linha": "M", "forca": 79, "idade": 24, "potencial": 81, "posicao": "ME", "pe": "esquerdo"},
    {"nome": "Atkins", "linha": "M", "forca": 75, "idade": 27, "posicao": "VOL", "pe": "direito"},
-   {"nome": "Slater", "linha": "M", "forca": 76, "idade": 26, "potencial": 77, "posicao": "MC"},
    {"nome": "Billy McKinlay", "linha": "M", "forca": 77, "idade": 26, "potencial": 78, "posicao": "MC", "pe": "direito", "pais": "Escócia"},
    {"nome": "Shearer", "linha": "A", "forca": 94, "idade": 24, "potencial": 95, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Sutton", "linha": "A", "forca": 85, "idade": 22, "potencial": 87, "posicao": "CA", "pe": "direito"},

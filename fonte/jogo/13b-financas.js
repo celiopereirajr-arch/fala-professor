@@ -6,7 +6,7 @@ const lota=(tk=S.tk,pos=posOf(S.me))=>Math.max(.05,Math.min(1,(.78-pos*.03+S.con
 const torcida=(t=me())=>t.tor??=Math.round(Math.max((+BASE[t.id]?.split('|')[4]||t.cap)*1.4,t.cap)/100)*100,cresceT=f=>{me().tor=Math.round(clamp(torcida()*f,5e3,16e4))};
 // Lugares que faltam para caber quem quer vir ao preço dado, em milhares
 const faltaL=(tk=S.tk)=>S.ob||lota(tk)<.9?0:Math.max(0,Math.min(teto()-me().cap,Math.ceil((torcida()*lota(tk)-me().cap)/1e3)*1e3));
-const cotaTV=()=>(6-me().d0)*280e3,folha=()=>squad(S.me).reduce((a,p)=>a+wage(p),0),bilhete=(tk=S.tk)=>me().cap*lota(tk)*tk;
+const cotaTV=()=>(6-me().d0)*280e3+150e3,folha=()=>squad(S.me).reduce((a,p)=>a+wage(p),0),bilhete=(tk=S.tk)=>me().cap*lota(tk)*tk;
 const sobraM=(tk=S.tk)=>bilhete(tk)/2+cotaTV()-folha()-S.loan*.02;
 const gente=n=>(n>=1e3?Math.round(n/100)*100:Math.round(n)).toLocaleString('pt-BR'),pct=v=>Math.round(v*100)+'%';
 function contaUI(){const b=bilhete(),tv=cotaTV(),w=folha(),j=S.loan*.02,m=sobraM(),u=S.fh?.[0],n=18-S.r,c=v=>`<td class="${v<0?'neg':''}">${v?din(v):'–'}</td>`,l=(t,a,b)=>`<tr><th scope="row">${t}</th>${c(a)}${c(b)}</tr>`;

@@ -18,7 +18,12 @@
    {"nome": "Caniggia", "linha": "A", "forca": 88, "idade": 28, "posicao": "PD", "tambem": ["PE", "SA", "CA"], "pe": "direito"},
    {"nome": "Scotto", "linha": "A", "forca": 76, "idade": 26, "posicao": "CA"},
    {"nome": "Tchami", "linha": "A", "forca": 77, "idade": 24, "posicao": "CA", "pais": "Camarões"},
-   {"nome": "Sergio Martínez", "linha": "A", "forca": 81, "idade": 26, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Uruguai"}
+   {"nome": "Sergio Martínez", "linha": "A", "forca": 81, "idade": 26, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Uruguai"},
+   {"nome": "Medero", "linha": "D", "forca": 76, "idade": 24, "posicao": "ZAG"},
+   {"nome": "Saldaña", "linha": "M", "forca": 74, "idade": 24, "posicao": "MD"},
+   {"nome": "Pico", "linha": "M", "forca": 76, "idade": 27, "posicao": "MC"},
+   {"nome": "Carranza", "linha": "A", "forca": 75, "idade": 23, "potencial": 80, "posicao": "CA"},
+   {"nome": "Bogado", "linha": "A", "forca": 75, "idade": 23, "potencial": 80}
   ]},
   {"nome": "River Plate", "cores": ["#ffffff", "#d71920"], "lugares": 65000, "treinador": "Ramón Díaz", "jogadores": [
    {"nome": "Burgos", "linha": "G", "forca": 81, "idade": 26},
@@ -37,7 +42,16 @@
    {"nome": "Almeyda", "linha": "M", "forca": 82, "idade": 21, "potencial": 90, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
    {"nome": "Crespo", "linha": "A", "forca": 82, "idade": 20, "potencial": 94, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Gabriel Amato", "linha": "A", "forca": 77, "idade": 24, "posicao": "CA", "pe": "direito"},
-   {"nome": "Medina Bello", "linha": "A", "forca": 79, "idade": 28, "posicao": "CA"}
+   {"nome": "Medina Bello", "linha": "A", "forca": 79, "idade": 28, "posicao": "CA"},
+   {"nome": "Sodero", "linha": "G", "forca": 73, "idade": 25},
+   {"nome": "Corti", "linha": "D", "forca": 77, "idade": 30, "posicao": "ZAG"},
+   {"nome": "Lavallén", "linha": "D", "forca": 75, "idade": 23, "potencial": 80, "posicao": "LE"},
+   {"nome": "Silvani", "linha": "A", "forca": 75, "idade": 25, "posicao": "CA"},
+   {"nome": "Escudero", "linha": "M", "forca": 75, "idade": 23, "potencial": 80, "posicao": "MD"},
+   {"nome": "Toresani", "linha": "M", "forca": 76, "idade": 27, "posicao": "MC"},
+   {"nome": "Lombardi", "linha": "D", "forca": 72, "idade": 20, "potencial": 80, "posicao": "LD"},
+   {"nome": "Sergio Berti", "linha": "M", "forca": 80, "idade": 26, "posicao": "MC"},
+   {"nome": "Celso Ayala", "linha": "D", "forca": 81, "idade": 25, "posicao": "ZAG", "pais": "Paraguai"}
   ]}
  ]
 }

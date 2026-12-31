@@ -20,7 +20,12 @@
    {"nome": "Domingos", "linha": "A", "forca": 86, "idade": 26, "posicao": "CA", "pe": "direito"},
    {"nome": "Drulović", "linha": "A", "forca": 84, "idade": 26, "posicao": "PE", "tambem": ["PD", "SA", "CA"], "pe": "esquerdo", "pais": "Sérvia"},
    {"nome": "Kulkov", "linha": "A", "forca": 77, "idade": 29, "posicao": "CA", "pais": "Rússia"},
-   {"nome": "Lipcsei", "linha": "A", "forca": 77, "idade": 23, "posicao": "CA", "pais": "Hungria"}
+   {"nome": "Lipcsei", "linha": "A", "forca": 77, "idade": 23, "posicao": "CA", "pais": "Hungria"},
+   {"nome": "Bino", "linha": "M", "forca": 74, "idade": 22, "potencial": 79, "posicao": "VOL"},
+   {"nome": "Nóvoa", "linha": "G", "forca": 73, "idade": 32},
+   {"nome": "Mielcarski", "linha": "A", "forca": 76, "idade": 24, "posicao": "CA", "pais": "Polônia"},
+   {"nome": "Quinzinho", "linha": "A", "forca": 74, "idade": 21, "potencial": 79, "posicao": "CA", "pais": "Angola"},
+   {"nome": "Jorge Couto", "linha": "M", "forca": 76, "idade": 25, "posicao": "MD"}
   ]},
   {"nome": "Benfica", "cores": ["#e2231a", "#ffffff"], "lugares": 78000, "treinador": "Artur Jorge", "jogadores": [
    {"nome": "Preud'homme", "linha": "G", "forca": 90, "idade": 36, "pe": "direito", "pais": "Bélgica"},
@@ -40,7 +45,16 @@
    {"nome": "Bruno Caires", "linha": "M", "forca": 74, "idade": 19, "posicao": "VOL", "pe": "direito"},
    {"nome": "Iúran", "linha": "A", "forca": 80, "idade": 26, "posicao": "CA", "pais": "Rússia"},
    {"nome": "Marcelo", "linha": "A", "forca": 79, "idade": 25, "posicao": "CA", "tambem": ["MO"], "pais": "Brasil"},
-   {"nome": "Hassan", "linha": "A", "forca": 80, "idade": 28, "posicao": "CA", "pais": "Marrocos"}
+   {"nome": "Hassan", "linha": "A", "forca": 80, "idade": 28, "posicao": "CA", "pais": "Marrocos"},
+   {"nome": "Brassard", "linha": "G", "forca": 74, "idade": 23, "potencial": 79},
+   {"nome": "Pedro Henriques", "linha": "D", "forca": 73, "idade": 20, "potencial": 81, "posicao": "LE", "pe": "esquerdo"},
+   {"nome": "Paulo Bento", "linha": "M", "forca": 79, "idade": 26, "posicao": "VOL", "pe": "direito"},
+   {"nome": "Iliev", "linha": "M", "forca": 75, "idade": 26, "posicao": "MO", "pais": "Bulgária"},
+   {"nome": "King", "linha": "D", "forca": 75, "idade": 25, "posicao": "ZAG", "pais": "Brasil"},
+   {"nome": "Émerson Thome", "linha": "D", "forca": 75, "idade": 23, "potencial": 80, "posicao": "ZAG", "pais": "Brasil"},
+   {"nome": "Luiz Gustavo", "linha": "A", "forca": 73, "idade": 23, "potencial": 78, "pais": "Brasil"},
+   {"nome": "Panduru", "linha": "M", "forca": 77, "idade": 24, "posicao": "MO", "pais": "Romênia"},
+   {"nome": "José Soares", "linha": "D", "forca": 75, "idade": 19, "potencial": 83, "posicao": "ZAG"}
   ]},
   {"nome": "Sporting", "cores": ["#0b7a43", "#ffffff"], "lugares": 60000, "treinador": "Carlos Queiroz", "jogadores": [
    {"nome": "Costinha", "linha": "G", "forca": 77, "idade": 22, "pe": "direito"},
@@ -60,7 +74,15 @@
    {"nome": "Amunike", "linha": "A", "forca": 85, "idade": 24, "posicao": "PE", "pe": "esquerdo", "pais": "Nigéria"},
    {"nome": "Iordanov", "linha": "A", "forca": 80, "idade": 27, "posicao": "CA", "pe": "direito", "pais": "Bulgária"},
    {"nome": "Ahmed Ouattara", "linha": "A", "forca": 77, "idade": 25, "posicao": "CA", "pais": "Costa do Marfim"},
-   {"nome": "Paulo Alves", "linha": "A", "forca": 78, "idade": 25, "posicao": "CA", "tambem": ["SA"]}
+   {"nome": "Paulo Alves", "linha": "A", "forca": 78, "idade": 25, "posicao": "CA", "tambem": ["SA"]},
+   {"nome": "Tiago Ferreira", "linha": "G", "forca": 73, "idade": 20, "potencial": 81},
+   {"nome": "Vujačić", "linha": "D", "forca": 77, "idade": 31, "posicao": "ZAG", "pais": "Montenegro"},
+   {"nome": "Chiquinho Conde", "linha": "A", "forca": 76, "idade": 29, "posicao": "CA", "pais": "Moçambique"},
+   {"nome": "Assis", "linha": "M", "forca": 76, "idade": 24, "posicao": "MO", "pais": "Brasil"},
+   {"nome": "Luís Miguel", "linha": "D", "forca": 75, "idade": 23, "potencial": 80, "posicao": "LD"},
+   {"nome": "Vidigal", "linha": "M", "forca": 77, "idade": 22, "potencial": 82, "posicao": "VOL", "pe": "direito"},
+   {"nome": "Dominguez", "linha": "A", "forca": 76, "idade": 21, "potencial": 81, "posicao": "PE", "pe": "esquerdo"},
+   {"nome": "Filipe Ramos", "linha": "M", "forca": 72, "idade": 25, "posicao": "MC"}
   ]}
  ]
 }

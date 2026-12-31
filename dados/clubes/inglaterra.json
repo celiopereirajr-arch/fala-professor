@@ -19,7 +19,11 @@
    {"nome": "Sharpe", "linha": "M", "forca": 81, "idade": 24, "posicao": "MO", "pe": "esquerdo"},
    {"nome": "Cantona", "linha": "A", "forca": 94, "idade": 29, "posicao": "SA", "pe": "direito", "pais": "França"},
    {"nome": "Andy Cole", "linha": "A", "forca": 87, "idade": 23, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-   {"nome": "McClair", "linha": "A", "forca": 78, "idade": 31, "posicao": "SA", "pe": "direito", "pais": "Escócia"}
+   {"nome": "McClair", "linha": "A", "forca": 78, "idade": 31, "posicao": "SA", "pe": "direito", "pais": "Escócia"},
+   {"nome": "Casper", "linha": "D", "forca": 73, "idade": 20, "potencial": 81, "posicao": "ZAG"},
+   {"nome": "O'Kane", "linha": "D", "forca": 73, "idade": 20, "potencial": 81, "posicao": "LD"},
+   {"nome": "Thornley", "linha": "A", "forca": 73, "idade": 20, "potencial": 81, "posicao": "PE"},
+   {"nome": "McGibbon", "linha": "D", "forca": 72, "idade": 21, "potencial": 77, "posicao": "ZAG", "pais": "Irlanda do Norte"}
   ]},
   {"nome": "Arsenal", "cores": ["#e02027", "#ffffff"], "lugares": 38000, "treinador": "Bruce Rioch", "jogadores": [
    {"nome": "Seaman", "linha": "G", "forca": 90, "idade": 31, "pe": "direito"},
@@ -38,7 +42,14 @@
    {"nome": "Bergkamp", "linha": "A", "forca": 91, "idade": 26, "potencial": 95, "posicao": "SA", "tambem": ["MC", "MO", "CA"], "pe": "direito", "pais": "Holanda"},
    {"nome": "Ian Wright", "linha": "A", "forca": 88, "idade": 31, "posicao": "CA", "pe": "direito"},
    {"nome": "Hartson", "linha": "A", "forca": 78, "idade": 20, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "País de Gales"},
-   {"nome": "Dickov", "linha": "A", "forca": 73, "idade": 22, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Escócia"}
+   {"nome": "Dickov", "linha": "A", "forca": 73, "idade": 22, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Escócia"},
+   {"nome": "Lee Harper", "linha": "G", "forca": 72, "idade": 23, "potencial": 77},
+   {"nome": "Morrow", "linha": "D", "forca": 75, "idade": 24, "posicao": "LD", "pais": "Irlanda do Norte"},
+   {"nome": "Jensen", "linha": "M", "forca": 77, "idade": 30, "posicao": "MC", "pais": "Dinamarca"},
+   {"nome": "Selley", "linha": "M", "forca": 75, "idade": 21, "potencial": 80, "posicao": "MC"},
+   {"nome": "McGoldrick", "linha": "A", "forca": 74, "idade": 30, "posicao": "PD", "pais": "Irlanda"},
+   {"nome": "Kiwomya", "linha": "A", "forca": 74, "idade": 26, "posicao": "CA"},
+   {"nome": "Adrian Clarke", "linha": "M", "forca": 73, "idade": 20, "potencial": 81}
   ]},
   {"nome": "Chelsea", "cores": ["#1c3f94", "#ffffff"], "lugares": 35000, "treinador": "Glenn Hoddle", "jogadores": [
    {"nome": "Kharin", "linha": "G", "forca": 82, "idade": 27, "pais": "Rússia"},
@@ -57,7 +68,15 @@
    {"nome": "Newton", "linha": "M", "forca": 77, "idade": 23, "posicao": "VOL", "pe": "direito"},
    {"nome": "Mark Hughes", "linha": "A", "forca": 85, "idade": 31, "posicao": "SA", "pe": "direito", "pais": "País de Gales"},
    {"nome": "Spencer", "linha": "A", "forca": 80, "idade": 24, "posicao": "CA", "tambem": ["MO", "SA"], "pais": "Escócia"},
-   {"nome": "Furlong", "linha": "A", "forca": 76, "idade": 26, "posicao": "CA", "pe": "direito"}
+   {"nome": "Furlong", "linha": "A", "forca": 76, "idade": 26, "posicao": "CA", "pe": "direito"},
+   {"nome": "Kjeldbjerg", "linha": "D", "forca": 75, "idade": 25, "posicao": "ZAG", "pais": "Dinamarca"},
+   {"nome": "Minto", "linha": "D", "forca": 75, "idade": 23, "potencial": 80, "posicao": "LE"},
+   {"nome": "Rocastle", "linha": "M", "forca": 75, "idade": 28, "posicao": "MO"},
+   {"nome": "Stein", "linha": "A", "forca": 75, "idade": 29, "posicao": "CA"},
+   {"nome": "Izzet", "linha": "M", "forca": 73, "idade": 20, "potencial": 81, "posicao": "MD"},
+   {"nome": "Gareth Hall", "linha": "D", "forca": 74, "idade": 26, "posicao": "LD"},
+   {"nome": "David Lee", "linha": "D", "forca": 73, "idade": 25, "posicao": "ZAG"},
+   {"nome": "Nick Colgate", "linha": "G", "forca": 73, "idade": 22, "potencial": 78, "pais": "Irlanda"}
   ]},
   {"nome": "Liverpool", "cores": ["#c8102e", "#f4d03f"], "lugares": 41000, "treinador": "Roy Evans", "jogadores": [
    {"nome": "David James", "linha": "G", "forca": 82, "idade": 25},
@@ -76,7 +95,14 @@
    {"nome": "Kennedy", "linha": "M", "forca": 74, "idade": 19, "posicao": "PE", "tambem": ["MO", "SA", "CA"], "pe": "esquerdo", "pais": "Irlanda"},
    {"nome": "Fowler", "linha": "A", "forca": 89, "idade": 20, "potencial": 93, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo"},
    {"nome": "Collymore", "linha": "A", "forca": 86, "idade": 24, "posicao": "CA", "pe": "direito"},
-   {"nome": "Rush", "linha": "A", "forca": 82, "idade": 33, "posicao": "CA", "pe": "direito", "pais": "País de Gales"}
+   {"nome": "Rush", "linha": "A", "forca": 82, "idade": 33, "posicao": "CA", "pe": "direito", "pais": "País de Gales"},
+   {"nome": "Bjørnebye", "linha": "D", "forca": 78, "idade": 26, "posicao": "LE", "pe": "esquerdo", "pais": "Noruega"},
+   {"nome": "Clough", "linha": "M", "forca": 76, "idade": 29, "posicao": "MO"},
+   {"nome": "Walters", "linha": "M", "forca": 75, "idade": 31, "posicao": "ME"},
+   {"nome": "Pears", "linha": "G", "forca": 71, "idade": 33},
+   {"nome": "Charnock", "linha": "M", "forca": 75, "idade": 21, "potencial": 80, "posicao": "MC"},
+   {"nome": "Stensgaard", "linha": "G", "forca": 72, "idade": 20, "potencial": 80, "pais": "Dinamarca"},
+   {"nome": "Jan Mølby", "linha": "M", "forca": 77, "idade": 32, "posicao": "MC", "pais": "Dinamarca"}
   ]},
   {"nome": "Newcastle", "cores": ["#111111", "#ffffff"], "lugares": 36000, "treinador": "Kevin Keegan", "jogadores": [
    {"nome": "Hislop", "linha": "G", "forca": 82, "idade": 26, "pe": "direito", "pais": "Trinidad e Tobago"},
@@ -95,7 +121,12 @@
    {"nome": "Clark", "linha": "M", "forca": 77, "idade": 22, "posicao": "VOL", "pe": "direito"},
    {"nome": "Les Ferdinand", "linha": "A", "forca": 88, "idade": 28, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Kitson", "linha": "A", "forca": 76, "idade": 24, "posicao": "CA", "pe": "direito"},
-   {"nome": "Huckerby", "linha": "A", "forca": 72, "idade": 19, "potencial": 80, "posicao": "SA", "pe": "direito"}
+   {"nome": "Huckerby", "linha": "A", "forca": 72, "idade": 19, "potencial": 80, "posicao": "SA", "pe": "direito"},
+   {"nome": "Mike Hooper", "linha": "G", "forca": 73, "idade": 31},
+   {"nome": "Elliott", "linha": "D", "forca": 75, "idade": 21, "potencial": 80, "posicao": "LE"},
+   {"nome": "Holland", "linha": "M", "forca": 73, "idade": 20, "potencial": 81, "posicao": "MC"},
+   {"nome": "Crawford", "linha": "M", "forca": 72, "idade": 22, "potencial": 77, "posicao": "MD", "pais": "Irlanda"},
+   {"nome": "Malcolm Allen", "linha": "A", "forca": 73, "idade": 28, "posicao": "CA", "pais": "País de Gales"}
   ]},
   {"nome": "Blackburn", "cores": ["#1f4fa3", "#ffffff"], "lugares": 31000, "treinador": "Ray Harford", "jogadores": [
    {"nome": "Flowers", "linha": "G", "forca": 86, "idade": 28},
@@ -114,7 +145,13 @@
    {"nome": "Billy McKinlay", "linha": "M", "forca": 77, "idade": 26, "posicao": "MC", "pe": "direito", "pais": "Escócia"},
    {"nome": "Shearer", "linha": "A", "forca": 94, "idade": 24, "potencial": 96, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Sutton", "linha": "A", "forca": 85, "idade": 22, "posicao": "CA", "pe": "esquerdo"},
-   {"nome": "Newell", "linha": "A", "forca": 78, "idade": 30, "posicao": "CA"}
+   {"nome": "Newell", "linha": "A", "forca": 78, "idade": 30, "posicao": "CA"},
+   {"nome": "Makel", "linha": "M", "forca": 75, "idade": 22, "potencial": 80, "posicao": "MC"},
+   {"nome": "Warhurst", "linha": "M", "forca": 76, "idade": 25, "posicao": "MC"},
+   {"nome": "Holmes", "linha": "M", "forca": 75, "idade": 26, "posicao": "ME"},
+   {"nome": "Bohinen", "linha": "M", "forca": 78, "idade": 26, "posicao": "MC", "pais": "Noruega"},
+   {"nome": "Coughlan", "linha": "D", "forca": 75, "idade": 20, "potencial": 83, "posicao": "ZAG", "pais": "Irlanda"},
+   {"nome": "Gudmundsson", "linha": "M", "forca": 72, "idade": 21, "potencial": 77, "posicao": "MO", "pais": "Suécia"}
   ]},
   {"nome": "West Ham", "cores": ["#7a263a", "#8fc9ea"], "lugares": 26000, "treinador": "Harry Redknapp", "jogadores": [
    {"nome": "Mikloško", "linha": "G", "forca": 82, "idade": 33, "pais": "República Tcheca"},
@@ -133,7 +170,16 @@
    {"nome": "Michael Hughes", "linha": "M", "forca": 77, "idade": 24, "posicao": "MC", "pe": "direito", "pais": "Irlanda do Norte"},
    {"nome": "Cottee", "linha": "A", "forca": 80, "idade": 30, "posicao": "CA", "pe": "direito"},
    {"nome": "Dowie", "linha": "A", "forca": 77, "idade": 30, "posicao": "CA", "pais": "Irlanda do Norte"},
-   {"nome": "Williamson", "linha": "A", "forca": 74, "idade": 21}
+   {"nome": "Williamson", "linha": "A", "forca": 74, "idade": 21},
+   {"nome": "Alvin Martin", "linha": "D", "forca": 72, "idade": 36, "posicao": "ZAG"},
+   {"nome": "Whitbread", "linha": "D", "forca": 72, "idade": 23, "potencial": 77, "posicao": "ZAG"},
+   {"nome": "Rowland", "linha": "D", "forca": 71, "idade": 23, "potencial": 76, "posicao": "LE", "pais": "Irlanda do Norte"},
+   {"nome": "Steve Jones", "linha": "A", "forca": 70, "idade": 25, "posicao": "CA"},
+   {"nome": "Boogers", "linha": "A", "forca": 72, "idade": 28, "posicao": "CA", "pais": "Holanda"},
+   {"nome": "Robbie Slater", "linha": "M", "forca": 74, "idade": 30, "posicao": "ME", "pais": "Austrália"},
+   {"nome": "Harkes", "linha": "M", "forca": 74, "idade": 28, "posicao": "MD", "pais": "Estados Unidos"},
+   {"nome": "Dale Gordon", "linha": "M", "forca": 70, "idade": 28, "posicao": "MD"},
+   {"nome": "Paul Mitchell", "linha": "M", "forca": 73, "idade": 24, "posicao": "MC"}
   ]},
   {"nome": "Middlesbrough", "cores": ["#e11b22", "#ffffff"], "lugares": 30000, "treinador": "Bryan Robson", "jogadores": [
    {"nome": "Gary Walsh", "linha": "G", "forca": 77, "idade": 27},
@@ -152,7 +198,16 @@
    {"nome": "Stamp", "linha": "M", "forca": 73, "idade": 19, "posicao": "VOL", "pe": "direito"},
    {"nome": "Fjørtoft", "linha": "A", "forca": 80, "idade": 28, "posicao": "CA", "tambem": ["SA"], "pais": "Noruega"},
    {"nome": "Hendrie", "linha": "A", "forca": 77, "idade": 31, "posicao": "CA", "pais": "Escócia"},
-   {"nome": "Paul Wilkinson", "linha": "A", "forca": 74, "idade": 30, "posicao": "CA"}
+   {"nome": "Paul Wilkinson", "linha": "A", "forca": 74, "idade": 30, "posicao": "CA"},
+   {"nome": "Whelan", "linha": "D", "forca": 73, "idade": 22, "potencial": 78, "posicao": "ZAG"},
+   {"nome": "Blackmore", "linha": "D", "forca": 73, "idade": 30, "posicao": "LE", "pe": "direito", "pais": "País de Gales"},
+   {"nome": "Kavanagh", "linha": "M", "forca": 71, "idade": 21, "potencial": 76, "posicao": "MC", "pais": "Irlanda"},
+   {"nome": "Jaime Moreno", "linha": "A", "forca": 74, "idade": 21, "potencial": 79, "posicao": "CA", "pais": "Bolívia"},
+   {"nome": "O'Halloran", "linha": "M", "forca": 73, "idade": 20, "potencial": 81, "posicao": "MC", "pais": "Irlanda"},
+   {"nome": "Liddle", "linha": "D", "forca": 72, "idade": 22, "potencial": 77, "posicao": "ZAG"},
+   {"nome": "Freestone", "linha": "A", "forca": 71, "idade": 21, "potencial": 76, "posicao": "CA"},
+   {"nome": "Summerbell", "linha": "M", "forca": 70, "idade": 19, "potencial": 78, "posicao": "MC"},
+   {"nome": "Ben Roberts", "linha": "G", "forca": 73, "idade": 20, "potencial": 81}
   ]}
  ]
 }

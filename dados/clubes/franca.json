@@ -18,7 +18,14 @@
    {"nome": "Dieng", "linha": "M", "forca": 74, "idade": 21, "posicao": "ME", "pais": "Senegal"},
    {"nome": "Loko", "linha": "A", "forca": 86, "idade": 25, "posicao": "CA", "pe": "direito"},
    {"nome": "Dely Valdés", "linha": "A", "forca": 83, "idade": 28, "posicao": "CA", "pe": "direito", "pais": "Panamá"},
-   {"nome": "Nouma", "linha": "A", "forca": 78, "idade": 23, "posicao": "CA"}
+   {"nome": "Nouma", "linha": "A", "forca": 78, "idade": 23, "posicao": "CA"},
+   {"nome": "Dutruel", "linha": "G", "forca": 73, "idade": 22, "potencial": 78},
+   {"nome": "Séchet", "linha": "M", "forca": 74, "idade": 30, "posicao": "MC"},
+   {"nome": "Allou", "linha": "A", "forca": 74, "idade": 20, "potencial": 82, "posicao": "PD"},
+   {"nome": "Mahé", "linha": "D", "forca": 78, "idade": 26, "posicao": "LE"},
+   {"nome": "Belmadi", "linha": "M", "forca": 72, "idade": 19, "potencial": 80, "posicao": "MD", "pais": "Argélia"},
+   {"nome": "Amirèche", "linha": "D", "forca": 74, "idade": 23, "potencial": 79, "posicao": "ZAG", "pais": "Argélia"},
+   {"nome": "Seyni N'Diaye", "linha": "A", "forca": 73, "idade": 21, "potencial": 78, "posicao": "PE", "pais": "Senegal"}
   ]},
   {"nome": "Monaco", "cores": ["#d9202b", "#ffffff"], "lugares": 18000, "treinador": "Jean Tigana", "jogadores": [
    {"nome": "Barthez", "linha": "G", "forca": 85, "idade": 24, "potencial": 91, "pe": "esquerdo"},
@@ -37,7 +44,14 @@
    {"nome": "Sonny Anderson", "linha": "A", "forca": 89, "idade": 24, "potencial": 91, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Ikpeba", "linha": "A", "forca": 83, "idade": 22, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Nigéria"},
    {"nome": "Henry", "linha": "A", "forca": 77, "idade": 17, "potencial": 96, "posicao": "CA", "tambem": ["MO", "PE", "SA"], "pe": "os dois"},
-   {"nome": "Trezeguet", "linha": "A", "forca": 73, "idade": 17, "potencial": 92, "posicao": "CA", "tambem": ["SA"], "pe": "direito"}
+   {"nome": "Trezeguet", "linha": "A", "forca": 73, "idade": 17, "potencial": 92, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
+   {"nome": "Sylva", "linha": "G", "forca": 72, "idade": 20, "potencial": 80, "pais": "Senegal"},
+   {"nome": "Wreh", "linha": "A", "forca": 74, "idade": 20, "potencial": 82, "posicao": "CA", "pais": "Libéria"},
+   {"nome": "Madar", "linha": "A", "forca": 80, "idade": 27, "posicao": "CA"},
+   {"nome": "Petersen", "linha": "A", "forca": 75, "idade": 23, "potencial": 80, "posicao": "CA", "pais": "Dinamarca"},
+   {"nome": "Irles", "linha": "D", "forca": 72, "idade": 19, "potencial": 80, "posicao": "ZAG"},
+   {"nome": "Dos Santos", "linha": "D", "forca": 74, "idade": 21, "potencial": 79, "posicao": "LE", "pe": "esquerdo"},
+   {"nome": "Basile Boli", "linha": "D", "forca": 80, "idade": 28, "posicao": "ZAG"}
   ]},
   {"nome": "Marseille", "cores": ["#ffffff", "#28a3dd"], "lugares": 45000, "treinador": "Henri Stambouli", "jogadores": [
    {"nome": "Alain Casanova", "linha": "G", "forca": 75, "idade": 33},
@@ -53,7 +67,20 @@
    {"nome": "Cascarino", "linha": "A", "forca": 80, "idade": 33, "posicao": "CA", "tambem": ["SA"], "pais": "Irlanda"},
    {"nome": "Marc Libbra", "linha": "A", "forca": 76, "idade": 23, "posicao": "CA"},
    {"nome": "Pascal Camadini", "linha": "A", "forca": 74, "idade": 23, "posicao": "CA"},
-   {"nome": "Toifilou Maoulida", "linha": "A", "forca": 71, "idade": 16, "potencial": 80, "posicao": "CA", "pe": "direito"}
+   {"nome": "Toifilou Maoulida", "linha": "A", "forca": 71, "idade": 16, "potencial": 80, "posicao": "CA", "pe": "direito"},
+   {"nome": "Alonzo", "linha": "G", "forca": 73, "idade": 22, "potencial": 78, "pe": "direito"},
+   {"nome": "Porato", "linha": "G", "forca": 73, "idade": 21, "potencial": 78},
+   {"nome": "Mazzolini", "linha": "D", "forca": 68, "idade": 28, "posicao": "LD"},
+   {"nome": "Tatarian", "linha": "D", "forca": 68, "idade": 24},
+   {"nome": "Joël Cantona", "linha": "D", "forca": 70, "idade": 27, "posicao": "LE"},
+   {"nome": "Galtier", "linha": "D", "forca": 69, "idade": 29, "posicao": "ZAG"},
+   {"nome": "Hernandez", "linha": "D", "forca": 68, "idade": 26, "posicao": "ZAG"},
+   {"nome": "Bjeković", "linha": "A", "forca": 68, "idade": 21, "potencial": 73, "posicao": "CA", "pais": "Sérvia"},
+   {"nome": "Fabrice Moreau", "linha": "M", "forca": 70, "idade": 27},
+   {"nome": "Vignola", "linha": "A", "forca": 69, "idade": 29},
+   {"nome": "Tembo", "linha": "M", "forca": 68, "idade": 23, "potencial": 73, "posicao": "ME"},
+   {"nome": "Durand", "linha": "M", "forca": 73, "idade": 34, "posicao": "MC"},
+   {"nome": "Wacouboué", "linha": "D", "forca": 70, "idade": 21, "potencial": 75, "posicao": "ZAG", "pais": "Costa do Marfim"}
   ]},
   {"nome": "Bordeaux", "cores": ["#14264f", "#ffffff"], "lugares": 35000, "treinador": "Slavoljub Muslin", "jogadores": [
    {"nome": "Huard", "linha": "G", "forca": 82, "idade": 28},
@@ -72,7 +99,15 @@
    {"nome": "Vercruysse", "linha": "M", "forca": 78, "idade": 33, "posicao": "MO", "tambem": ["MC", "SA", "CA"]},
    {"nome": "Dugarry", "linha": "A", "forca": 82, "idade": 23, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "esquerdo"},
    {"nome": "Tholot", "linha": "A", "forca": 79, "idade": 31, "posicao": "CA"},
-   {"nome": "Anselin", "linha": "A", "forca": 72, "idade": 18}
+   {"nome": "Anselin", "linha": "A", "forca": 72, "idade": 18},
+   {"nome": "Fontan", "linha": "G", "forca": 71, "idade": 21, "potencial": 76},
+   {"nome": "Fischer", "linha": "D", "forca": 73, "idade": 20, "potencial": 81, "posicao": "ZAG"},
+   {"nome": "Prunier", "linha": "D", "forca": 75, "idade": 27, "posicao": "ZAG"},
+   {"nome": "Histilloles", "linha": "M", "forca": 71, "idade": 22, "potencial": 76, "posicao": "MO"},
+   {"nome": "Diawara", "linha": "A", "forca": 74, "idade": 19, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Guiné"},
+   {"nome": "Varešanović", "linha": "D", "forca": 74, "idade": 23, "potencial": 79, "posicao": "ZAG", "pais": "Bósnia"},
+   {"nome": "De Blasiis", "linha": "M", "forca": 72, "idade": 21, "potencial": 77, "posicao": "VOL"},
+   {"nome": "Raphaël Camacho", "linha": "M", "forca": 71, "idade": 20, "potencial": 79, "posicao": "VOL"}
   ]},
   {"nome": "Lyon", "cores": ["#ffffff", "#1a3d8f"], "lugares": 41000, "treinador": "Guy Stéphan", "jogadores": [
    {"nome": "Coupet", "linha": "G", "forca": 77, "idade": 22, "potencial": 88, "pe": "direito"},
@@ -88,7 +123,18 @@
    {"nome": "Assadourian", "linha": "M", "forca": 78, "idade": 29, "posicao": "MC"},
    {"nome": "Maurice", "linha": "A", "forca": 82, "idade": 21, "posicao": "CA"},
    {"nome": "Kanouté", "linha": "A", "forca": 72, "idade": 17, "potencial": 85, "posicao": "CA", "pe": "direito", "pais": "Mali"},
-   {"nome": "Cocard", "linha": "A", "forca": 78, "idade": 27, "posicao": "PD"}
+   {"nome": "Cocard", "linha": "A", "forca": 78, "idade": 27, "posicao": "PD"},
+   {"nome": "Bak", "linha": "D", "forca": 74, "idade": 22, "potencial": 79, "posicao": "ZAG", "pe": "direito", "pais": "Polônia"},
+   {"nome": "Anselmini", "linha": "D", "forca": 70, "idade": 25, "posicao": "LE"},
+   {"nome": "Deguerville", "linha": "D", "forca": 69, "idade": 25, "posicao": "LE"},
+   {"nome": "Laurent Casanova", "linha": "M", "forca": 68, "idade": 23, "potencial": 73, "posicao": "VOL"},
+   {"nome": "Stéphane Roche", "linha": "M", "forca": 71, "idade": 24, "posicao": "MC"},
+   {"nome": "Patouillard", "linha": "M", "forca": 70, "idade": 21, "potencial": 75, "posicao": "MO"},
+   {"nome": "Samassi Abou", "linha": "A", "forca": 73, "idade": 22, "potencial": 78, "posicao": "CA", "pais": "Costa do Marfim"},
+   {"nome": "Fouret", "linha": "A", "forca": 68, "idade": 20, "potencial": 76, "posicao": "CA"},
+   {"nome": "Debec", "linha": "G", "forca": 70, "idade": 19, "potencial": 78},
+   {"nome": "Linarès", "linha": "M", "forca": 70, "idade": 19, "potencial": 78, "posicao": "VOL"},
+   {"nome": "Chavrondier", "linha": "M", "forca": 69, "idade": 23, "potencial": 74}
   ]}
  ]
 }

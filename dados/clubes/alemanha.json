@@ -19,7 +19,9 @@
    {"nome": "Klinsmann", "linha": "A", "forca": 91, "idade": 31, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Papin", "linha": "A", "forca": 84, "idade": 31, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito", "pais": "França"},
    {"nome": "Zickler", "linha": "A", "forca": 77, "idade": 21, "posicao": "CA", "tambem": ["PD"], "pe": "direito"},
-   {"nome": "Kostadinov", "linha": "A", "forca": 82, "idade": 28, "posicao": "CA", "tambem": ["MO", "MD", "PD", "SA"], "pe": "direito", "pais": "Bulgária"}
+   {"nome": "Kostadinov", "linha": "A", "forca": 82, "idade": 28, "posicao": "CA", "tambem": ["MO", "MD", "PD", "SA"], "pe": "direito", "pais": "Bulgária"},
+   {"nome": "Dieter Frey", "linha": "D", "forca": 75, "idade": 22, "potencial": 80, "posicao": "LD"},
+   {"nome": "Gospodarek", "linha": "G", "forca": 72, "idade": 22, "potencial": 77}
   ]},
   {"nome": "Borussia Dortmund", "cores": ["#f9e000", "#111111"], "lugares": 43000, "treinador": "Ottmar Hitzfeld", "jogadores": [
    {"nome": "Klos", "linha": "G", "forca": 86, "idade": 23, "pe": "direito"},
@@ -39,7 +41,13 @@
    {"nome": "Chapuisat", "linha": "A", "forca": 87, "idade": 26, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo", "pais": "Suíça"},
    {"nome": "Riedle", "linha": "A", "forca": 85, "idade": 29, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Tanko", "linha": "A", "forca": 74, "idade": 18, "posicao": "CA", "pe": "direito", "pais": "Gana"},
-   {"nome": "Herrlich", "linha": "A", "forca": 84, "idade": 23, "posicao": "CA", "pe": "direito"}
+   {"nome": "Herrlich", "linha": "A", "forca": 84, "idade": 23, "posicao": "CA", "pe": "direito"},
+   {"nome": "Bodo Schmidt", "linha": "D", "forca": 77, "idade": 27, "posicao": "ZAG"},
+   {"nome": "Kutowski", "linha": "D", "forca": 75, "idade": 29, "posicao": "ZAG"},
+   {"nome": "Wolters", "linha": "D", "forca": 76, "idade": 25, "posicao": "LD", "pe": "direito"},
+   {"nome": "Rubén Sosa", "linha": "A", "forca": 82, "idade": 29, "posicao": "CA", "pais": "Uruguai"},
+   {"nome": "Marc Arnold", "linha": "M", "forca": 74, "idade": 24, "posicao": "MO"},
+   {"nome": "Mallam", "linha": "M", "forca": 74, "idade": 20, "potencial": 82, "posicao": "MO", "pais": "Nigéria"}
   ]},
   {"nome": "Leverkusen", "cores": ["#e32219", "#111111"], "lugares": 22000, "treinador": "Erich Ribbeck", "jogadores": [
    {"nome": "Heinen", "linha": "G", "forca": 80, "idade": 24, "pe": "direito"},
@@ -56,7 +64,16 @@
    {"nome": "Lupescu", "linha": "M", "forca": 81, "idade": 26, "posicao": "MC", "pe": "direito", "pais": "Romênia"},
    {"nome": "Kirsten", "linha": "A", "forca": 87, "idade": 29, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Völler", "linha": "A", "forca": 83, "idade": 35, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-   {"nome": "Feldhoff", "linha": "A", "forca": 75, "idade": 21, "posicao": "CA", "pe": "direito"}
+   {"nome": "Feldhoff", "linha": "A", "forca": 75, "idade": 21, "posicao": "CA", "pe": "direito"},
+   {"nome": "Tolkmitt", "linha": "M", "forca": 75, "idade": 24, "posicao": "ME"},
+   {"nome": "Rietpietsch", "linha": "M", "forca": 74, "idade": 21, "potencial": 79, "posicao": "MD"},
+   {"nome": "Neuendorf", "linha": "M", "forca": 73, "idade": 20, "potencial": 81, "posicao": "MC"},
+   {"nome": "Ischdonat", "linha": "G", "forca": 73, "idade": 19, "potencial": 81},
+   {"nome": "Rodrigo Chagas", "linha": "D", "forca": 76, "idade": 22, "potencial": 81, "posicao": "LD", "pais": "Brasil"},
+   {"nome": "Fach", "linha": "D", "forca": 78, "idade": 32, "posicao": "ZAG"},
+   {"nome": "Nehl", "linha": "M", "forca": 73, "idade": 34},
+   {"nome": "Skammelsrud", "linha": "M", "forca": 77, "idade": 29, "posicao": "VOL", "pais": "Noruega"},
+   {"nome": "Claudio Reyna", "linha": "M", "forca": 76, "idade": 22, "potencial": 81, "posicao": "MC", "pais": "Estados Unidos"}
   ]},
   {"nome": "Kaiserslautern", "cores": ["#b5121b", "#ffffff"], "lugares": 38000, "treinador": "Friedel Rausch", "jogadores": [
    {"nome": "Reinke", "linha": "G", "forca": 80, "idade": 26, "pe": "direito"},
@@ -74,7 +91,17 @@
    {"nome": "Riedl", "linha": "M", "forca": 73, "idade": 19, "posicao": "MC", "pe": "direito"},
    {"nome": "Kuka", "linha": "A", "forca": 84, "idade": 27, "posicao": "CA", "pe": "direito", "pais": "República Tcheca"},
    {"nome": "Marschall", "linha": "A", "forca": 82, "idade": 29, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-   {"nome": "Wegmann", "linha": "A", "forca": 77, "idade": 25, "posicao": "CA"}
+   {"nome": "Wegmann", "linha": "A", "forca": 77, "idade": 25, "posicao": "CA"},
+   {"nome": "Ritter", "linha": "D", "forca": 74, "idade": 27, "posicao": "ZAG"},
+   {"nome": "Greiner", "linha": "M", "forca": 73, "idade": 28, "posicao": "MD"},
+   {"nome": "Hollerbach", "linha": "D", "forca": 72, "idade": 25, "posicao": "LE"},
+   {"nome": "Matthias Hamann", "linha": "M", "forca": 71, "idade": 27, "posicao": "VOL"},
+   {"nome": "Flock", "linha": "M", "forca": 74, "idade": 23, "potencial": 79, "posicao": "MD"},
+   {"nome": "Dirk Anders", "linha": "M", "forca": 73, "idade": 28, "posicao": "MO"},
+   {"nome": "Mario Kern", "linha": "D", "forca": 72, "idade": 25, "posicao": "ZAG"},
+   {"nome": "Rufer", "linha": "A", "forca": 74, "idade": 32, "posicao": "CA", "pais": "Nova Zelândia"},
+   {"nome": "Matthias Keller", "linha": "M", "forca": 74, "idade": 20, "potencial": 82, "posicao": "MD"},
+   {"nome": "Franck", "linha": "M", "forca": 73, "idade": 24, "posicao": "VOL"}
   ]},
   {"nome": "Werder Bremen", "cores": ["#1d8a4e", "#ffffff"], "lugares": 42000, "treinador": "Aad de Mos", "jogadores": [
    {"nome": "Reck", "linha": "G", "forca": 82, "idade": 30},
@@ -94,7 +121,14 @@
    {"nome": "Unger", "linha": "M", "forca": 74, "idade": 24, "posicao": "VOL"},
    {"nome": "Hobsch", "linha": "A", "forca": 79, "idade": 27, "posicao": "CA"},
    {"nome": "Bestchastnykh", "linha": "A", "forca": 81, "idade": 21, "posicao": "CA", "pais": "Rússia"},
-   {"nome": "Labbadia", "linha": "A", "forca": 79, "idade": 29, "posicao": "CA", "tambem": ["PE"], "pe": "direito"}
+   {"nome": "Labbadia", "linha": "A", "forca": 79, "idade": 29, "posicao": "CA", "tambem": ["PE"], "pe": "direito"},
+   {"nome": "Gundelach", "linha": "G", "forca": 72, "idade": 31},
+   {"nome": "Cardoso", "linha": "M", "forca": 80, "idade": 26, "posicao": "MO", "pais": "Argentina"},
+   {"nome": "Schulz", "linha": "D", "forca": 76, "idade": 33, "posicao": "ZAG"},
+   {"nome": "Heiko Scholz", "linha": "M", "forca": 77, "idade": 29, "posicao": "MD"},
+   {"nome": "Vier", "linha": "A", "forca": 75, "idade": 23, "potencial": 80, "posicao": "CA"},
+   {"nome": "Sauer", "linha": "D", "forca": 74, "idade": 31, "posicao": "ZAG"},
+   {"nome": "Barten", "linha": "D", "forca": 73, "idade": 21, "potencial": 78, "posicao": "ZAG"}
   ]}
  ]
 }

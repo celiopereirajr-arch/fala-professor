@@ -32,7 +32,7 @@
    {"nome": "Ortega", "linha": "M", "forca": 86, "idade": 21, "potencial": 91, "posicao": "MO", "tambem": ["PD", "SA"], "pe": "direito"},
    {"nome": "Gallardo", "linha": "M", "forca": 82, "idade": 19, "potencial": 89, "posicao": "MO", "tambem": ["MC", "MD"], "pe": "direito"},
    {"nome": "Astrada", "linha": "M", "forca": 82, "idade": 25, "potencial": 83, "posicao": "VOL", "tambem": ["ZAG", "MC"], "pe": "direito"},
-   {"nome": "Cedrés", "linha": "M", "forca": 77, "idade": 23, "potencial": 79, "posicao": "MO", "pais": "Uruguai"},
+   {"nome": "Cedrés", "linha": "M", "forca": 77, "idade": 23, "potencial": 79, "posicao": "MO", "pe": "esquerdo", "pais": "Uruguai"},
    {"nome": "Monserrat", "linha": "M", "forca": 78, "idade": 25, "potencial": 79, "posicao": "MD", "pe": "direito"},
    {"nome": "Almeyda", "linha": "M", "forca": 81, "idade": 21, "potencial": 91, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
    {"nome": "Crespo", "linha": "A", "forca": 80, "idade": 20, "potencial": 95, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},

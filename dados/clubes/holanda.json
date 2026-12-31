@@ -31,7 +31,7 @@
    {"nome": "Stam", "linha": "D", "forca": 78, "idade": 23, "potencial": 95, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Faber", "linha": "D", "forca": 78, "idade": 23, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Vink", "linha": "M", "forca": 78, "idade": 24, "potencial": 80, "posicao": "VOL", "pe": "direito"},
-   {"nome": "Linskens", "linha": "D", "forca": 76, "idade": 26, "potencial": 77, "posicao": "LD"},
+   {"nome": "Linskens", "linha": "D", "forca": 76, "idade": 26, "potencial": 77, "posicao": "LD", "pe": "direito"},
    {"nome": "Cocu", "linha": "M", "forca": 82, "idade": 24, "potencial": 91, "posicao": "VOL", "tambem": ["MC"], "ala": true, "pe": "esquerdo"},
    {"nome": "Jonk", "linha": "M", "forca": 86, "idade": 28, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
    {"nome": "Zenden", "linha": "M", "forca": 76, "idade": 18, "potencial": 87, "posicao": "PE", "tambem": ["SA"], "pe": "esquerdo"},

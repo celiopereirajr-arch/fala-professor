@@ -66,6 +66,7 @@
   {"clube": "Atlético-MG", "nome": "Emerson Royal", "linha": "D", "forca": 75, "idade": 19, "potencial": 82, "posicao": "LD", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Murilo Cerqueira", "linha": "D", "forca": 75, "idade": 21, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Ibañez", "linha": "D", "forca": 74, "idade": 19, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Internacional", "nome": "Nico López", "linha": "A", "forca": 79, "idade": 24, "potencial": 81, "posicao": "PD", "tambem": ["PE", "MO", "CA"], "pe": "esquerdo", "pais": "Uruguai"}
+  {"clube": "Internacional", "nome": "Nico López", "linha": "A", "forca": 79, "idade": 24, "potencial": 81, "posicao": "PD", "tambem": ["PE", "MO", "CA"], "pe": "esquerdo", "pais": "Uruguai"},
+  {"clube": "Deportivo", "nome": "Pablo Marí", "linha": "D", "forca": 77, "idade": 24, "potencial": 81, "posicao": "ZAG", "pe": "esquerdo", "antes": 2016}
  ]
 }

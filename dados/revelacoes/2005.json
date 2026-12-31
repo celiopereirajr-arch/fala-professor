@@ -17,6 +17,8 @@
   {"clube": "Sporting", "nome": "Nani", "linha": "M", "forca": 77, "idade": 18, "potencial": 89, "posicao": "PE", "tambem": ["MO", "MD", "PD"], "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Palacio", "linha": "A", "forca": 80, "idade": 23, "potencial": 87, "posicao": "SA", "tambem": ["CA", "PD", "PE"], "pe": "direito"},
   {"clube": "River Plate", "nome": "Falcao García", "linha": "A", "forca": 76, "idade": 19, "potencial": 93, "posicao": "CA", "pe": "direito", "pais": "Colômbia"},
+  {"clube": "River Plate", "nome": "Ernesto Farías", "linha": "A", "forca": 78, "idade": 25, "potencial": 80, "posicao": "CA", "pe": "direito", "antes": 2000},
+  {"clube": "River Plate", "nome": "Federico Domínguez", "linha": "D", "forca": 75, "idade": 28, "potencial": 76, "posicao": "LE", "pe": "esquerdo", "antes": 2001},
   {"clube": "Galatasaray", "nome": "Arda Turan", "linha": "M", "forca": 76, "idade": 18, "potencial": 90, "posicao": "ME", "tambem": ["MO", "MD", "MC"], "pe": "direito"},
   {"clube": "Celtic", "nome": "Nakamura", "linha": "M", "forca": 83, "idade": 27, "potencial": 84, "posicao": "MO", "tambem": ["PD", "SA"], "pe": "esquerdo", "pais": "Japão"},
   {"clube": "Fluminense", "nome": "Marcelo", "linha": "D", "forca": 74, "idade": 17, "potencial": 94, "posicao": "LE", "ala": true, "pe": "esquerdo"},
@@ -36,6 +38,8 @@
   {"clube": "Cruzeiro", "nome": "Jonathan", "linha": "D", "forca": 74, "idade": 19, "potencial": 82, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
   {"clube": "Internacional", "nome": "Rentería", "linha": "A", "forca": 76, "idade": 20, "potencial": 81, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Colômbia"},
   {"clube": "Palmeiras", "nome": "Marcinho", "linha": "M", "forca": 79, "idade": 24, "potencial": 81, "posicao": "MO", "pe": "direito"},
-  {"clube": "Corinthians", "nome": "Marcelo Mattos", "linha": "M", "forca": 78, "idade": 21, "potencial": 82, "posicao": "VOL", "pe": "direito"}
+  {"clube": "Palmeiras", "nome": "Leonardo", "linha": "D", "forca": 75, "idade": 27, "potencial": 76, "posicao": "ZAG", "pe": "direito", "antes": 2002},
+  {"clube": "Corinthians", "nome": "Marcelo Mattos", "linha": "M", "forca": 78, "idade": 21, "potencial": 82, "posicao": "VOL", "pe": "direito"},
+  {"clube": "Celta", "nome": "Javi Guerrero", "linha": "A", "forca": 75, "idade": 29, "potencial": 76, "posicao": "CA", "pe": "esquerdo", "antes": 2000}
  ]
 }

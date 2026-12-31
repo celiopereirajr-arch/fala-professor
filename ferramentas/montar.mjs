@@ -7,7 +7,7 @@ const R=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..')+'/',e
 const txt=f=>fs.readFileSync(R+f,'utf8');
 const le=f=>{const t=txt('dados/'+f);try{return JSON.parse(t)}catch(e){const p=/position (\d+)/.exec(e.message),l=p?t.slice(0,+p[1]).split('\n').length:null;console.error(`ERRO em dados/${f}${l?', perto da linha '+l:''}: falta ou sobra uma vírgula, aspa ou chaveta.\n${e.message}`);process.exit(1)}};
 const L={ZAG:'z',LE:'e',LD:'d',VOL:'v',MC:'c',MO:'o',ME:'l',MD:'r',PE:'p',PD:'q',SA:'s',CA:'a',ALE:'E',ALD:'F'},PES={direito:'D',esquerdo:'E','os dois':'A'};
-const campos=new Set(['nome','linha','forca','idade','potencial','posicao','tambem','ala','pe','pais','clube']);
+const campos=new Set(['nome','linha','forca','idade','potencial','posicao','tambem','ala','pe','pais','antes','clube']);
 
 // ---------- países, clubes e jogadores
 const paises=le('paises.json'),bandeira=new Map(paises.bandeiras.map((b,i)=>[b.nome,i])),clubes=[],J=[];
@@ -20,6 +20,7 @@ const confere=(p,o,ano)=>{
   if(p.posicao!=null&&(!L[p.posicao]||p.posicao[0]==='A'))mal(`${o}: não conheço a posição ${p.posicao}`);
   if(p.linha==='G'&&p.posicao)mal(`${o}: goleiro não leva posição`);
   if(p.tambem&&(!Array.isArray(p.tambem)||!p.posicao||p.tambem.some(s=>!L[s]||s===p.posicao)))mal(`${o}: "tambem" tem de ser uma lista de outras posições, como ["LD"]`);
+  if(p.antes!=null&&!(Number.isInteger(p.antes)&&p.antes>1995&&p.antes!==ano))mal(`${o}: "antes" é o ano em que ele entrava no jogo até a 10.5, diferente do atual`);
   if(p.pe!=null&&!PES[p.pe])mal(`${o}: pe tem de ser "direito", "esquerdo" ou "os dois". Se não souber, apague o campo`);
   if(p.pais!=null&&!bandeira.has(p.pais))mal(`${o}: o país "${p.pais}" não está em paises.json`);
   for(const k in p)if(!campos.has(k))mal(`${o}: não conheço o campo "${k}"`);
@@ -51,7 +52,7 @@ const NAC=paises.bandeiras.map(b=>`${b.codigo}|${b.nome}|${(nac[b.nome]||[]).map
 const PE=Object.entries(pes).map(([k,l])=>`${PES[k]||'-'}|${l.map(z=>z[0].nome+' '+z[0].linha+z[1]).join(',')}`);
 const jog=p=>`${p.nome} ${p.forca} ${p.idade}${p.potencial?' '+p.potencial:''}`;
 const BASE=clubes.map(c=>[c.nome,c.pais,...c.cores,c.lugares,...[...'GDMA'].map(l=>c.jogadores.filter(p=>p.linha===l).map(jog).join(','))].join('|'));
-const NOVOS=J.filter(p=>p.ano>1995).map(p=>[p.ano,p.clube,p.nome,p.linha,p.forca,p.idade,p.potencial||''].join('|'));
+const NOVOS=J.filter(p=>p.ano>1995).map(p=>[p.ano,p.clube,p.nome,p.linha,p.forca,p.idade,p.potencial||'',...(p.antes?[p.antes]:[])].join('|'));
 
 // ---------- esquemas, épocas, treinos e cartões do caderno
 const E=le('esquemas.json'),cod=(l,o)=>l.map(s=>{if(!L[s])mal(`esquemas.json: ${o} usa a posição "${s}", que não existe`);return L[s]}).join('');

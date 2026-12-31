@@ -16,7 +16,6 @@
   {"clube": "Barcelona", "nome": "André Gomes", "linha": "M", "forca": 80, "idade": 23, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Portugal"},
   {"clube": "Valencia", "nome": "Carlos Soler", "linha": "M", "forca": 75, "idade": 19, "potencial": 85, "posicao": "MC", "tambem": ["MO", "MD"], "pe": "direito"},
   {"clube": "Betis", "nome": "Antonio Sanabria", "linha": "A", "forca": 77, "idade": 20, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Paraguai"},
-  {"clube": "Deportivo", "nome": "Pablo Marí", "linha": "D", "forca": 74, "idade": 22, "potencial": 81, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Atlético de Madrid", "nome": "Theo Hernández", "linha": "D", "forca": 74, "idade": 18, "potencial": 89, "posicao": "LE", "pe": "esquerdo", "pais": "França"},
   {"clube": "Manchester United", "nome": "Eric Bailly", "linha": "D", "forca": 81, "idade": 22, "potencial": 84, "posicao": "ZAG", "pe": "direito", "pais": "Costa do Marfim"},
   {"clube": "Manchester United", "nome": "Axel Tuanzebe", "linha": "D", "forca": 73, "idade": 18, "potencial": 79, "posicao": "LD", "tambem": ["ZAG", "VOL"], "pe": "direito", "pais": "RD Congo"},

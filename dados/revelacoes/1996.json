@@ -17,6 +17,7 @@
   {"clube": "West Ham", "nome": "Lomas", "linha": "M", "forca": 74, "idade": 22, "potencial": 79, "posicao": "VOL", "pe": "direito", "pais": "Irlanda do Norte"},
   {"clube": "Middlesbrough", "nome": "Schwarzer", "linha": "G", "forca": 82, "idade": 23, "potencial": 84, "pe": "direito", "pais": "Austrália"},
   {"clube": "Porto", "nome": "Zahovič", "linha": "M", "forca": 82, "idade": 25, "potencial": 82, "posicao": "MO", "tambem": ["MC"], "pe": "esquerdo", "pais": "Eslovênia"},
+  {"clube": "Porto", "nome": "Sérgio Conceição", "linha": "A", "forca": 81, "idade": 22, "potencial": 86, "posicao": "PD", "pe": "direito"},
   {"clube": "Leverkusen", "nome": "Robert Kovač", "linha": "D", "forca": 83, "idade": 22, "potencial": 84, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "direito", "pais": "Croácia"},
   {"clube": "São Paulo", "nome": "França", "linha": "A", "forca": 78, "idade": 20, "potencial": 81, "posicao": "CA", "pe": "direito"},
   {"clube": "São Paulo", "nome": "Capone", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LD", "pe": "direito"},
@@ -37,6 +38,7 @@
   {"clube": "Arsenal", "nome": "Anelka", "linha": "A", "forca": 77, "idade": 17, "potencial": 91, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito", "pais": "França"},
   {"clube": "PSG", "nome": "Leonardo Araújo", "linha": "M", "forca": 87, "idade": 26, "potencial": 89, "posicao": "ME", "tambem": ["LE", "MO"], "pe": "esquerdo", "pais": "Brasil"},
   {"clube": "Bordeaux", "nome": "Laslandes", "linha": "A", "forca": 81, "idade": 24, "potencial": 84, "posicao": "CA", "pe": "direito"},
+  {"clube": "Bordeaux", "nome": "Ibrahim Ba", "linha": "M", "forca": 81, "idade": 23, "potencial": 85, "posicao": "MD", "pe": "direito"},
   {"clube": "Rangers", "nome": "Albertz", "linha": "M", "forca": 82, "idade": 25, "potencial": 84, "posicao": "ME", "pe": "esquerdo", "pais": "Alemanha"},
   {"clube": "Rangers", "nome": "Joachim Björklund", "linha": "D", "forca": 80, "idade": 25, "potencial": 82, "posicao": "ZAG", "pe": "direito", "pais": "Suécia"},
   {"clube": "Sampdoria", "nome": "Ferron", "linha": "G", "forca": 80, "idade": 31, "potencial": 80, "pe": "direito"},
@@ -50,6 +52,9 @@
   {"clube": "Borussia Dortmund", "nome": "Lambert", "linha": "M", "forca": 81, "idade": 27, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Escócia"},
   {"clube": "Sevilla", "nome": "Velasco", "linha": "D", "forca": 71, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2000},
   {"clube": "Flamengo", "nome": "Bruno Quadros", "linha": "D", "forca": 70, "idade": 19, "potencial": 76, "posicao": "ZAG", "pe": "direito", "antes": 2001},
-  {"clube": "Newcastle", "nome": "Robert", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "França", "antes": 1999}
+  {"clube": "Newcastle", "nome": "Robert", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "França", "antes": 1999},
+  {"clube": "Valencia", "nome": "Javier Farinós", "linha": "M", "forca": 75, "idade": 18, "potencial": 85, "posicao": "VOL", "pe": "direito"},
+  {"clube": "Liverpool", "nome": "David Thompson", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "MC", "pe": "direito"},
+  {"clube": "PSV", "nome": "Marc Degryse", "linha": "A", "forca": 79, "idade": 31, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Bélgica"}
  ]
 }

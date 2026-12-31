@@ -9,7 +9,7 @@ const hope=p=>p.a<=21&&p.pt-p.s>=7;
 // Virada do ano: jovens se aproximam do potencial, veteranos caem, alguns param e chegam revelações
 function years(){const bye=[],hi=[];S.p.forEach(p=>{p.a++;const gap=p.pt-p.s,d=p.a<=23?Math.round(Math.max(0,gap)*(.12+R()*.2))+ri(-1,1):p.a<=27?Math.round(Math.max(0,gap)*(.1+R()*.2))+ri(-1,1):p.a<=31?ri(-1,1):p.a<=33?ri(-1,0):p.a<=35?ri(-2,0):ri(-4,-1),k=p.o==='G'?Math.max(d,p.a<37?ri(-1,1):-3):d;p.s=clamp(p.s+k,55,98);p.pt=Math.max(p.pt,p.s);if(p.a>30)p.pt=p.s});
  S.p.filter(p=>p.a-(p.o==='G'?3:0)>=35).sort((a,b)=>b.a-a.a).forEach(p=>{if(R()<(p.a-(p.o==='G'?3:0)-34)*.2&&(canSell(p)||p.c!==S.me&&(S.y>UANO||p.a>=38))){bye.push(p);saiu(p,'a');S.p.splice(S.p.indexOf(p),1)}});
- NOVOS.forEach(l=>{const[y,c,n,o,f,a,pt,an]=l.split('|');if(+y!==S.y||an&&an<=(S.jv||0))return;const t=S.t.find(t=>t.n===c);if(t&&!S.p.some(p=>p.n===n&&Math.abs(p.a-a)<3&&(p.o==='G')===(o==='G'))){const p=mk1(n,o,+f,+a,+pt,t.id);S.p.push(p);hi.push(p)}});
+ NOVOS.forEach(l=>{const[y,c,n,o,f,a,pt,an]=l.split('|');if(+y!==S.y||an==='x'||an&&an<=(S.jv||0))return;const t=S.t.find(t=>t.n===c);if(t&&!S.p.some(p=>p.n===n&&Math.abs(p.a-a)<3&&(p.o==='G')===(o==='G'))){const p=mk1(n,o,+f,+a,+pt,t.id);S.p.push(p);hi.push(p)}});
  // Clube cheio dispensa os mais fracos dos mais velhos; o elenco do treinador nunca é mexido
  S.t.forEach(t=>{if(t.id===S.me)return;let l=squad(t.id);while(l.length>(S.y>UANO-4?27:23)){const c=l.filter(p=>p.a>=24&&canSell(p)).sort((a,b)=>(a.s-(a.a-28)*.6)-(b.s-(b.a-28)*.6))[0];if(!c)break;saiu(c,'f');S.p.splice(S.p.indexOf(c),1);l=squad(t.id)}});
  reparte(S.y>UANO?14:17);if(S.y>UANO&&S.p.length<MINJ)S.ult=1

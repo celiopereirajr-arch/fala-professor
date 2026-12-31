@@ -45,6 +45,7 @@
   {"clube": "Sporting", "nome": "Acosta", "linha": "A", "forca": 82, "idade": 32, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Argentina"},
   {"clube": "Flamengo", "nome": "Alessandro Mori", "linha": "D", "forca": 74, "idade": 20, "potencial": 79, "posicao": "LD", "tambem": ["MD"], "pe": "direito"},
   {"clube": "Leverkusen", "nome": "Schneider", "linha": "M", "forca": 85, "idade": 25, "potencial": 86, "posicao": "MD", "tambem": ["MO", "ME"], "pe": "direito", "antes": 1998},
+  {"clube": "Leverkusen", "nome": "Vratislav Greško", "linha": "D", "forca": 80, "idade": 22, "potencial": 85, "posicao": "LE", "pe": "esquerdo", "pais": "Eslováquia"},
   {"clube": "Galatasaray", "nome": "Márcio Mixirica", "linha": "A", "forca": 75, "idade": 24, "potencial": 76, "posicao": "SA", "pe": "direito", "pais": "Brasil"},
   {"clube": "São Paulo", "nome": "Wilson", "linha": "D", "forca": 74, "idade": 24, "potencial": 75, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Parma", "nome": "Di Vaio", "linha": "A", "forca": 80, "idade": 23, "potencial": 83, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "antes": 2000},
@@ -52,6 +53,12 @@
   {"clube": "Bayern", "nome": "Santa Cruz", "linha": "A", "forca": 71, "idade": 18, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "Paraguai", "antes": 2001},
   {"clube": "Celta", "nome": "Sergio Fernández", "linha": "D", "forca": 74, "idade": 22, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2001},
   {"clube": "Betis", "nome": "Rivas", "linha": "D", "forca": 70, "idade": 20, "potencial": 76, "posicao": "ZAG", "tambem": ["VOL"], "pe": "esquerdo", "antes": 2003},
-  {"clube": "Celtic", "nome": "Petrov", "linha": "M", "forca": 75, "idade": 20, "potencial": 82, "posicao": "PE", "pe": "direito", "pais": "Bulgária", "antes": 2003}
+  {"clube": "Celtic", "nome": "Petrov", "linha": "M", "forca": 75, "idade": 20, "potencial": 82, "posicao": "PE", "pe": "direito", "pais": "Bulgária", "antes": 2003},
+  {"clube": "Marseille", "nome": "Stéphane Dalmat", "linha": "M", "forca": 77, "idade": 20, "potencial": 84, "posicao": "MC", "pe": "direito"},
+  {"clube": "Zaragoza", "nome": "Juanele", "linha": "A", "forca": 80, "idade": 28, "potencial": 81, "posicao": "SA", "pe": "direito"},
+  {"clube": "Inter", "nome": "Grigoris Georgatos", "linha": "D", "forca": 81, "idade": 27, "potencial": 82, "posicao": "LE", "pe": "esquerdo", "pais": "Grécia"},
+  {"clube": "Sampdoria", "nome": "Davide Dionigi", "linha": "A", "forca": 78, "idade": 25, "potencial": 80, "posicao": "CA", "pe": "direito"},
+  {"clube": "Middlesbrough", "nome": "Carlos Marinelli", "linha": "M", "forca": 68, "idade": 17, "potencial": 79, "posicao": "MO", "pe": "esquerdo", "pais": "Argentina"},
+  {"clube": "PSG", "nome": "Laurent Robert", "linha": "A", "forca": 83, "idade": 24, "potencial": 84, "posicao": "PE", "pe": "os dois"}
  ]
 }

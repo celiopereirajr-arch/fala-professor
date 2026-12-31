@@ -38,12 +38,14 @@
   {"clube": "Arsenal", "nome": "Lauren", "linha": "D", "forca": 82, "idade": 24, "potencial": 83, "posicao": "LD", "ala": true, "pe": "direito", "pais": "Camarões"},
   {"clube": "Arsenal", "nome": "Kolo Touré", "linha": "D", "forca": 79, "idade": 20, "potencial": 88, "posicao": "ZAG", "pe": "direito", "pais": "Costa do Marfim"},
   {"clube": "Arsenal", "nome": "Campbell", "linha": "D", "forca": 89, "idade": 26, "potencial": 89, "posicao": "ZAG", "tambem": ["LE", "LD", "VOL"], "pe": "direito"},
+  {"clube": "Arsenal", "nome": "Jermaine Pennant", "linha": "A", "forca": 74, "idade": 18, "potencial": 84, "posicao": "PD", "pe": "direito"},
   {"clube": "Porto", "nome": "Ricardo Carvalho", "linha": "D", "forca": 79, "idade": 23, "potencial": 88, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Liverpool", "nome": "Kirkland", "linha": "G", "forca": 72, "idade": 20, "potencial": 81, "pe": "direito"},
   {"clube": "Liverpool", "nome": "Riise", "linha": "D", "forca": 77, "idade": 20, "potencial": 86, "posicao": "LE", "pe": "esquerdo", "pais": "Noruega"},
   {"clube": "Newcastle", "nome": "Bernard", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "LD", "pe": "direito", "pais": "França", "antes": 2000},
   {"clube": "Newcastle", "nome": "Bellamy", "linha": "A", "forca": 78, "idade": 22, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "País de Gales", "antes": 2003},
   {"clube": "West Ham", "nome": "Bywater", "linha": "G", "forca": 72, "idade": 20, "potencial": 76, "pe": "direito"},
+  {"clube": "West Ham", "nome": "Jermain Defoe", "linha": "A", "forca": 77, "idade": 19, "potencial": 85, "posicao": "CA", "pe": "direito"},
   {"clube": "Middlesbrough", "nome": "Southgate", "linha": "D", "forca": 85, "idade": 30, "potencial": 86, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito", "antes": 1996},
   {"clube": "Middlesbrough", "nome": "Németh", "linha": "A", "forca": 79, "idade": 24, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Eslováquia", "antes": 1997},
   {"clube": "Middlesbrough", "nome": "Queudrue", "linha": "D", "forca": 75, "idade": 22, "potencial": 79, "posicao": "LE", "pe": "esquerdo", "pais": "França", "antes": 2003},
@@ -63,9 +65,9 @@
   {"clube": "Kaiserslautern", "nome": "Hertzsch", "linha": "D", "forca": 74, "idade": 24, "potencial": 75, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Real Madrid", "nome": "Raúl Bravo", "linha": "D", "forca": 72, "idade": 20, "potencial": 79, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo"},
   {"clube": "Real Madrid", "nome": "Portillo", "linha": "A", "forca": 70, "idade": 19, "potencial": 81, "posicao": "CA", "pe": "esquerdo", "antes": 2002},
-  {"clube": "Atlético de Madrid", "nome": "Aragoneses", "linha": "G", "forca": 72, "idade": 24, "potencial": 73, "pe": "direito"},
+  {"clube": "Atlético de Madrid", "nome": "Aragoneses", "linha": "G", "forca": 72, "idade": 24, "potencial": 73, "pe": "direito", "fora": true},
   {"clube": "Atlético de Madrid", "nome": "Fernando Torres", "linha": "A", "forca": 75, "idade": 17, "potencial": 94, "posicao": "CA", "pe": "direito"},
-  {"clube": "Atlético de Madrid", "nome": "Paunović", "linha": "A", "forca": 75, "idade": 24, "potencial": 76, "posicao": "CA", "pe": "direito", "pais": "Sérvia"},
+  {"clube": "Atlético de Madrid", "nome": "Paunović", "linha": "A", "forca": 75, "idade": 24, "potencial": 76, "posicao": "CA", "pe": "direito", "pais": "Sérvia", "fora": true},
   {"clube": "Atlético de Madrid", "nome": "García Calvo", "linha": "D", "forca": 76, "idade": 26, "potencial": 77, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "direito", "antes": 1999},
   {"clube": "Valencia", "nome": "Curro Torres", "linha": "D", "forca": 79, "idade": 24, "potencial": 80, "posicao": "LD", "pe": "direito"},
   {"clube": "Valencia", "nome": "Rufete", "linha": "M", "forca": 82, "idade": 24, "potencial": 83, "posicao": "PD", "pe": "direito"},
@@ -115,6 +117,9 @@
   {"clube": "River Plate", "nome": "Cavenaghi", "linha": "A", "forca": 77, "idade": 18, "potencial": 86, "posicao": "CA", "pe": "direito"},
   {"clube": "River Plate", "nome": "Demichelis", "linha": "D", "forca": 76, "idade": 20, "potencial": 86, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Barcelona", "nome": "Motta", "linha": "M", "forca": 74, "idade": 18, "potencial": 86, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo", "pais": "Itália", "antes": 2003},
-  {"clube": "PSV", "nome": "Vennegoor of Hesselink", "linha": "A", "forca": 78, "idade": 22, "potencial": 82, "posicao": "CA", "pe": "direito", "antes": 2003}
+  {"clube": "PSV", "nome": "Vennegoor of Hesselink", "linha": "A", "forca": 78, "idade": 22, "potencial": 82, "posicao": "CA", "pe": "direito", "antes": 2003},
+  {"clube": "Milan", "nome": "Massimo Donati", "linha": "M", "forca": 78, "idade": 20, "potencial": 85, "posicao": "VOL", "pe": "direito"},
+  {"clube": "Milan", "nome": "Javi Moreno", "linha": "A", "forca": 83, "idade": 27, "potencial": 84, "posicao": "CA", "pe": "esquerdo", "pais": "Espanha"},
+  {"clube": "Zaragoza", "nome": "Luciano Galletti", "linha": "A", "forca": 77, "idade": 21, "potencial": 83, "posicao": "PD", "pe": "direito", "pais": "Argentina"}
  ]
 }

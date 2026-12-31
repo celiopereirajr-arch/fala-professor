@@ -85,6 +85,18 @@
   {"codigo": "us", "nome": "Estados Unidos"},
   {"codigo": "uy", "nome": "Uruguai"},
   {"codigo": "wls", "nome": "País de Gales"},
-  {"codigo": "za", "nome": "África do Sul"}
+  {"codigo": "za", "nome": "África do Sul"},
+  {"codigo": "al", "nome": "Albânia"},
+  {"codigo": "am", "nome": "Armênia"},
+  {"codigo": "bj", "nome": "Benin"},
+  {"codigo": "cf", "nome": "República Centro-Africana"},
+  {"codigo": "cr", "nome": "Costa Rica"},
+  {"codigo": "cw", "nome": "Curaçao"},
+  {"codigo": "gm", "nome": "Gâmbia"},
+  {"codigo": "gq", "nome": "Guiné Equatorial"},
+  {"codigo": "hn", "nome": "Honduras"},
+  {"codigo": "uz", "nome": "Uzbequistão"},
+  {"codigo": "ve", "nome": "Venezuela"},
+  {"codigo": "xk", "nome": "Kosovo"}
  ]
 }

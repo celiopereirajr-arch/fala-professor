@@ -7,7 +7,7 @@ const R=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..')+'/',e
 const txt=f=>fs.readFileSync(R+f,'utf8');
 const le=f=>{const t=txt('dados/'+f);try{return JSON.parse(t)}catch(e){const p=/position (\d+)/.exec(e.message),l=p?t.slice(0,+p[1]).split('\n').length:null;console.error(`ERRO em dados/${f}${l?', perto da linha '+l:''}: falta ou sobra uma vírgula, aspa ou chaveta.\n${e.message}`);process.exit(1)}};
 const L={ZAG:'z',LE:'e',LD:'d',VOL:'v',MC:'c',MO:'o',ME:'l',MD:'r',PE:'p',PD:'q',SA:'s',CA:'a',ALE:'E',ALD:'F'},PES={direito:'D',esquerdo:'E','os dois':'A'};
-const campos=new Set(['nome','linha','forca','idade','potencial','posicao','tambem','ala','pe','pais','antes','clube']);
+const campos=new Set(['nome','linha','forca','idade','potencial','posicao','tambem','ala','pe','pais','antes','fora','clube']);
 
 // ---------- países, clubes e jogadores
 const paises=le('paises.json'),bandeira=new Map(paises.bandeiras.map((b,i)=>[b.nome,i])),clubes=[],J=[];
@@ -52,7 +52,7 @@ const NAC=paises.bandeiras.map(b=>`${b.codigo}|${b.nome}|${(nac[b.nome]||[]).map
 const PE=Object.entries(pes).map(([k,l])=>`${PES[k]||'-'}|${l.map(z=>z[0].nome+' '+z[0].linha+z[1]).join(',')}`);
 const jog=p=>`${p.nome} ${p.forca} ${p.idade}${p.potencial?' '+p.potencial:''}`;
 const BASE=clubes.map(c=>[c.nome,c.pais,...c.cores,c.lugares,...[...'GDMA'].map(l=>c.jogadores.filter(p=>p.linha===l).map(jog).join(','))].join('|'));
-const NOVOS=J.filter(p=>p.ano>1995).map(p=>[p.ano,p.clube,p.nome,p.linha,p.forca,p.idade,p.potencial||'',...(p.antes?[p.antes]:[])].join('|'));
+const NOVOS=J.filter(p=>p.ano>1995).map(p=>[p.ano,p.clube,p.nome,p.linha,p.forca,p.idade,p.potencial||'',...(p.fora?['x']:p.antes?[p.antes]:[])].join('|'));
 
 // ---------- esquemas, épocas, treinos e cartões do caderno
 const E=le('esquemas.json'),cod=(l,o)=>l.map(s=>{if(!L[s])mal(`esquemas.json: ${o} usa a posição "${s}", que não existe`);return L[s]}).join('');
@@ -88,4 +88,4 @@ fs.writeFileSync(O+nome,dados);for(const f of fs.readdirSync(R+'arte/site'))fs.c
 const h=crypto.createHash('sha1').update(html+dados).digest('hex').slice(0,10);fs.writeFileSync(O+'versao.json',j({v:versao,h})); // h muda com qualquer correção, mesmo sem mudar a versão
 fs.writeFileSync(O+'manifest.webmanifest',j({name:'Fala, Professor! 95',short_name:'Fala, Professor!',lang:'pt-BR',start_url:'/',display:'standalone',background_color:'#f6efdc',theme_color:'#0b6b3a',icons:[192,512].map(n=>({src:`icone-${n}.png`,sizes:`${n}x${n}`,type:'image/png',purpose:'any'}))}));
 fs.writeFileSync(O+'index.html',html.replace('src="dados.js"',`src="${nome}"`).replace('<style>',`<meta name="montagem" content="${h}"><meta name="description" content="${desc}"><meta name="theme-color" content="#0b6b3a"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><meta property="og:type" content="website"><meta property="og:title" content="Fala, Professor! 95"><meta property="og:description" content="${desc}"><meta property="og:url" content="${SITE}"><meta property="og:image" content="${SITE}partilha.jpg"><meta name="twitter:card" content="summary_large_image">\n<style>`));
-console.log(`Fala, Professor! ${versao}: ${clubes.length} clubes, ${J.filter(p=>p.ano===1995).length} jogadores em 1995 e ${NOVOS.length} revelações de ${anos[0]} a ${anos.at(-1)}. ${J.filter(p=>p.pe).length} com pé conhecido.`);
+console.log(`Fala, Professor! ${versao}: ${clubes.length} clubes, ${J.filter(p=>p.ano===1995).length} jogadores em 1995 e ${NOVOS.filter(l=>!l.endsWith('|x')).length} revelações de ${anos[0]} a ${anos.at(-1)}. ${J.filter(p=>p.pe).length} com pé conhecido.`);

@@ -108,7 +108,6 @@
   {"clube": "Napoli", "nome": "Amauri", "linha": "A", "forca": 73, "idade": 20, "potencial": 84, "posicao": "CA", "pe": "direito"},
   {"clube": "Napoli", "nome": "Fontana", "linha": "G", "forca": 84, "idade": 33, "potencial": 85, "pe": "direito", "antes": 1996},
   {"clube": "Napoli", "nome": "Marek Jankulovski", "linha": "D", "forca": 83, "idade": 23, "potencial": 87, "posicao": "LE", "pe": "esquerdo", "pais": "República Tcheca"},
-  {"clube": "Napoli", "nome": "Mauricio Pineda", "linha": "M", "forca": 79, "idade": 25, "potencial": 81, "posicao": "ME", "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Celta", "nome": "Catanha", "linha": "A", "forca": 82, "idade": 28, "potencial": 82, "posicao": "CA", "pe": "direito"},
   {"clube": "Celta", "nome": "Pablo Cavallero", "linha": "G", "forca": 82, "idade": 26, "potencial": 83, "pe": "direito", "pais": "Argentina"},
   {"clube": "River Plate", "nome": "D'Alessandro", "linha": "M", "forca": 77, "idade": 19, "potencial": 87, "posicao": "MO", "pe": "esquerdo"},
@@ -143,6 +142,7 @@
   {"clube": "Porto", "nome": "Jorge Andrade", "linha": "D", "forca": 80, "idade": 22, "potencial": 85, "posicao": "ZAG", "pe": "direito", "antes": 2002},
   {"clube": "Porto", "nome": "Carlos Paredes", "linha": "M", "forca": 82, "idade": 24, "potencial": 83, "posicao": "VOL", "pe": "direito", "pais": "Paraguai"},
   {"clube": "Porto", "nome": "Pena", "linha": "A", "forca": 78, "idade": 26, "potencial": 79, "posicao": "CA", "pe": "direito", "pais": "Brasil"},
+  {"clube": "Porto", "nome": "Miran Pavlin", "linha": "M", "forca": 80, "idade": 29, "potencial": 81, "posicao": "MC", "pe": "esquerdo", "pais": "Eslovênia"},
   {"clube": "PSG", "nome": "Sylvain Distin", "linha": "D", "forca": 78, "idade": 23, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "PSG", "nome": "Lionel Letizi", "linha": "G", "forca": 79, "idade": 27, "potencial": 80, "pe": "direito"},
   {"clube": "PSG", "nome": "Bernard Mendy", "linha": "D", "forca": 73, "idade": 19, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
@@ -158,6 +158,7 @@
   {"clube": "Feyenoord", "nome": "Johan Elmander", "linha": "A", "forca": 74, "idade": 19, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Suécia"},
   {"clube": "Feyenoord", "nome": "Emerton", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "MD", "tambem": ["LD"], "ala": true, "pe": "direito", "antes": 2003, "pais": "Austrália"},
   {"clube": "Feyenoord", "nome": "Arco Jochemsen", "linha": "D", "forca": 78, "idade": 29, "potencial": 79, "posicao": "LD", "pe": "direito"},
+  {"clube": "Feyenoord", "nome": "Euzebiusz Smolarek", "linha": "A", "forca": 74, "idade": 19, "potencial": 82, "posicao": "PD", "pe": "direito", "pais": "Polônia"},
   {"clube": "Manchester United", "nome": "Chadwick", "linha": "M", "forca": 68, "idade": 19, "potencial": 75, "posicao": "MD", "tambem": ["SA"], "pe": "direito", "antes": 2004},
   {"clube": "Parma", "nome": "Appiah", "linha": "M", "forca": 77, "idade": 19, "potencial": 85, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "antes": 2001, "pais": "Gana"},
   {"clube": "Parma", "nome": "Emiliano Bonazzoli", "linha": "A", "forca": 74, "idade": 21, "potencial": 80, "posicao": "CA", "pe": "direito"},
@@ -168,6 +169,7 @@
   {"clube": "Lazio", "nome": "Lucas Castromán", "linha": "M", "forca": 74, "idade": 20, "potencial": 81, "posicao": "MD", "pe": "direito", "pais": "Argentina"},
   {"clube": "Atlético de Madrid", "nome": "Juan Gómez", "linha": "M", "forca": 78, "idade": 29, "potencial": 79, "posicao": "VOL", "pe": "direito", "pais": "Argentina"},
   {"clube": "Grêmio", "nome": "Eduardo Costa", "linha": "M", "forca": 71, "idade": 18, "potencial": 81, "posicao": "VOL", "pe": "direito"},
-  {"clube": "Botafogo", "nome": "Misso", "linha": "D", "forca": 78, "idade": 27, "potencial": 79, "posicao": "LE", "pe": "direito"}
+  {"clube": "Botafogo", "nome": "Misso", "linha": "D", "forca": 78, "idade": 27, "potencial": 79, "posicao": "LE", "pe": "direito"},
+  {"clube": "Leverkusen", "nome": "Jurica Vranješ", "linha": "M", "forca": 75, "idade": 20, "potencial": 82, "posicao": "VOL", "pe": "direito", "pais": "Croácia"}
  ]
 }

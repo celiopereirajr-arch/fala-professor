@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **9.5** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **9.6** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -21,6 +21,8 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Mercado simples: jogador não recusa proposta.
 - Lesões raras e calmas. O botão de líbero fica.
 - Diretoria: pode cobrar, mas não demite time vivo na tabela. Só demite por resultado depois de 8 rodadas e 8 jogos no clube. Aviso grande quando o cargo está em risco.
+- Má fase não dá prêmio: treinador comum, em crise ou demitido, não é chamado por clube maior. Só um treinador de nome (cinco temporadas, título da 1ª, da 2ª ou Taça, valor alto e entre os dez do ranking) pode ser, às vezes e no máximo uma vez por temporada, como o Luxemburgo. Teste: `ferramentas/testes/crise.py`.
+- Meta da diretoria duas posições mais folgada na primeira temporada depois de subir com o clube.
 - Botões de ficar e assumir usam as cores do clube. Troca de clube pede confirmação.
 - Gestor financeiro: um botão, com o conselho num balão de fala.
 - Treinadores: cada time começa com o real de 1995 e há sempre um de fora, que assume quando o jogador é demitido ou recusa um convite. Saem no ano em que pararam ou morreram; ex-jogadores entram quando começaram de verdade.
@@ -34,12 +36,6 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 ## O que falta
 
 - **Línguas:** por último, e só depois que o Celito aprovar o texto em português.
-
-**Ideias propostas, à espera de resposta do Celito** (não fazer sem o ok):
-- Marquinhos (São Paulo) chegar só em 2004.
-- Meta da diretoria duas posições mais folgada na primeira temporada depois de subir.
-- Com o cargo em risco, convites só de clubes da mesma divisão ou de baixo.
-- Achar o lateral que o Flamengo tinha de verdade em 1995.
 
 ## Cuidados com fontes
 

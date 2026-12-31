@@ -5,7 +5,6 @@
   {"clube": "Palmeiras", "nome": "Leonardo", "linha": "D", "forca": 75, "idade": 24, "potencial": 76, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Élson", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "VOL", "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Muñoz", "linha": "A", "forca": 77, "idade": 24, "potencial": 78, "posicao": "CA", "pe": "direito", "pais": "Colômbia"},
-  {"clube": "São Paulo", "nome": "Marquinhos", "linha": "M", "forca": 72, "idade": 20, "potencial": 81, "posicao": "MO", "pe": "direito"},
   {"clube": "São Paulo", "nome": "Vélber", "linha": "M", "forca": 74, "idade": 24, "potencial": 75, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "Rondón", "linha": "A", "forca": 74, "idade": 24, "potencial": 75},
   {"clube": "Santos", "nome": "Ávalos", "linha": "D", "forca": 76, "idade": 24, "potencial": 77, "posicao": "ZAG", "pe": "direito"},

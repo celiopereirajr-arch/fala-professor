@@ -5,7 +5,9 @@ function ctx(){if(!S.v90){S.v90=1;corrige95()}if(!S.v82){S.v82=1;if(S.y===1995)c
  if(!S.v11){S.v11=1;novaTaca(S.r+(G&&!G.fim?1:0))}
  if(G&&!G.fim)G.ms.forEach(m=>[m.h,m.a].forEach(s=>{if(s.im||s.c!==S.me)return;s.im=[];s.xi.filter(id=>id!=null&&!S.xi.includes(id)).forEach(id=>{const j=s.xi.indexOf(id),p=get(id);if(p.o!==s.sl[j]){const z=place(s.xi,s.sl,s.im,j,p,s.f);s.xi=z.xi;s.sl=z.sl;s.im=z.im}});rt(m)}))}
 const rank=c=>S.t.filter(t=>t.d0===S.t[c].d0).sort((a,b)=>power(b.id)-power(a.id)).findIndex(t=>t.id===c)+1;
-const goal=()=>clamp(rank(S.me)-S.board.a,1,9),posOf=c=>table(S.t[c].d0).indexOf(S.t[c])+1;
+// Na primeira temporada depois de subir com o clube, a meta fica duas posições mais folgada, sem chegar à zona de queda
+const subiu=()=>{const h=S.hist?.[0];return!!h&&h.y===S.y-1&&h.t===me().n&&h.d-1>me().d0};
+const goal=()=>{const g=clamp(rank(S.me)-S.board.a,1,9);return subiu()?Math.max(g,Math.min(8,g+2)):g},posOf=c=>table(S.t[c].d0).indexOf(S.t[c])+1;
 const mood=v=>v>=72?'encantada':v>=54?'tranquila':v>=40?'atenta':v>=27?'impaciente':'por um fio';
 // O clube precisa de um motivo: ficou sem treinador ou está rendendo bem menos do que devia
 const under=t=>posOf(t.id)>=5&&posOf(t.id)-rank(t.id)>=2,motive=t=>S.vac.includes(t.id)||S.r>4&&under(t);
@@ -18,9 +20,13 @@ function sense(t){const up=me().d0-t.d0,w=well();
  if(up>0)return w;
  if(up===0)return w&&(S.r<3||posOf(S.me)<=5)&&power(t.id)>=power(S.me)+2.5&&rank(t.id)<=rank(S.me)-4&&(S.r<3||posOf(t.id)<=posOf(S.me)+4);
  return false} // empregado, ninguém de divisão abaixo chama você: isso só acontece depois de uma demissão
-function suitors(n,low,bonus=0){const want=power(S.me)+(S.rep-42)/11+(low?-2.5:.8),l=S.t.filter(t=>t.id!==S.me&&!S.off.some(o=>o.id===t.id)&&(low?(motive(t)||S.r<5||posOf(t.id)>=6)&&t.d0>=me().d0&&inReach(t,3):motive(t)&&sense(t)&&inReach(t,bonus+4+R()*10+(S.r>4&&posOf(t.id)>=8?6:0)))).map(t=>{const w=want+(R()-.5)*5,bad=S.r>4?Math.max(0,posOf(t.id)-rank(t.id)):0;return[t,Math.exp(-(((power(t.id)-w)/2.4)**2))*(S.vac.includes(t.id)?5:1)*(1+bad*.25)*(Math.abs(t.d0-me().d0)>2?.15:1)*(low&&t.d0<me().d0?.2:1)+1e-9]}).filter(x=>low||x[1]>.002),o=[];
+function suitors(n,low,bonus=0){const want=power(S.me)+(S.rep-42)/11+(low?-2.5:.8),l=S.t.filter(t=>t.id!==S.me&&!S.off.some(o=>o.id===t.id)&&(low?(motive(t)||S.r<5||posOf(t.id)>=6)&&t.d0>=me().d0&&power(t.id)<=power(S.me)+1&&inReach(t,3):motive(t)&&sense(t)&&inReach(t,bonus+4+R()*10+(S.r>4&&posOf(t.id)>=8?6:0)))).map(t=>{const w=want+(R()-.5)*5,bad=S.r>4?Math.max(0,posOf(t.id)-rank(t.id)):0;return[t,Math.exp(-(((power(t.id)-w)/2.4)**2))*(S.vac.includes(t.id)?5:1)*(1+bad*.25)*(Math.abs(t.d0-me().d0)>2?.15:1)*(low&&t.d0<me().d0?.2:1)+1e-9]}).filter(x=>low||x[1]>.002),o=[];
  if(low&&!l.length)S.t.filter(t=>t.id!==S.me).sort((a,b)=>power(a.id)-power(b.id)).slice(0,6).forEach(t=>l.push([t,1]));
  while(o.length<n&&l.length){let z=R()*l.reduce((a,b)=>a+b[1],0),i=l.findIndex(b=>(z-=b[1])<=0);if(i<0)i=l.length-1;o.push(l.splice(i,1)[0][0])}return o}
+// Treinador de nome: anos de estrada, um título de peso, valor de mercado alto e lugar entre os dez do ranking
+const renome=()=>{const o=meuTr();return S.rep>=62&&S.hist?.length>=5&&o.d[0]+o.d[1]+o.t>0&&S.cd.filter(c=>!c.f&&ptsT(c)>ptsT(o)).length<10};
+// Em má fase, só ele ainda interessa a um clube maior, no máximo uma vez por temporada
+function resgate(){if(S.rn===S.y||!renome())return[];const l=S.t.filter(t=>t.id!==S.me&&!S.off.some(o=>o.id===t.id)&&motive(t)&&t.d0<=me().d0&&t.d0>=me().d0-1&&power(t.id)>power(S.me)&&S.rep>=fameFor(t.id));if(!l.length)return[];S.rn=S.y;return[pick(l)]}
 function offerOf(t,left){const p=posOf(t.id),x=S.r>4?rank(t.id):p,b=Math.round((.75+R()*.8)*100)/100;return{id:t.id,left,b,why:S.vac.includes(t.id)?((S.vr||{})[t.id]||'demitiu o treinador')+' e procura substituto':S.r>4&&p>=9?`luta para não cair e procura alguém para o lugar de ${nomeTr(t.id)}`:S.r>4&&under(t)?`está abaixo do esperado e procura alguém para o lugar de ${nomeTr(t.id)}`:'quer começar um novo ciclo'}}
 const offTxt=o=>{const t=S.t[o.id];return`${t.d0+1}ª divisão, ${posOf(o.id)}º lugar${vis()?`, elenco de força ${power(o.id).toFixed(0)}${S.sack?'':` (o seu: ${power(S.me).toFixed(0)})`}`:''}. O clube ${o.why}. Verba: ${money(((6-t.d0)*4e6+3e6)*o.b)}.`};
 // Time vivo na tabela: na meta, ou a até 4 pontos dela ou do 2º lugar. Assim a diretoria cobra, mas não demite por resultado
@@ -34,11 +40,12 @@ function boardroom(res,home,opp,pos){const e=1/(1+Math.pow(10,-(power(S.me)-powe
  // propostas em aberto podem cair antes do prazo
  const foi=[];S.off=S.off.filter(o=>{o.left--;if(o.left>0&&R()>(res<0?.22:.05)){if(o.left<2)(S.avp??=[]).push(o.id);return true}S.log.unshift(`${S.t[o.id].n} desistiu de esperar por você`);foi.push(o.id);return false});foi.forEach(trocaTr);
  const form=S.res.reduce((a,b)=>a+b,0)/6,p=well()?clamp(.12+Math.max(0,form)*.25+Math.max(0,g-pos)*.03+(S.rep-30)*.0014,.05,.5):.06;
- if(S.r>2&&S.r<18&&S.off.length<3&&R()<p){const n=R()<.13?2:1;suitors(n,false).forEach(t=>{S.off.push(offerOf(t,ri(1,4)));S.log.unshift(`${t.n} quer contratar você`);(S.avp??=[]).push(t.id)})}
+ const crise=emRisco()||S.r>4&&!well();
+ if(S.r>2&&S.r<18&&S.off.length<3&&R()<(crise?.05:p)){const n=R()<.13?2:1;(crise?resgate():suitors(n,false)).forEach(t=>{S.off.push(offerOf(t,ri(1,4)));S.log.unshift(`${t.n} quer contratar você`);(S.avp??=[]).push(t.id)})}
  // demissão: cobrança (1), cargo em risco (2) e só na rodada seguinte ao aviso de risco ela pode acontecer
  const {deb,ten}=tensao();
  if(S.warn>=2&&ten>0){if(R()<ten||S.cash<-12e6)sack(S.cash<-2e6&&deb>.3?'As contas saíram do controle e a diretoria não quis esperar mais.':pick(['A diretoria se reuniu depois do jogo e decidiu mudar.','A pressão da arquibancada falou mais alto.','O presidente ligou de manhã. Foi uma conversa curta.']));else if(R()<.1&&S.cash>-2e6){S.conf+=9;S.log.unshift('O presidente veio a público: você fica no cargo')}}
- else if(ten>0){S.warn=2;S.avr=2;S.log.unshift(deb?'A diretoria avisa: a dívida precisa cair já':'Seu cargo está em risco')}
+ else if(ten>0){S.warn=2;S.avr=2;if(!renome()){const l=S.off.filter(o=>S.t[o.id].d0<me().d0);S.off=S.off.filter(o=>!l.includes(o));l.forEach(o=>{S.log.unshift(`${S.t[o.id].n} retirou a proposta`);trocaTr(o.id)})}S.log.unshift(deb?'A diretoria avisa: a dívida precisa cair já':'Seu cargo está em risco')}
  else if(!S.warn&&S.conf<34&&S.r>=4){S.warn=1;S.avr=1;S.log.unshift('A diretoria pediu uma reação imediata')}
  else if(S.warn>=2)S.warn=1;
  if(S.conf>48&&S.cash>-1e6){S.warn=0;delete S.avr}
@@ -61,4 +68,4 @@ function popRisco(n){delete S.avr;save();const l=table(me().d0),p=l.indexOf(me()
   t.push('<b>A demissão pode vir já na próxima rodada.</b>')}
  else{t.push('Os resultados não agradaram e a diretoria quer ver o time reagir.');t.push(novato()?'Por enquanto ela vai esperar. Depois de 8 rodadas e 8 jogos seus no clube, a paciência acaba.':`O cargo está seguro enquanto o time ficar a até 4 pontos do ${k}º lugar.`)}
  const d=document.createElement('div');d.className='bv';d.innerHTML=`<div role="alertdialog" aria-modal="true" aria-labelledby="rkt" aria-describedby="rkx" class="rsc${grave?' grv':''}"><div class="rsh">${placaR}<h2 id="rkt">${grave?'Seu cargo está em risco':'A diretoria quer reação'}</h2></div><div id="rkx">${t.map(x=>`<p>${x}</p>`).join('')}</div><button class="p" data-a="fechaaj">Entendi</button>${rever('Clube','Finanças')}</div>`;document.body.append(d);d.querySelector('button').focus({preventScroll:true})}
-function sack(x){delete S.avr;delete S.avp;S.rep=clamp(S.rep-ri(4,9),3,99);S.off=[];{const y=vemTr(S.me);if(y!=null){S.ct[S.me]=y;x+=` ${S.cd[y].n} assume o seu lugar.`}}const n=clamp(Math.round(.6+S.rep/30+R()*1.8),1,4);S.sack={h:`Você foi demitido ${da(me().n)} ${me().n}`,x,l:suitors(n,true).map(t=>offerOf(t,1))}}
+function sack(x){delete S.avr;delete S.avp;S.rep=clamp(S.rep-ri(4,9),3,99);S.off=[];{const y=vemTr(S.me);if(y!=null){S.ct[S.me]=y;x+=` ${S.cd[y].n} assume o seu lugar.`}}const n=clamp(Math.round(.6+S.rep/30+R()*1.8),1,4);const rs=R()<.3?resgate():[];S.sack={h:`Você foi demitido ${da(me().n)} ${me().n}`,x,l:[...rs,...suitors(n,true).filter(t=>!rs.includes(t))].map(t=>offerOf(t,1))}}

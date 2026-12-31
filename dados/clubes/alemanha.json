@@ -20,8 +20,7 @@
    {"nome": "Papin", "linha": "A", "forca": 84, "idade": 31, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito", "pais": "França"},
    {"nome": "Zickler", "linha": "A", "forca": 77, "idade": 21, "potencial": 80, "posicao": "CA", "tambem": ["PD"], "pe": "direito"},
    {"nome": "Kostadinov", "linha": "A", "forca": 82, "idade": 28, "posicao": "CA", "tambem": ["MO", "MD", "PD", "SA"], "pe": "direito", "pais": "Bulgária"},
-   {"nome": "Dieter Frey", "linha": "D", "forca": 75, "idade": 22, "potencial": 77, "posicao": "LD"},
-   {"nome": "Gospodarek", "linha": "G", "forca": 71, "idade": 22, "potencial": 74}
+   {"nome": "Dieter Frey", "linha": "D", "forca": 75, "idade": 22, "potencial": 77, "posicao": "LD", "pe": "direito"}
   ]},
   {"nome": "Borussia Dortmund", "cores": ["#f9e000", "#111111"], "lugares": 43000, "treinador": "Ottmar Hitzfeld", "jogadores": [
    {"nome": "Klos", "linha": "G", "forca": 84, "idade": 23, "pe": "direito"},
@@ -45,7 +44,7 @@
    {"nome": "Bodo Schmidt", "linha": "D", "forca": 77, "idade": 27, "posicao": "ZAG"},
    {"nome": "Kutowski", "linha": "D", "forca": 75, "idade": 29, "posicao": "ZAG"},
    {"nome": "Wolters", "linha": "D", "forca": 76, "idade": 25, "potencial": 77, "posicao": "LD", "pe": "direito"},
-   {"nome": "Rubén Sosa", "linha": "A", "forca": 82, "idade": 29, "posicao": "CA", "pais": "Uruguai"},
+   {"nome": "Rubén Sosa", "linha": "A", "forca": 82, "idade": 29, "posicao": "CA", "pe": "esquerdo", "pais": "Uruguai"},
    {"nome": "Marc Arnold", "linha": "M", "forca": 74, "idade": 24, "potencial": 76, "posicao": "MO"},
    {"nome": "Mallam", "linha": "M", "forca": 68, "idade": 20, "potencial": 71, "posicao": "MO", "pais": "Nigéria"}
   ]},
@@ -73,7 +72,7 @@
    {"nome": "Fach", "linha": "D", "forca": 78, "idade": 32, "posicao": "ZAG"},
    {"nome": "Nehl", "linha": "M", "forca": 73, "idade": 34},
    {"nome": "Skammelsrud", "linha": "M", "forca": 77, "idade": 29, "posicao": "VOL", "pais": "Noruega"},
-   {"nome": "Claudio Reyna", "linha": "M", "forca": 75, "idade": 22, "potencial": 83, "posicao": "MC", "pais": "Estados Unidos"}
+   {"nome": "Claudio Reyna", "linha": "M", "forca": 75, "idade": 22, "potencial": 83, "posicao": "MC", "pe": "direito", "pais": "Estados Unidos"}
   ]},
   {"nome": "Kaiserslautern", "cores": ["#b5121b", "#ffffff"], "lugares": 38000, "treinador": "Friedel Rausch", "jogadores": [
    {"nome": "Reinke", "linha": "G", "forca": 80, "idade": 26, "potencial": 81, "pe": "direito"},
@@ -94,12 +93,12 @@
    {"nome": "Wegmann", "linha": "A", "forca": 77, "idade": 25, "potencial": 78, "posicao": "CA"},
    {"nome": "Ritter", "linha": "D", "forca": 74, "idade": 27, "posicao": "ZAG"},
    {"nome": "Greiner", "linha": "M", "forca": 73, "idade": 28, "posicao": "MD"},
-   {"nome": "Hollerbach", "linha": "D", "forca": 72, "idade": 25, "potencial": 73, "posicao": "LE"},
+   {"nome": "Hollerbach", "linha": "D", "forca": 72, "idade": 25, "potencial": 73, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Matthias Hamann", "linha": "M", "forca": 71, "idade": 27, "posicao": "VOL"},
    {"nome": "Flock", "linha": "M", "forca": 71, "idade": 23, "potencial": 73, "posicao": "MD"},
    {"nome": "Dirk Anders", "linha": "M", "forca": 73, "idade": 28, "posicao": "MO"},
    {"nome": "Mario Kern", "linha": "D", "forca": 72, "idade": 25, "potencial": 73, "posicao": "ZAG"},
-   {"nome": "Rufer", "linha": "A", "forca": 74, "idade": 32, "posicao": "CA", "pais": "Nova Zelândia"},
+   {"nome": "Rufer", "linha": "A", "forca": 74, "idade": 32, "posicao": "CA", "pe": "direito", "pais": "Nova Zelândia"},
    {"nome": "Matthias Keller", "linha": "M", "forca": 68, "idade": 20, "potencial": 70, "posicao": "MD"},
    {"nome": "Franck", "linha": "M", "forca": 73, "idade": 24, "potencial": 75, "posicao": "VOL"}
   ]},
@@ -126,7 +125,7 @@
    {"nome": "Cardoso", "linha": "M", "forca": 80, "idade": 26, "potencial": 81, "posicao": "MO", "pais": "Argentina"},
    {"nome": "Schulz", "linha": "D", "forca": 76, "idade": 33, "posicao": "ZAG"},
    {"nome": "Heiko Scholz", "linha": "M", "forca": 77, "idade": 29, "posicao": "MD"},
-   {"nome": "Vier", "linha": "A", "forca": 72, "idade": 23, "potencial": 74, "posicao": "CA"},
+   {"nome": "Vier", "linha": "A", "forca": 72, "idade": 23, "potencial": 74, "posicao": "CA", "pe": "direito"},
    {"nome": "Sauer", "linha": "D", "forca": 74, "idade": 31, "posicao": "ZAG"},
    {"nome": "Barten", "linha": "D", "forca": 68, "idade": 21, "potencial": 72, "posicao": "ZAG"}
   ]}

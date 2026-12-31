@@ -19,10 +19,10 @@
    {"nome": "Kluivert", "linha": "A", "forca": 88, "idade": 19, "potencial": 94, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Overmars", "linha": "A", "forca": 91, "idade": 22, "potencial": 93, "posicao": "PE", "tambem": ["MD", "PD"], "pe": "direito"},
    {"nome": "Kanu", "linha": "A", "forca": 81, "idade": 19, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Nigéria"},
-   {"nome": "Reuser", "linha": "M", "forca": 72, "idade": 20, "potencial": 80, "posicao": "MO"},
+   {"nome": "Reuser", "linha": "M", "forca": 72, "idade": 20, "potencial": 80, "posicao": "MO", "pe": "esquerdo"},
    {"nome": "Silooy", "linha": "D", "forca": 77, "idade": 31, "posicao": "LD"},
-   {"nome": "Van den Bergh", "linha": "M", "forca": 70, "idade": 19, "potencial": 79, "posicao": "ME"},
-   {"nome": "Landzaat", "linha": "M", "forca": 69, "idade": 19, "potencial": 83, "posicao": "MC"}
+   {"nome": "Van den Bergh", "linha": "M", "forca": 70, "idade": 19, "potencial": 79, "posicao": "ME", "pe": "esquerdo"},
+   {"nome": "Landzaat", "linha": "M", "forca": 69, "idade": 19, "potencial": 83, "posicao": "MC", "pe": "direito"}
   ]},
   {"nome": "PSV", "cores": ["#e02020", "#ffffff"], "lugares": 30000, "treinador": "Dick Advocaat", "jogadores": [
    {"nome": "Waterreus", "linha": "G", "forca": 81, "idade": 24, "potencial": 83, "pe": "direito"},
@@ -41,12 +41,12 @@
    {"nome": "Nilis", "linha": "A", "forca": 87, "idade": 28, "posicao": "CA", "tambem": ["PE", "SA"], "pais": "Bélgica"},
    {"nome": "Guðjohnsen", "linha": "A", "forca": 71, "idade": 16, "potencial": 90, "posicao": "SA", "tambem": ["MO"], "pe": "direito", "pais": "Islândia"},
    {"nome": "Menzo", "linha": "G", "forca": 78, "idade": 31},
-   {"nome": "Wouters", "linha": "M", "forca": 79, "idade": 35, "posicao": "VOL"},
+   {"nome": "Wouters", "linha": "M", "forca": 79, "idade": 35, "posicao": "VOL", "pe": "direito"},
    {"nome": "Pahlplatz", "linha": "A", "forca": 75, "idade": 23, "potencial": 77},
    {"nome": "Prommayon", "linha": "D", "forca": 71, "idade": 23, "potencial": 73, "posicao": "LD", "pe": "direito"},
    {"nome": "Van der Weerden", "linha": "D", "forca": 75, "idade": 22, "potencial": 78, "posicao": "LD", "pe": "direito"},
    {"nome": "Eijkelkamp", "linha": "A", "forca": 79, "idade": 31, "posicao": "CA"},
-   {"nome": "Hoekstra", "linha": "A", "forca": 78, "idade": 22, "potencial": 79, "posicao": "PE"},
+   {"nome": "Hoekstra", "linha": "A", "forca": 78, "idade": 22, "potencial": 79, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Klomp", "linha": "M", "forca": 67, "idade": 20, "potencial": 70, "posicao": "VOL"}
   ]},
   {"nome": "Feyenoord", "cores": ["#d81e2c", "#ffffff"], "lugares": 51000, "treinador": "Willem van Hanegem", "jogadores": [
@@ -73,10 +73,10 @@
    {"nome": "Van Gastel", "linha": "M", "forca": 77, "idade": 23, "potencial": 81, "posicao": "VOL", "pe": "direito"},
    {"nome": "George Boateng", "linha": "M", "forca": 71, "idade": 19, "potencial": 84, "posicao": "VOL", "pe": "direito"},
    {"nome": "Vidmar", "linha": "A", "forca": 76, "idade": 28, "posicao": "CA", "pais": "Austrália"},
-   {"nome": "Heus", "linha": "D", "forca": 74, "idade": 34, "posicao": "LE"},
+   {"nome": "Heus", "linha": "D", "forca": 74, "idade": 34, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Zwijnenberg", "linha": "D", "forca": 72, "idade": 25, "potencial": 73, "posicao": "LD"},
-   {"nome": "Esajas", "linha": "D", "forca": 70, "idade": 21, "potencial": 74, "posicao": "ZAG"},
-   {"nome": "Klyuev", "linha": "M", "forca": 73, "idade": 22, "potencial": 75, "posicao": "MC", "pais": "Rússia"},
+   {"nome": "Esajas", "linha": "D", "forca": 70, "idade": 21, "potencial": 74, "posicao": "ZAG", "pe": "direito"},
+   {"nome": "Klyuev", "linha": "M", "forca": 73, "idade": 22, "potencial": 75, "posicao": "MC", "pe": "direito", "pais": "Rússia"},
    {"nome": "Gláucio", "linha": "M", "forca": 70, "idade": 20, "potencial": 72, "posicao": "MO", "pais": "Brasil"}
   ]}
  ]

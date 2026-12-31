@@ -22,10 +22,10 @@
    {"nome": "Zamorano", "linha": "A", "forca": 90, "idade": 28, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Chile"},
    {"nome": "Esnáider", "linha": "A", "forca": 80, "idade": 22, "potencial": 85, "posicao": "CA", "pais": "Argentina"},
    {"nome": "Pedro Contreras", "linha": "G", "forca": 74, "idade": 23, "potencial": 82},
-   {"nome": "Miquel Soler", "linha": "D", "forca": 79, "idade": 30, "posicao": "LE"},
+   {"nome": "Miquel Soler", "linha": "D", "forca": 79, "idade": 30, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Rincón", "linha": "M", "forca": 84, "idade": 28, "potencial": 86, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Colômbia"},
    {"nome": "Petković", "linha": "M", "forca": 78, "idade": 22, "potencial": 87, "posicao": "MO", "tambem": ["MC", "SA"], "pe": "direito", "pais": "Sérvia"},
-   {"nome": "Fernando Sanz", "linha": "D", "forca": 73, "idade": 21, "potencial": 78, "posicao": "ZAG"},
+   {"nome": "Fernando Sanz", "linha": "D", "forca": 73, "idade": 21, "potencial": 78, "posicao": "ZAG", "pe": "esquerdo"},
    {"nome": "Víctor Sánchez", "linha": "A", "forca": 72, "idade": 19, "potencial": 86, "posicao": "PD"}
   ]},
   {"nome": "Barcelona", "cores": ["#a01445", "#1b4595"], "lugares": 115000, "treinador": "Johan Cruyff", "jogadores": [
@@ -50,7 +50,7 @@
    {"nome": "Óscar García", "linha": "A", "forca": 80, "idade": 22, "potencial": 83, "posicao": "SA", "tambem": ["MO"], "pe": "direito"},
    {"nome": "Angoy", "linha": "G", "forca": 73, "idade": 29},
    {"nome": "Carreras", "linha": "D", "forca": 75, "idade": 22, "potencial": 78, "posicao": "LE"},
-   {"nome": "Cuéllar", "linha": "A", "forca": 78, "idade": 22, "potencial": 80, "posicao": "PE"},
+   {"nome": "Cuéllar", "linha": "A", "forca": 78, "idade": 22, "potencial": 80, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Quique Álvarez", "linha": "D", "forca": 70, "idade": 19, "potencial": 81, "posicao": "ZAG"}
   ]},
   {"nome": "Atlético de Madrid", "cores": ["#d5202e", "#ffffff"], "lugares": 57000, "treinador": "Radomir Antić", "jogadores": [
@@ -118,9 +118,9 @@
    {"nome": "Juanito", "linha": "D", "forca": 75, "idade": 30, "posicao": "ZAG"},
    {"nome": "Pedro", "linha": "D", "forca": 71, "idade": 27, "posicao": "LE"},
    {"nome": "Ferreras", "linha": "D", "forca": 70, "idade": 22, "potencial": 72, "posicao": "LD"},
-   {"nome": "Aranalde", "linha": "D", "forca": 71, "idade": 22, "potencial": 78, "posicao": "LE"},
+   {"nome": "Aranalde", "linha": "D", "forca": 71, "idade": 22, "potencial": 78, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Salva", "linha": "A", "forca": 72, "idade": 20, "potencial": 85, "posicao": "CA", "tambem": ["PD", "SA"], "pe": "esquerdo"},
-   {"nome": "Peixe", "linha": "M", "forca": 76, "idade": 22, "potencial": 78, "posicao": "VOL", "pais": "Portugal"},
+   {"nome": "Peixe", "linha": "M", "forca": 76, "idade": 22, "potencial": 78, "posicao": "VOL", "pe": "direito", "pais": "Portugal"},
    {"nome": "Pepelu", "linha": "M", "forca": 69, "idade": 21, "potencial": 71},
    {"nome": "Arturo", "linha": "D", "forca": 72, "idade": 21, "potencial": 74},
    {"nome": "Leal", "linha": "G", "forca": 73, "idade": 30},
@@ -147,7 +147,7 @@
    {"nome": "Dani García", "linha": "A", "forca": 79, "idade": 21, "potencial": 83, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Pier", "linha": "A", "forca": 79, "idade": 24, "potencial": 81, "posicao": "CA"},
    {"nome": "Cedrún", "linha": "G", "forca": 74, "idade": 35},
-   {"nome": "Paqui", "linha": "D", "forca": 74, "idade": 24, "potencial": 76, "posicao": "LE"},
+   {"nome": "Paqui", "linha": "D", "forca": 74, "idade": 24, "potencial": 76, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Gay", "linha": "M", "forca": 75, "idade": 29, "posicao": "ME"},
    {"nome": "Pardeza", "linha": "A", "forca": 80, "idade": 30, "posicao": "SA"}
   ]},
@@ -172,7 +172,7 @@
    {"nome": "Radchenko", "linha": "A", "forca": 78, "idade": 24, "potencial": 80, "posicao": "CA", "tambem": ["PE", "SA"], "pais": "Rússia"},
    {"nome": "Elduayen", "linha": "G", "forca": 73, "idade": 30},
    {"nome": "Villarroya", "linha": "M", "forca": 77, "idade": 28, "posicao": "ME"},
-   {"nome": "Martín Vázquez", "linha": "M", "forca": 80, "idade": 29, "posicao": "MO"},
+   {"nome": "Martín Vázquez", "linha": "M", "forca": 80, "idade": 29, "posicao": "MO", "pe": "direito"},
    {"nome": "Milovanović", "linha": "M", "forca": 72, "idade": 22, "potencial": 74, "pais": "Sérvia"},
    {"nome": "David Fernández", "linha": "M", "forca": 68, "idade": 19, "potencial": 72, "posicao": "MO"}
   ]},
@@ -195,7 +195,7 @@
    {"nome": "Aquino", "linha": "A", "forca": 78, "idade": 30, "posicao": "CA", "pais": "Argentina"},
    {"nome": "Menéndez", "linha": "M", "forca": 75, "idade": 31},
    {"nome": "Jarni", "linha": "D", "forca": 84, "idade": 26, "potencial": 86, "posicao": "LE", "pe": "esquerdo", "pais": "Croácia"},
-   {"nome": "Arpón", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC"},
+   {"nome": "Arpón", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito"},
    {"nome": "Sánchez Jara", "linha": "D", "forca": 72, "idade": 25, "potencial": 73, "posicao": "LD"},
    {"nome": "Ureña", "linha": "D", "forca": 75, "idade": 28, "posicao": "LE"},
    {"nome": "Monsalvete", "linha": "A", "forca": 70, "idade": 23, "potencial": 72, "posicao": "CA"},

@@ -23,9 +23,9 @@
    {"nome": "Simone", "linha": "A", "forca": 87, "idade": 26, "potencial": 88, "posicao": "SA", "tambem": ["CA"], "pe": "direito"},
    {"nome": "Di Canio", "linha": "A", "forca": 83, "idade": 27, "potencial": 87, "posicao": "SA", "tambem": ["PD"], "pe": "direito"},
    {"nome": "Lentini", "linha": "A", "forca": 80, "idade": 26, "potencial": 81, "posicao": "PD", "pe": "os dois"},
-   {"nome": "Futre", "linha": "A", "forca": 80, "idade": 29, "posicao": "PE", "pais": "Portugal"},
+   {"nome": "Futre", "linha": "A", "forca": 80, "idade": 29, "posicao": "PE", "pe": "esquerdo", "pais": "Portugal"},
    {"nome": "Sordo", "linha": "M", "forca": 75, "idade": 25, "potencial": 76, "posicao": "MD"},
-   {"nome": "Locatelli", "linha": "M", "forca": 72, "idade": 19, "potencial": 81, "posicao": "MO"}
+   {"nome": "Locatelli", "linha": "M", "forca": 72, "idade": 19, "potencial": 81, "posicao": "MO", "pe": "direito"}
   ]},
   {"nome": "Juventus", "cores": ["#ffffff", "#111111"], "lugares": 69000, "treinador": "Marcello Lippi", "jogadores": [
    {"nome": "Peruzzi", "linha": "G", "forca": 90, "idade": 25, "potencial": 92, "pe": "direito"},
@@ -46,8 +46,8 @@
    {"nome": "Vialli", "linha": "A", "forca": 91, "idade": 31, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Ravanelli", "linha": "A", "forca": 89, "idade": 26, "posicao": "CA", "pe": "esquerdo"},
    {"nome": "Padovano", "linha": "A", "forca": 82, "idade": 29, "posicao": "PE"},
-   {"nome": "Lombardo", "linha": "A", "forca": 84, "idade": 29, "posicao": "PD"},
-   {"nome": "Marocchi", "linha": "M", "forca": 78, "idade": 29, "posicao": "MC"}
+   {"nome": "Lombardo", "linha": "A", "forca": 84, "idade": 29, "posicao": "PD", "pe": "direito"},
+   {"nome": "Marocchi", "linha": "M", "forca": 78, "idade": 29, "posicao": "MC", "pe": "direito"}
   ]},
   {"nome": "Inter", "cores": ["#0b4ea2", "#111111"], "lugares": 85000, "treinador": "Ottavio Bianchi", "jogadores": [
    {"nome": "Pagliuca", "linha": "G", "forca": 90, "idade": 28, "pe": "direito"},
@@ -70,7 +70,7 @@
    {"nome": "Orlandini", "linha": "M", "forca": 76, "idade": 22, "potencial": 78, "posicao": "MD"},
    {"nome": "Seno", "linha": "M", "forca": 77, "idade": 29, "posicao": "MC"},
    {"nome": "Pedroni", "linha": "D", "forca": 74, "idade": 24, "potencial": 76, "posicao": "LE"},
-   {"nome": "Cinetti", "linha": "M", "forca": 69, "idade": 21, "potencial": 73, "posicao": "MC"},
+   {"nome": "Cinetti", "linha": "M", "forca": 69, "idade": 21, "potencial": 73, "posicao": "MC", "pe": "direito"},
    {"nome": "Centofanti", "linha": "D", "forca": 76, "idade": 26, "potencial": 77, "posicao": "LE"},
    {"nome": "Alessandro Bianchi", "linha": "A", "forca": 78, "idade": 29, "posicao": "PD"}
   ]},
@@ -91,7 +91,7 @@
    {"nome": "Bokšić", "linha": "A", "forca": 88, "idade": 25, "potencial": 90, "posicao": "CA", "pe": "direito", "pais": "Croácia"},
    {"nome": "Casiraghi", "linha": "A", "forca": 86, "idade": 26, "potencial": 87, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Rambaudi", "linha": "A", "forca": 80, "idade": 29, "posicao": "PD", "pe": "direito"},
-   {"nome": "Esposito", "linha": "A", "forca": 74, "idade": 23, "potencial": 76, "posicao": "PD"},
+   {"nome": "Esposito", "linha": "A", "forca": 74, "idade": 23, "potencial": 76, "posicao": "PD", "pe": "os dois"},
    {"nome": "Piovanelli", "linha": "M", "forca": 72, "idade": 21, "potencial": 75, "posicao": "MC"},
    {"nome": "Gottardi", "linha": "M", "forca": 75, "idade": 24, "potencial": 77, "posicao": "VOL", "pais": "Suíça"},
    {"nome": "Romano", "linha": "M", "forca": 72, "idade": 25, "potencial": 73, "posicao": "VOL"},
@@ -142,7 +142,7 @@
    {"nome": "Filippo Inzaghi", "linha": "A", "forca": 78, "idade": 22, "potencial": 93, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Melli", "linha": "A", "forca": 80, "idade": 25, "potencial": 81, "posicao": "CA", "pe": "direito"},
    {"nome": "Nista", "linha": "G", "forca": 73, "idade": 29},
-   {"nome": "Brambilla", "linha": "M", "forca": 74, "idade": 22, "potencial": 78, "posicao": "MC"},
+   {"nome": "Brambilla", "linha": "M", "forca": 74, "idade": 22, "potencial": 78, "posicao": "MC", "pe": "direito"},
    {"nome": "Castellini", "linha": "D", "forca": 74, "idade": 22, "potencial": 78, "posicao": "ZAG"},
    {"nome": "Susic", "linha": "D", "forca": 74, "idade": 28, "posicao": "ZAG"},
    {"nome": "Catanese", "linha": "M", "forca": 75, "idade": 27}
@@ -188,7 +188,7 @@
    {"nome": "Agostini", "linha": "A", "forca": 79, "idade": 31, "posicao": "CA"},
    {"nome": "Di Napoli", "linha": "A", "forca": 77, "idade": 21, "potencial": 80, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo"},
    {"nome": "Imbriani", "linha": "A", "forca": 74, "idade": 19, "potencial": 77, "posicao": "SA"},
-   {"nome": "Policano", "linha": "D", "forca": 74, "idade": 31, "posicao": "LE"},
+   {"nome": "Policano", "linha": "D", "forca": 74, "idade": 31, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Altomare", "linha": "M", "forca": 73, "idade": 23, "potencial": 75, "posicao": "MC"},
    {"nome": "Pari", "linha": "M", "forca": 74, "idade": 32, "posicao": "VOL"},
    {"nome": "Taccola", "linha": "D", "forca": 71, "idade": 24, "potencial": 73, "posicao": "ZAG"},
@@ -218,7 +218,7 @@
    {"nome": "Lamonica", "linha": "D", "forca": 70, "idade": 22, "potencial": 72, "posicao": "ZAG"},
    {"nome": "Di Terlizzi", "linha": "M", "forca": 72, "idade": 19, "potencial": 76},
    {"nome": "Zito", "linha": "D", "forca": 71, "idade": 19, "potencial": 75},
-   {"nome": "Carparelli", "linha": "A", "forca": 69, "idade": 19, "potencial": 75, "posicao": "SA"}
+   {"nome": "Carparelli", "linha": "A", "forca": 69, "idade": 19, "potencial": 75, "posicao": "SA", "pe": "direito"}
   ]}
  ]
 }

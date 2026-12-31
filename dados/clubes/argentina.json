@@ -21,9 +21,7 @@
    {"nome": "Sergio Martínez", "linha": "A", "forca": 81, "idade": 26, "potencial": 82, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Uruguai"},
    {"nome": "Medero", "linha": "D", "forca": 76, "idade": 24, "potencial": 78, "posicao": "ZAG"},
    {"nome": "Saldaña", "linha": "M", "forca": 74, "idade": 24, "potencial": 76, "posicao": "MD"},
-   {"nome": "Pico", "linha": "M", "forca": 76, "idade": 27, "posicao": "MC"},
-   {"nome": "Carranza", "linha": "A", "forca": 75, "idade": 23, "potencial": 77, "posicao": "CA"},
-   {"nome": "Bogado", "linha": "A", "forca": 75, "idade": 23, "potencial": 77}
+   {"nome": "Pico", "linha": "M", "forca": 76, "idade": 27, "posicao": "MC"}
   ]},
   {"nome": "River Plate", "cores": ["#ffffff", "#d71920"], "lugares": 65000, "treinador": "Ramón Díaz", "jogadores": [
    {"nome": "Burgos", "linha": "G", "forca": 81, "idade": 26, "potencial": 86},
@@ -50,7 +48,7 @@
    {"nome": "Escudero", "linha": "M", "forca": 75, "idade": 23, "potencial": 77, "posicao": "MD"},
    {"nome": "Toresani", "linha": "M", "forca": 76, "idade": 27, "posicao": "MC"},
    {"nome": "Lombardi", "linha": "D", "forca": 71, "idade": 20, "potencial": 76, "posicao": "LD"},
-   {"nome": "Sergio Berti", "linha": "M", "forca": 80, "idade": 26, "potencial": 81, "posicao": "MC"},
+   {"nome": "Sergio Berti", "linha": "M", "forca": 80, "idade": 26, "potencial": 81, "posicao": "ME", "pe": "esquerdo"},
    {"nome": "Celso Ayala", "linha": "D", "forca": 81, "idade": 25, "potencial": 83, "posicao": "ZAG", "pais": "Paraguai"}
   ]}
  ]

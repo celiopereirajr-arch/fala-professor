@@ -64,7 +64,7 @@
    {"nome": "Izzet", "linha": "M", "forca": 70, "idade": 20, "potencial": 84, "posicao": "MD", "pe": "direito"}
   ]},
   {"nome": "Liverpool", "cores": ["#c8102e", "#f4d03f"], "lugares": 41000, "treinador": "Roy Evans", "jogadores": [
-   {"nome": "David James", "linha": "G", "forca": 81, "idade": 25, "potencial": 88},
+   {"nome": "David James", "linha": "G", "forca": 81, "idade": 25, "potencial": 88, "pe": "direito"},
    {"nome": "Warner", "linha": "G", "forca": 73, "idade": 25, "potencial": 74},
    {"nome": "McAteer", "linha": "D", "forca": 80, "idade": 24, "posicao": "LD", "tambem": ["MD", "VOL", "MC"], "pe": "direito", "pais": "Irlanda"},
    {"nome": "Babb", "linha": "D", "forca": 80, "idade": 24, "potencial": 82, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "pais": "Irlanda"},

@@ -12,7 +12,7 @@
   {"clube": "Feyenoord", "nome": "Graziano Pellè", "linha": "A", "forca": 80, "idade": 27, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Itália"},
   {"clube": "Feyenoord", "nome": "Jean-Paul Boëtius", "linha": "A", "forca": 74, "idade": 18, "potencial": 79, "posicao": "PE", "tambem": ["PD", "MO"], "pe": "direito", "pais": "Suriname"},
   {"clube": "Guarani", "nome": "Bruno Mendes", "linha": "A", "forca": 73, "idade": 17, "potencial": 77, "posicao": "CA", "pe": "direito"},
-  {"clube": "Guarani", "nome": "Danilo Sacramento", "linha": "M", "forca": 74, "idade": 29, "potencial": 75},
+  {"clube": "Guarani", "nome": "Danilo Sacramento", "linha": "M", "forca": 74, "idade": 29, "potencial": 75, "posicao": "ME", "tambem": ["MO"], "pe": "esquerdo"},
   {"clube": "Real Madrid", "nome": "Luka Modrić", "linha": "M", "forca": 86, "idade": 26, "potencial": 94, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito", "pais": "Croácia"},
   {"clube": "Arsenal", "nome": "Cazorla", "linha": "M", "forca": 87, "idade": 27, "potencial": 90, "posicao": "MC", "tambem": ["VOL", "MO", "ME", "MD"], "pe": "direito", "pais": "Espanha"},
   {"clube": "Juventus", "nome": "Paul Pogba", "linha": "M", "forca": 77, "idade": 19, "potencial": 90, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito", "pais": "França"},

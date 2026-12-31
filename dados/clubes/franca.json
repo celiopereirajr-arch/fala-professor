@@ -59,7 +59,7 @@
    {"nome": "Pascal Camadini", "linha": "A", "forca": 74, "idade": 23, "potencial": 76, "posicao": "CA", "pe": "direito"},
    {"nome": "Toifilou Maoulida", "linha": "A", "forca": 68, "idade": 16, "potencial": 82, "posicao": "CA", "pe": "direito"},
    {"nome": "Alonzo", "linha": "G", "forca": 72, "idade": 22, "potencial": 81, "pe": "direito"},
-   {"nome": "Porato", "linha": "G", "forca": 72, "idade": 21, "potencial": 82},
+   {"nome": "Porato", "linha": "G", "forca": 72, "idade": 21, "potencial": 82, "pe": "direito"},
    {"nome": "Tembo", "linha": "M", "forca": 68, "idade": 23, "potencial": 70, "posicao": "ME", "pe": "direito"}
   ]},
   {"nome": "Bordeaux", "cores": ["#14264f", "#ffffff"], "lugares": 35000, "treinador": "Slavoljub Muslin", "jogadores": [
@@ -85,7 +85,7 @@
   ]},
   {"nome": "Lyon", "cores": ["#ffffff", "#1a3d8f"], "lugares": 41000, "treinador": "Guy Stéphan", "jogadores": [
    {"nome": "Coupet", "linha": "G", "forca": 75, "idade": 22, "potencial": 91, "pe": "direito"},
-   {"nome": "Pascal Olmeta", "linha": "G", "forca": 77, "idade": 34},
+   {"nome": "Pascal Olmeta", "linha": "G", "forca": 77, "idade": 34, "pe": "direito"},
    {"nome": "Laville", "linha": "D", "forca": 77, "idade": 21, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Marcelo Djian", "linha": "D", "forca": 81, "idade": 28, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
    {"nome": "Sassus", "linha": "D", "forca": 79, "idade": 32, "posicao": "LD", "pe": "direito"},

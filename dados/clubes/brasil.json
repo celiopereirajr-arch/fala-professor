@@ -138,8 +138,8 @@
    {"nome": "Edmundo", "linha": "A", "forca": 89, "idade": 24, "potencial": 91, "posicao": "SA", "tambem": ["CA"], "pe": "direito"},
    {"nome": "Sávio", "linha": "A", "forca": 84, "idade": 21, "potencial": 90, "posicao": "PE", "tambem": ["SA", "CA"], "pe": "esquerdo"},
    {"nome": "Mazinho Oliveira", "linha": "A", "forca": 77, "idade": 29, "posicao": "CA", "pe": "direito"},
-   {"nome": "Adriano", "linha": "G", "forca": 73, "idade": 26, "potencial": 74},
-   {"nome": "Fábio Noronha", "linha": "G", "forca": 70, "idade": 19, "potencial": 73},
+   {"nome": "Adriano", "linha": "G", "forca": 73, "idade": 26, "potencial": 74, "pe": "direito"},
+   {"nome": "Fábio Noronha", "linha": "G", "forca": 70, "idade": 19, "potencial": 73, "pe": "direito"},
    {"nome": "Rodrigo Mendes", "linha": "A", "forca": 72, "idade": 19, "potencial": 80, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Aloísio Chulapa", "linha": "A", "forca": 69, "idade": 20, "potencial": 82, "posicao": "CA", "pe": "direito"}
   ]},
@@ -198,7 +198,7 @@
    {"nome": "Paulinho McLaren", "linha": "A", "forca": 79, "idade": 31, "posicao": "CA", "pe": "direito"},
    {"nome": "Roberto Gaúcho", "linha": "A", "forca": 78, "idade": 27, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Dinei", "linha": "A", "forca": 77, "idade": 24, "potencial": 79, "posicao": "CA", "pe": "direito"},
-   {"nome": "Harlei", "linha": "G", "forca": 72, "idade": 23, "potencial": 82},
+   {"nome": "Harlei", "linha": "G", "forca": 72, "idade": 23, "potencial": 82, "pe": "direito"},
    {"nome": "William Andem", "linha": "G", "forca": 73, "idade": 27, "pais": "Camarões"},
    {"nome": "Serginho", "linha": "D", "forca": 73, "idade": 24, "potencial": 75, "posicao": "LE", "pe": "esquerdo"}
   ]},

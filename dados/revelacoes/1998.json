@@ -88,8 +88,8 @@
   {"clube": "Celta", "nome": "Revivo", "linha": "M", "forca": 83, "idade": 26, "potencial": 85, "posicao": "MO", "pe": "esquerdo", "pais": "Israel"},
   {"clube": "Boca Juniors", "nome": "Serna", "linha": "M", "forca": 83, "idade": 30, "potencial": 84, "posicao": "VOL", "pe": "esquerdo", "pais": "Colômbia"},
   {"clube": "Boca Juniors", "nome": "Battaglia", "linha": "M", "forca": 77, "idade": 18, "potencial": 83, "posicao": "VOL", "tambem": ["MC", "MD"], "pe": "direito"},
-  {"clube": "Werder Bremen", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 25, "potencial": 88, "posicao": "CA", "pais": "Brasil"},
+  {"clube": "Werder Bremen", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 25, "potencial": 88, "posicao": "CA", "pe": "esquerdo", "pais": "Brasil"},
   {"clube": "Valencia", "nome": "Ilie", "linha": "A", "forca": 85, "idade": 24, "potencial": 87, "posicao": "SA", "tambem": ["CA"], "pais": "Romênia"},
-  {"clube": "Vasco", "nome": "Henrique", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG"}
+  {"clube": "Vasco", "nome": "Henrique", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG", "pe": "direito"}
  ]
 }

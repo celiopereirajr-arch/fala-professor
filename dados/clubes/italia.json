@@ -2,7 +2,7 @@
  "pais": "Itália",
  "clubes": [
   {"nome": "Milan", "cores": ["#c4161c", "#111111"], "lugares": 85000, "treinador": "Fabio Capello", "jogadores": [
-   {"nome": "Sebastiano Rossi", "linha": "G", "forca": 88, "idade": 31},
+   {"nome": "Sebastiano Rossi", "linha": "G", "forca": 88, "idade": 31, "pe": "direito"},
    {"nome": "Ielpo", "linha": "G", "forca": 77, "idade": 32},
    {"nome": "Baresi", "linha": "D", "forca": 90, "idade": 35, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Maldini", "linha": "D", "forca": 95, "idade": 27, "posicao": "LE", "tambem": ["ZAG"], "pe": "os dois"},

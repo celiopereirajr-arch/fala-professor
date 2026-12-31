@@ -6,17 +6,17 @@ function completa(){const tem=new Set(S.p.map(p=>p.n+'|'+p.o+'|'+(S.y-p.a))),v=S
 const hope=p=>p.a<=21&&p.pt-p.s>=7;
 // Virada do ano: jovens aproximam-se do potencial, veteranos caem, alguns param e chegam revelações
 function years(){const bye=[],hi=[];S.p.forEach(p=>{p.a++;const gap=p.pt-p.s,d=p.a<=23?Math.round(Math.max(0,gap)*(.12+R()*.2))+ri(-1,1):p.a<=27?Math.round(Math.max(0,gap)*(.1+R()*.2))+ri(-1,1):p.a<=31?ri(-1,1):p.a<=33?ri(-1,0):p.a<=35?ri(-2,0):ri(-4,-1),k=p.o==='G'?Math.max(d,p.a<37?ri(-1,1):-3):d;p.s=clamp(p.s+k,55,98);p.pt=Math.max(p.pt,p.s);if(p.a>30)p.pt=p.s});
- S.p.filter(p=>p.a-(p.o==='G'?3:0)>=35).sort((a,b)=>b.a-a.a).forEach(p=>{if(R()<(p.a-(p.o==='G'?3:0)-34)*.2&&(canSell(p)||S.y>UANO&&p.c!==S.me)){bye.push(p);saiu(p,'a');S.p.splice(S.p.indexOf(p),1)}});
+ S.p.filter(p=>p.a-(p.o==='G'?3:0)>=35).sort((a,b)=>b.a-a.a).forEach(p=>{if(R()<(p.a-(p.o==='G'?3:0)-34)*.2&&(canSell(p)||p.c!==S.me&&(S.y>UANO||p.a>=38))){bye.push(p);saiu(p,'a');S.p.splice(S.p.indexOf(p),1)}});
  NOVOS.forEach(l=>{const[y,c,n,o,f,a,pt]=l.split('|');if(+y!==S.y)return;const t=S.t.find(t=>t.n===c);if(t&&!S.p.some(p=>p.n===n&&Math.abs(p.a-a)<3)){const p=mk1(n,o,+f,+a,+pt,t.id);S.p.push(p);hi.push(p)}});
  // Clube cheio dispensa os mais fracos dos mais velhos; o elenco do treinador nunca é mexido
  S.t.forEach(t=>{if(t.id===S.me)return;let l=squad(t.id);while(l.length>(S.y>UANO-4?27:23)){const c=l.filter(p=>p.a>=24&&canSell(p)).sort((a,b)=>(a.s-(a.a-28)*.6)-(b.s-(b.a-28)*.6))[0];if(!c)break;saiu(c,'f');S.p.splice(S.p.indexOf(c),1);l=squad(t.id)}});
- if(S.y>UANO){reparte();if(S.p.length<MINJ)S.ult=1}
+ reparte(S.y>UANO?14:17);if(S.y>UANO&&S.p.length<MINJ)S.ult=1
  return{bye:bye.sort((a,b)=>b.pt-a.pt),hi:hi.sort((a,b)=>b.pt-a.pt)}}
-// Depois do último ano com revelações, os clubes dividem quem resta. Abaixo de 15 por clube, mais ou menos, a temporada é a última
+// Clube com pouca gente recebe quem sobra nos maiores elencos. Depois do último ano com revelações, os clubes dividem quem resta. Abaixo de 15 por clube, mais ou menos, a temporada é a última
 const UANO=Math.max(...NOVOS.map(l=>+l.slice(0,4))),MINJ=880;
-function reparte(){const n=c=>S.p.filter(p=>p.c===c),q=(l,o)=>l.filter(p=>p.o===o).length,sem=new Set();
- for(let k=0;k<900;k++){let m=null;for(const t of S.t){if(t.id===S.me)continue;const l=n(t.id),f=[...'GDMA'].find(o=>q(l,o)<MIN[o]&&!sem.has(t.id+o));if(f||l.length<14&&!sem.has(t.id+'x')){if(!m||l.length<m.l)m={c:t.id,f,l:l.length}}}if(!m)return;
-  const d=S.t.filter(t=>t.id!==S.me&&t.id!==m.c).map(t=>[t.id,n(t.id)]).sort((a,b)=>b[1].length-a[1].length);let p=null;for(const[,l]of d){if(!m.f&&l.length<=14)break;p=l.filter(z=>(!m.f||z.o===m.f)&&q(l,z.o)>MIN[z.o]).sort((a,b)=>a.s-b.s)[0];if(p)break}
+function reparte(x){const n=c=>S.p.filter(p=>p.c===c),q=(l,o)=>l.filter(p=>p.o===o).length,sem=new Set();
+ for(let k=0;k<900;k++){let m=null;for(const t of S.t){if(t.id===S.me)continue;const l=n(t.id),f=[...'GDMA'].find(o=>q(l,o)<MIN[o]&&!sem.has(t.id+o));if(f||l.length<x&&!sem.has(t.id+'x')){if(!m||l.length<m.l)m={c:t.id,f,l:l.length}}}if(!m)return;
+  const d=S.t.filter(t=>t.id!==S.me&&t.id!==m.c).map(t=>[t.id,n(t.id)]).sort((a,b)=>b[1].length-a[1].length);let p=null;for(const[,l]of d){if(!m.f&&l.length<=x)break;p=l.filter(z=>(!m.f||z.o===m.f)&&q(l,z.o)>MIN[z.o]).sort((a,b)=>a.s-b.s)[0];if(p)break}
   if(p)p.c=m.c;else sem.add(m.c+(m.f||'x'))}}
 const canSell=p=>{const l=squad(p.c);return l.length>14&&l.filter(z=>z.o===p.o).length>MIN[p.o]},FM={},minhaF=()=>{const k=S.y+'.'+S.r+'.'+S.me+'.'+squad(S.me).length;if(FM.k!==k){FM.k=k;FM.v=power(S.me)}return FM.v},ask=p=>Math.round(val(p)*(1+Math.max(0,p.s-minhaF()-5)*.05)*(1.15+(p.id*7+S.r)%5*.07)/1e4)*1e4;
 function eff(p,o,k){return p.s*(.72+.28*p.e/100)*apto(p,o,k)}
@@ -41,7 +41,7 @@ function alterna(){const f=S.fx[me().d0],l=S.t.filter(t=>t.d0===me().d0).map(t=>
 function season(){S.r=0;S.t.forEach(t=>Object.assign(t,{pt:0,v:0,e:0,d:0,gp:0,gc:0}));S.p.forEach(p=>{p.g=0;p.e=100;p.x=0;p.ca=0;p.ev=0;p.tr=0;p.b=p.s;p.ns=0;p.sb=0;delete p.sc});S.fx=[0,1,2,3,4,5].map(d=>fixtures(S.t.filter(t=>t.d0===d).map(t=>t.id)));if(me())alterna();S.conf=Math.round(52+((S.conf??60)-50)*.4+ri(-4,6));S.warn=0;S.res=[];[...(S.vac||[])].forEach(trocaTr);S.vac=[];S.jg=[];S.p.forEach(p=>{p.gt=0});delete S.avr;delete S.avp;novaTaca();market()}
 function newGame(name,team){G=null;S={v:1,v82:1,hd:modo,v2:1,v3:1,v5:1,v6:1,v7:1,v8:1,v9:1,v10:1,v11:1,hist:[],name,y:1995,nid:1,t:[],p:[],log:[],loan:0,form:'4-4-2',sty:0,xi:[],conf:60,mk:[]};
  BASE.forEach((l,i)=>{const a=l.split('|');S.t.push({id:i,n:a[0],k:a[1],c1:a[2],c2:a[3],cap:+a[4]});load1(l,i)});
- [...S.t].sort((a,b)=>power(b.id)-power(a.id)).forEach((t,i)=>t.d0=Math.floor(i/10));
+ RANK.forEach((c,i)=>S.t[c].d0=Math.floor(i/10));
  S.me=team==='x'?pick(S.t.filter(t=>t.d0===5)).id:+team;take(S.me);S.rep=Math.max(16,fameFor(S.me));season();tab='time';save();draw()}
 function take(c,b=1){if(S.ob)fechaObra();sentaTr(c);S.me=c;S.coh=42;S.hx=[];S.fh=[];S.pa=S.olh=S.pf=null;heranca(1);S.board=mkBoard();S.warn=0;delete S.avr;delete S.avp;S.res=[];S.off=[];S.sack=null;S.of=null;S.vac=(S.vac||[]).filter(x=>x!==c);if(S.r===0&&S.fx?.length)alterna();const t=me();S.cash=Math.round(((6-t.d0)*4e6+3e6)*b);S.tk=20+(5-t.d0)*5;S.loan=0;S.conf=ri(52,68);S.form=variante(S.form);S.xi=best(c,S.form)}
 // Entre as variantes do mesmo esquema, a que melhor serve a quem lá está

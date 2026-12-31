@@ -19,6 +19,7 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 | `dados/epocas.json` | O que muda no futebol em cada ano: notas táticas e notícias. |
 | `dados/treinos.json`, `dados/listas.json` | Treinos da semana; quem foi líbero e que goleiro aparece nos pênaltis. |
 | `dados/jogo.json` | O número da versão. |
+| `dados/ranking.json` | Os 60 clubes por ordem em 1995; é daqui que saem as seis divisões de uma carreira nova. |
 | `dados/sugestoes.json` | As sugestões já decididas; são apagadas da lista na montagem seguinte. |
 | `api/sugestao.mjs` | Recebe as sugestões de quem joga, sem guardar quem mandou. |
 | `fonte/` | O jogo: a página, o estilo e, em `fonte/jogo/`, uma parte por assunto, montadas por ordem de número. |

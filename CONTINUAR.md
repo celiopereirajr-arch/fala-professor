@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **9.8** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.0** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -35,9 +35,12 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Jogador sem pé conhecido: destro só quando o Celito mandou (os quatro da 9.5).
 - Pessoal, de portfólio, sem fins comerciais. Um repositório por jogo.
 
-## O que falta
+## Línguas
 
-- **Línguas:** por último, e só depois que o Celito aprovar o texto em português.
+- Sete, além do português: as dos países dos 60 clubes (Escócia no inglês, Argentina no espanhol). Outras só se houver demanda. O SBO tem mais línguas, e o motor aqui veio dele.
+- Texto novo ou mudado no jogo: pôr a frase em `dados/idiomas/pt.json` e a tradução nas sete. O `montar.mjs` avisa do que falta e recusa marca trocada. Frase em duas partes na tela (com negrito no meio) são duas entradas.
+- `ferramentas/testes/linguas.py <língua> [temporadas] [clube] [largura]` percorre o jogo e lista o que ficou em português. Nomes e palavras iguais nas duas línguas aparecem na lista e são normais.
+- As traduções não foram revistas por falantes nativos.
 
 ## Cuidados com fontes
 

@@ -64,6 +64,11 @@ const I=le('ideias.json'),IDEIA=Object.fromEntries(Object.entries(I.cartoes).map
 const seg=Object.values(I.segmentos).flat();if(seg.length!==Object.keys(IDEIA).length||seg.some(k=>!IDEIA[k]))mal('ideias.json: cada cartão tem de estar num segmento, e só num');
 const li=le('listas.json');for(const n of[...li.liberos,...li.goleiros_b])if(!J.some(p=>p.nome===n))console.log(`Aviso: listas.json fala de ${n}, que não está no jogo`);
 
+// ---------- línguas: dados/idiomas/<língua>.json liga cada frase em português à tradução; pt.json é a lista das frases
+const frases=le('idiomas/pt.json'),IDIOMAS={pt:frases},marcas=s=>(s.match(/\{\w?\d\}/g)||[]).map(x=>x.replace('o','d')).sort().join();
+for(const f of fs.readdirSync(R+'dados/idiomas').filter(f=>f!=='pt.json')){const t=le('idiomas/'+f);for(const k in t)if(!frases.includes(k))console.log(`Aviso: idiomas/${f}: "${k.slice(0,60)}" já não existe no jogo`);
+  IDIOMAS[f.slice(0,-5)]=frases.map(k=>{if(!t[k]){console.log(`Aviso: idiomas/${f}: falta traduzir "${k.slice(0,60)}"`);return''}if(marcas(k)!==marcas(t[k]))mal(`idiomas/${f}: "${k.slice(0,60)}" tem que manter as mesmas marcas {n1}, {d1}…`);return t[k]})}
+
 // ---------- desenhos
 const uri=f=>`data:image/${f.split('.').pop()};base64,${fs.readFileSync(R+'arte/'+f).toString('base64')}`,pasta=d=>Object.fromEntries(fs.readdirSync(R+'arte/'+d).filter(f=>/\.(webp|png|jpg)$/.test(f)).sort().map(f=>[f.replace(/\.\w+$/,''),uri(d+'/'+f)]));
 
@@ -71,7 +76,7 @@ if(erros.length){console.error(`O jogo não foi montado. ${erros.length} coisa(s
 
 const j=JSON.stringify,bl=l=>'`\n'+l.join('\n')+'\n`.trim().split(\'\\n\')';
 const dados=[`const BASE=${bl(BASE)}`,`NOVOS=${bl(NOVOS)}`,`POS=${bl(POS)}`,`NAC=${bl(NAC)}`,`PEP=${bl(PE)}`,`SUB=${j(SUB)}`,`APT=${j(APT)}`,`ESQ=${j(ESQ)}`,`TAT=${j(TAT)}`,`FATO=${j(FATO)}`,`TRE=${j(TRE)}`,`IDEIA=${j(IDEIA)}`,`SEGM=${j(I.segmentos)}`,`ABRIU=${j(ABRIU)}`,`LIBN=new Set(${j(li.liberos)})`,`BONB=new Set(${j(li.goleiros_b)})`,`PAB=new Set(${j(li.paises_goleiro_b)})`,`PAC=new Set(${j(li.paises_goleiro_c)})`,
-  `BAND=${j(uri('bandeiras.webp'))}`,`TREI=${j(clubes.map(c=>c.treinador))}`,`RANK=${j(RK)}`,`COR95=${j(((c)=>[c.muda,c.sai.map(([n,o,b,p,q])=>[n,o,b,p?L[p]:'',q])])(le("correcoes1995.json")))}`,`NTREI=${j(NTREI)}`,`FIMT=${j(FIMT)}`,`CONTR=${j(pasta('contratos'))}`,`GESTOR=${j(uri('gestor/escritorio.webp'))}`,`PENS70=${j(pasta('penaltis/ate-1997'))}`,`PENS98=${j(pasta('penaltis/desde-1998'))}`,`PENS70B=${j(pasta('goleiros/ate-1997-b'))}`,`PENS98B=${j(pasta('goleiros/desde-1998-b'))}`,`PENS98C=${j(pasta('goleiros/desde-1998-c'))}`,`ARB=${j(pasta('arbitros'))}`,`BANDS=${j(pasta('bandeirinhas'))}`,`VERM=${j(pasta('cartoes'))}`,`VERMT=${j(JSON.parse(txt('arte/cartoes/medidas.json')))}`].join(',\n')+';\n';
+  `BAND=${j(uri('bandeiras.webp'))}`,`TREI=${j(clubes.map(c=>c.treinador))}`,`RANK=${j(RK)}`,`COR95=${j(((c)=>[c.muda,c.sai.map(([n,o,b,p,q])=>[n,o,b,p?L[p]:'',q])])(le("correcoes1995.json")))}`,`NTREI=${j(NTREI)}`,`FIMT=${j(FIMT)}`,`IDIOMAS=${j(IDIOMAS)}`,`CONTR=${j(pasta('contratos'))}`,`GESTOR=${j(uri('gestor/escritorio.webp'))}`,`PENS70=${j(pasta('penaltis/ate-1997'))}`,`PENS98=${j(pasta('penaltis/desde-1998'))}`,`PENS70B=${j(pasta('goleiros/ate-1997-b'))}`,`PENS98B=${j(pasta('goleiros/desde-1998-b'))}`,`PENS98C=${j(pasta('goleiros/desde-1998-c'))}`,`ARB=${j(pasta('arbitros'))}`,`BANDS=${j(pasta('bandeirinhas'))}`,`VERM=${j(pasta('cartoes'))}`,`VERMT=${j(JSON.parse(txt('arte/cartoes/medidas.json')))}`].join(',\n')+';\n';
 const jogo=fs.readdirSync(R+'fonte/jogo').filter(f=>f.endsWith('.js')).sort().map(f=>txt('fonte/jogo/'+f)).join(''),troca=(t,o)=>t.replace(/@@([\w./-]+)@@/g,(m,k)=>o[k]??(k.startsWith('arte/')?txt(k).trim():(()=>{throw Error('Marca desconhecida: '+m)})()));
 const versao=le('jogo.json').versao,html=troca(txt('fonte/pagina.html'),{estilo:txt('fonte/estilo.css'),jogo:troca(jogo,{versao})});
 // publico/ é o site; claude/ é a mesma coisa para a página do Claude (sem ícones nem arquivos à parte)

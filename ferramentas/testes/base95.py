@@ -6,8 +6,8 @@ def le(d):
     h=open(d+'/index.html').read();assert h.count("\ndocument.addEventListener('visib")==1;return h.replace("\ndocument.addEventListener('visib",X),open(d+'/dados.js').read()
 import os
 NOVO=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../claude');VELHO='/tmp/fp_velha/claude'
-def abre(p,d=NOVO,w=390,h=844,scheme='light',cur=None):
-    b=p.chromium.launch(executable_path=glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome')[0]);c=b.new_context(viewport={'width':w,'height':h},color_scheme=scheme);g=c.new_page();cur=cur if cur is not None else [le(d)];g.er=[];g.on('pageerror',lambda e:(g.er.append(e.stack[:500]),print('ERR',e.stack[:500])))
+def abre(p,d=NOVO,w=390,h=844,scheme='light',cur=None,lingua='pt-BR'):
+    b=p.chromium.launch(executable_path=glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome')[0]);c=b.new_context(viewport={'width':w,'height':h},color_scheme=scheme,locale=lingua);g=c.new_page();cur=cur if cur is not None else [le(d)];g.er=[];g.on('pageerror',lambda e:(g.er.append(e.stack[:500]),print('ERR',e.stack[:500])))
     def rt(r):
         u=r.request.url
         if 'x.test' not in u:return r.abort()

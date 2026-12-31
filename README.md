@@ -20,6 +20,7 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 | `dados/treinos.json`, `dados/listas.json` | Treinos da semana; quem foi líbero e que goleiro aparece nos pênaltis. |
 | `dados/jogo.json` | O número da versão. |
 | `dados/ranking.json` | Os 60 clubes por ordem em 1995; é daqui que saem as seis divisões de uma carreira nova. |
+| `dados/idiomas/` | As línguas: `pt.json` é a lista das frases do jogo e cada outro arquivo liga a frase em português à tradução. |
 | `dados/sugestoes.json` | As sugestões já decididas; são apagadas da lista na montagem seguinte. |
 | `api/sugestao.mjs` | Recebe as sugestões de quem joga, sem guardar quem mandou. |
 | `fonte/` | O jogo: a página, o estilo e, em `fonte/jogo/`, uma parte por assunto, montadas por ordem de número. |
@@ -52,6 +53,14 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 **O que muda numa carreira já começada:** posição, pé e país valem logo. Força, idade e jogadores novos de 1995 só valem em carreiras novas, porque cada carreira guarda o seu próprio elenco. As revelações de um ano entram em qualquer carreira que ainda não chegou lá.
 
 **Não mude a ordem dos clubes:** as carreiras salvas dependem dela.
+
+## Línguas
+
+O jogo é escrito em português e traduzido na hora de aparecer na tela: inglês, espanhol, francês, italiano, alemão, holandês e turco, as línguas dos países dos 60 clubes. As carreiras são guardadas sempre em português, então dá para trocar de língua no meio.
+
+Para corrigir uma tradução, mude só o texto da direita em `dados/idiomas/<língua>.json`. As marcas entre chaves podem trocar de lugar, mas têm que ficar todas: `{n1}` é um nome, `{d1}` um número, `{m1}` um valor em dinheiro, `{1}` um trecho também traduzido. `{o1}` escreve o número `{d1}` como ordinal, em inglês e francês.
+
+Para acrescentar uma língua: o arquivo dela em `dados/idiomas/` e o nome em `LINGUAS` e `MOEDA`, em `fonte/jogo/01b-idiomas.js`.
 
 ## Montar no computador
 

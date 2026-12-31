@@ -16,7 +16,7 @@ const grava=(i,j)=>{try{localStorage.setItem(LK(i),j);return true}catch(e){}
  // Sem espaço: com conta, as outras carreiras estão na nuvem e podem sair daqui
  if(cloudOK)try{CS.forEach(c=>c.id!==i&&!fila[c.id]&&localStorage.removeItem(LK(c.id)));localStorage.setItem(LK(i),j);return true}catch(e){}return false};
 function daqui(){const t={};try{for(let n=0;n<localStorage.length;n++){const k=localStorage.key(n),i=k===KEY?'carreira':k.startsWith(KEY+':')?k.slice(KEY.length+1):null;if(!i)continue;try{const j=localStorage.getItem(k),o=JSON.parse(j);if(!o)continue;if(o.del)t[i]=o.ts;else poe(i,j)}catch(e){}}}catch(e){}return t}
-const quando=t=>t?new Date(t).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
+const quando=t=>t?new Date(t).toLocaleString(LTAG(),{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
 const LOGO=`@@arte/logo.svg@@`,ICO=`@@arte/logo-icone.svg@@`;
 const TMS={claro:'Claro',escuro:'Escuro',classic:'Classic'};let tema='classic';try{const t=localStorage.getItem(KEY+'tema');if(TMS[t])tema=t}catch(e){}
 const temaUI=(x='')=>`<div class="tms${x}" role="group" aria-label="Tema">${Object.entries(TMS).map(([k,n])=>`<button data-a="tema" data-v="${k}" aria-pressed="${tema===k}">${n}</button>`).join('')}</div>`;

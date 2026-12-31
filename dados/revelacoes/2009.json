@@ -13,7 +13,7 @@
   {"clube": "Blackburn", "nome": "Nikola Kalinić", "linha": "A", "forca": 77, "idade": 21, "potencial": 83, "posicao": "CA", "pe": "os dois", "pais": "Croácia"},
   {"clube": "Sevilla", "nome": "Álvaro Negredo", "linha": "A", "forca": 82, "idade": 24, "potencial": 85, "posicao": "CA", "pe": "esquerdo"},
   {"clube": "Zaragoza", "nome": "Ander Herrera", "linha": "M", "forca": 76, "idade": 20, "potencial": 85, "posicao": "MC", "tambem": ["MO", "VOL"], "pe": "direito"},
-  {"clube": "Guarani", "nome": "Ricardo Xavier", "linha": "A", "forca": 75, "idade": 31, "potencial": 75},
+  {"clube": "Guarani", "nome": "Ricardo Xavier", "linha": "A", "forca": 75, "idade": 31, "potencial": 75, "pe": "direito"},
   {"clube": "Santos", "nome": "Neymar", "linha": "A", "forca": 78, "idade": 17, "potencial": 96, "posicao": "PE", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Bayern", "nome": "Thomas Müller", "linha": "A", "forca": 80, "idade": 19, "potencial": 93, "posicao": "SA", "tambem": ["MO", "MD", "PD", "CA"], "pe": "direito"},
   {"clube": "Bayern", "nome": "Alaba", "linha": "D", "forca": 74, "idade": 17, "potencial": 92, "posicao": "ZAG", "tambem": ["LE", "VOL"], "pe": "esquerdo", "pais": "Áustria"},
@@ -49,7 +49,7 @@
   {"clube": "Santos", "nome": "André Felipe", "linha": "A", "forca": 75, "idade": 18, "potencial": 80, "posicao": "CA", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Caio Canedo", "linha": "A", "forca": 73, "idade": 19, "potencial": 77, "posicao": "CA", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Henrique Pacheco", "linha": "M", "forca": 78, "idade": 24, "potencial": 80, "posicao": "VOL", "pe": "direito"},
-  {"clube": "Boca Juniors", "nome": "Marino", "linha": "M", "forca": 73, "idade": 20, "potencial": 77, "posicao": "MO"},
+  {"clube": "Boca Juniors", "nome": "Marino", "linha": "M", "forca": 73, "idade": 20, "potencial": 77, "posicao": "MO", "pe": "direito"},
   {"clube": "Parma", "nome": "Mirante", "linha": "G", "forca": 78, "idade": 26, "potencial": 81, "pe": "direito"}
  ]
 }

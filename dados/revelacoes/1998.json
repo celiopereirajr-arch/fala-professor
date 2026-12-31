@@ -9,7 +9,7 @@
   {"clube": "Fluminense", "nome": "Paulo César", "linha": "D", "forca": 76, "idade": 19, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Júlio César", "linha": "G", "forca": 74, "idade": 18, "potencial": 93, "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Dimba", "linha": "A", "forca": 78, "idade": 24, "potencial": 79, "posicao": "CA", "pe": "direito"},
-  {"clube": "Cruzeiro", "nome": "Gustavo", "linha": "D", "forca": 77, "idade": 18, "potencial": 77, "posicao": "ZAG"},
+  {"clube": "Cruzeiro", "nome": "Gustavo", "linha": "D", "forca": 77, "idade": 18, "potencial": 77, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Grêmio", "nome": "Scheidt", "linha": "D", "forca": 76, "idade": 22, "potencial": 80, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Sporting", "nome": "Leandro", "linha": "D", "forca": 77, "idade": 18, "potencial": 79, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito", "pais": "Brasil"},
   {"clube": "Cruzeiro", "nome": "Marcelo Batatais", "linha": "D", "forca": 75, "idade": 24, "potencial": 76, "posicao": "ZAG", "pe": "direito"},
@@ -32,7 +32,7 @@
   {"clube": "Chelsea", "nome": "Cudicini", "linha": "G", "forca": 84, "idade": 24, "potencial": 85, "pe": "direito", "pais": "Itália"},
   {"clube": "Marseille", "nome": "Makélélé", "linha": "M", "forca": 83, "idade": 25, "potencial": 90, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Liverpool", "nome": "Gerrard", "linha": "M", "forca": 74, "idade": 18, "potencial": 95, "posicao": "MC", "tambem": ["MO", "VOL"], "pe": "direito"},
-  {"clube": "West Ham", "nome": "Rebrov", "linha": "A", "forca": 74, "idade": 24, "potencial": 77, "posicao": "SA", "pais": "Ucrânia"},
+  {"clube": "West Ham", "nome": "Rebrov", "linha": "A", "forca": 74, "idade": 24, "potencial": 77, "posicao": "SA", "pe": "direito", "pais": "Ucrânia"},
   {"clube": "Celtic", "nome": "Viduka", "linha": "A", "forca": 80, "idade": 22, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "Austrália"},
   {"clube": "Porto", "nome": "Nuno", "linha": "G", "forca": 76, "idade": 24, "potencial": 77, "pe": "direito"},
   {"clube": "Ajax", "nome": "McCarthy", "linha": "A", "forca": 81, "idade": 20, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "África do Sul"},
@@ -74,7 +74,7 @@
   {"clube": "Palmeiras", "nome": "Alex", "linha": "M", "forca": 80, "idade": 20, "potencial": 90, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Cruzeiro", "nome": "Fábio Júnior", "linha": "A", "forca": 79, "idade": 20, "potencial": 85, "posicao": "SA", "pe": "direito"},
   {"clube": "PSG", "nome": "Okocha", "linha": "M", "forca": 86, "idade": 25, "potencial": 87, "posicao": "MO", "tambem": ["MC"], "pe": "direito", "pais": "Nigéria"},
-  {"clube": "PSG", "nome": "Laspalles", "linha": "D", "forca": 76, "idade": 26, "potencial": 78, "posicao": "LD"},
+  {"clube": "PSG", "nome": "Laspalles", "linha": "D", "forca": 76, "idade": 26, "potencial": 78, "posicao": "LD", "pe": "direito"},
   {"clube": "Blackburn", "nome": "Dunn", "linha": "M", "forca": 76, "idade": 18, "potencial": 84, "posicao": "MC", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Feyenoord", "nome": "Paauwe", "linha": "D", "forca": 78, "idade": 21, "potencial": 81, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Feyenoord", "nome": "Bonaventure Kalou", "linha": "A", "forca": 77, "idade": 20, "potencial": 83, "posicao": "PD", "pe": "direito", "pais": "Costa do Marfim"},
@@ -89,7 +89,7 @@
   {"clube": "Boca Juniors", "nome": "Serna", "linha": "M", "forca": 83, "idade": 30, "potencial": 84, "posicao": "VOL", "pe": "esquerdo", "pais": "Colômbia"},
   {"clube": "Boca Juniors", "nome": "Battaglia", "linha": "M", "forca": 77, "idade": 18, "potencial": 83, "posicao": "VOL", "tambem": ["MC", "MD"], "pe": "direito"},
   {"clube": "Werder Bremen", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 25, "potencial": 88, "posicao": "CA", "pe": "esquerdo", "pais": "Brasil"},
-  {"clube": "Valencia", "nome": "Ilie", "linha": "A", "forca": 85, "idade": 24, "potencial": 87, "posicao": "SA", "tambem": ["CA"], "pais": "Romênia"},
+  {"clube": "Valencia", "nome": "Ilie", "linha": "A", "forca": 85, "idade": 24, "potencial": 87, "posicao": "SA", "tambem": ["CA"], "pe": "direito", "pais": "Romênia"},
   {"clube": "Vasco", "nome": "Henrique", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "ZAG", "pe": "direito"}
  ]
 }

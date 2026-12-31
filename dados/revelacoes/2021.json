@@ -7,7 +7,7 @@
   {"clube": "Feyenoord", "nome": "Marcus Pedersen", "linha": "D", "forca": 75, "idade": 21, "potencial": 79, "posicao": "LD", "tambem": ["MD"], "pe": "direito", "pais": "Noruega"},
   {"clube": "Sevilla", "nome": "Thomas Delaney", "linha": "M", "forca": 79, "idade": 29, "potencial": 79, "posicao": "MC", "tambem": ["VOL", "ME"], "pe": "esquerdo", "pais": "Dinamarca"},
   {"clube": "Zaragoza", "nome": "Alejandro Francés", "linha": "D", "forca": 74, "idade": 18, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Guarani", "nome": "Régis Augusto", "linha": "M", "forca": 75, "idade": 31, "potencial": 75, "posicao": "MO"},
+  {"clube": "Guarani", "nome": "Régis Augusto", "linha": "M", "forca": 75, "idade": 31, "potencial": 75, "posicao": "MO", "pe": "direito"},
   {"clube": "Guarani", "nome": "Bruno Sávio", "linha": "A", "forca": 75, "idade": 27, "potencial": 76, "pe": "direito"},
   {"clube": "Barcelona", "nome": "Gavi", "linha": "M", "forca": 77, "idade": 17, "potencial": 89, "posicao": "MC", "tambem": ["MO"], "pe": "direito"},
   {"clube": "Barcelona", "nome": "Alejandro Balde", "linha": "D", "forca": 73, "idade": 17, "potencial": 86, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo"},

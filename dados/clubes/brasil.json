@@ -39,9 +39,9 @@
    {"nome": "Marcelinho Paulista", "linha": "M", "forca": 75, "idade": 21, "potencial": 77, "posicao": "VOL", "pe": "direito"},
    {"nome": "Marques", "linha": "A", "forca": 78, "idade": 22, "potencial": 85, "posicao": "PE", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Tupãzinho", "linha": "A", "forca": 77, "idade": 26, "potencial": 78, "posicao": "SA", "pe": "direito"},
-   {"nome": "Maizena", "linha": "G", "forca": 73, "idade": 27},
+   {"nome": "Maizena", "linha": "G", "forca": 73, "idade": 27, "pe": "direito"},
    {"nome": "Hermes", "linha": "M", "forca": 70, "idade": 20, "potencial": 72, "posicao": "VOL", "pe": "direito"},
-   {"nome": "Wilson", "linha": "G", "forca": 73, "idade": 37}
+   {"nome": "Wilson", "linha": "G", "forca": 73, "idade": 37, "pe": "direito"}
   ]},
   {"nome": "São Paulo", "cores": ["#ffffff", "#d01c1f"], "lugares": 75000, "treinador": "Telê Santana", "jogadores": [
    {"nome": "Zetti", "linha": "G", "forca": 84, "idade": 30, "pe": "direito"},
@@ -64,7 +64,7 @@
    {"nome": "Dodô", "linha": "A", "forca": 71, "idade": 21, "potencial": 85, "posicao": "CA", "pe": "direito"}
   ]},
   {"nome": "Santos", "cores": ["#ffffff", "#222222"], "lugares": 20000, "treinador": "Joãozinho Rosa", "jogadores": [
-   {"nome": "Edinho Nascimento", "linha": "G", "forca": 79, "idade": 25, "potencial": 80},
+   {"nome": "Edinho Nascimento", "linha": "G", "forca": 79, "idade": 25, "potencial": 80, "pe": "direito"},
    {"nome": "Marquinhos Capixaba", "linha": "D", "forca": 75, "idade": 29, "posicao": "LD", "pe": "direito"},
    {"nome": "Ronaldo Marconato", "linha": "D", "forca": 74, "idade": 21, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Narciso", "linha": "D", "forca": 78, "idade": 21, "potencial": 80, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito"},
@@ -79,12 +79,12 @@
    {"nome": "Macedo", "linha": "A", "forca": 77, "idade": 25, "potencial": 78, "posicao": "PD", "pe": "direito"},
    {"nome": "Camanducaia", "linha": "A", "forca": 75, "idade": 20, "potencial": 78, "posicao": "PD", "pe": "direito"},
    {"nome": "Whelliton", "linha": "A", "forca": 74, "idade": 22, "potencial": 76, "posicao": "CA", "pe": "direito"},
-   {"nome": "Gilberto", "linha": "G", "forca": 73, "idade": 26, "potencial": 75},
-   {"nome": "Robson", "linha": "G", "forca": 73, "idade": 24, "potencial": 75}
+   {"nome": "Gilberto", "linha": "G", "forca": 73, "idade": 26, "potencial": 75, "pe": "direito"},
+   {"nome": "Robson", "linha": "G", "forca": 73, "idade": 24, "potencial": 75, "pe": "direito"}
   ]},
   {"nome": "Guarani", "cores": ["#0f8a3c", "#ffffff"], "lugares": 29000, "treinador": "Pepe", "jogadores": [
-   {"nome": "Narciso", "linha": "G", "forca": 75, "idade": 29},
-   {"nome": "Hiran", "linha": "G", "forca": 74, "idade": 24, "potencial": 76},
+   {"nome": "Narciso", "linha": "G", "forca": 75, "idade": 29, "pe": "direito"},
+   {"nome": "Hiran", "linha": "G", "forca": 74, "idade": 24, "potencial": 76, "pe": "direito"},
    {"nome": "Carlinhos", "linha": "D", "forca": 75, "idade": 21, "potencial": 78, "posicao": "LD", "pe": "direito"},
    {"nome": "Jorge Luiz", "linha": "D", "forca": 75, "idade": 26, "potencial": 76, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Cláudio", "linha": "D", "forca": 74, "idade": 23, "potencial": 76, "posicao": "ZAG", "pe": "esquerdo"},
@@ -97,15 +97,15 @@
    {"nome": "Amoroso", "linha": "A", "forca": 85, "idade": 21, "potencial": 91, "posicao": "SA", "tambem": ["MO", "CA"], "pe": "direito"},
    {"nome": "Luizão", "linha": "A", "forca": 80, "idade": 19, "potencial": 88, "posicao": "CA", "pe": "direito"},
    {"nome": "Aílton", "linha": "A", "forca": 74, "idade": 22, "potencial": 76, "posicao": "CA", "pe": "esquerdo"},
-   {"nome": "Pitarelli", "linha": "G", "forca": 73, "idade": 20, "potencial": 77},
-   {"nome": "Léo Percovich", "linha": "G", "forca": 73, "idade": 27, "pais": "Uruguai"},
+   {"nome": "Pitarelli", "linha": "G", "forca": 73, "idade": 20, "potencial": 77, "pe": "direito"},
+   {"nome": "Léo Percovich", "linha": "G", "forca": 73, "idade": 27, "pe": "direito", "pais": "Uruguai"},
    {"nome": "Ânderson Lima", "linha": "D", "forca": 74, "idade": 22, "potencial": 81, "posicao": "LD", "pe": "direito"},
    {"nome": "Fernando Diniz", "linha": "M", "forca": 72, "idade": 21, "potencial": 76, "posicao": "MO", "pe": "direito"},
    {"nome": "Neto", "linha": "M", "forca": 76, "idade": 29, "posicao": "MO", "pe": "esquerdo"}
   ]},
   {"nome": "Vasco", "cores": ["#111111", "#ffffff"], "lugares": 25000, "treinador": "Jair Pereira", "jogadores": [
    {"nome": "Carlos Germano", "linha": "G", "forca": 83, "idade": 25, "potencial": 85, "pe": "esquerdo"},
-   {"nome": "Márcio", "linha": "G", "forca": 72, "idade": 22, "potencial": 75},
+   {"nome": "Márcio", "linha": "G", "forca": 72, "idade": 22, "potencial": 75, "pe": "direito"},
    {"nome": "Pimentel", "linha": "D", "forca": 77, "idade": 22, "potencial": 79, "posicao": "LD", "pe": "direito"},
    {"nome": "Ricardo Rocha", "linha": "D", "forca": 82, "idade": 32, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
    {"nome": "Alex Pinho", "linha": "D", "forca": 74, "idade": 23, "potencial": 76, "posicao": "ZAG", "pe": "esquerdo"},
@@ -119,11 +119,11 @@
    {"nome": "Leonardo", "linha": "A", "forca": 76, "idade": 21, "potencial": 79, "posicao": "SA", "pe": "esquerdo"},
    {"nome": "Clóvis", "linha": "A", "forca": 74, "idade": 25, "potencial": 76, "posicao": "CA", "pe": "direito"},
    {"nome": "Gian", "linha": "A", "forca": 74, "idade": 21, "potencial": 77, "posicao": "SA", "pe": "esquerdo"},
-   {"nome": "Caetano", "linha": "G", "forca": 69, "idade": 22, "potencial": 73},
+   {"nome": "Caetano", "linha": "G", "forca": 69, "idade": 22, "potencial": 73, "pe": "direito"},
    {"nome": "Geovani", "linha": "M", "forca": 76, "idade": 31, "posicao": "MO", "pe": "direito"}
   ]},
   {"nome": "Flamengo", "cores": ["#c8102e", "#111111"], "lugares": 70000, "treinador": "Edinho", "jogadores": [
-   {"nome": "Paulo César Gusmão", "linha": "G", "forca": 77, "idade": 29},
+   {"nome": "Paulo César Gusmão", "linha": "G", "forca": 77, "idade": 29, "pe": "direito"},
    {"nome": "Roger", "linha": "G", "forca": 75, "idade": 23, "potencial": 77, "pe": "direito"},
    {"nome": "Luís Carlos Winck", "linha": "D", "forca": 77, "idade": 32, "posicao": "LD", "pe": "direito"},
    {"nome": "Lira", "linha": "D", "forca": 76, "idade": 28, "posicao": "LE", "pe": "esquerdo"},
@@ -144,8 +144,8 @@
    {"nome": "Aloísio Chulapa", "linha": "A", "forca": 69, "idade": 20, "potencial": 82, "posicao": "CA", "pe": "direito"}
   ]},
   {"nome": "Fluminense", "cores": ["#7a1631", "#0f6b43"], "lugares": 30000, "treinador": "Joel Santana", "jogadores": [
-   {"nome": "Wellerson", "linha": "G", "forca": 76, "idade": 24, "potencial": 78},
-   {"nome": "Ricardo Pinto", "linha": "G", "forca": 75, "idade": 30},
+   {"nome": "Wellerson", "linha": "G", "forca": 76, "idade": 24, "potencial": 78, "pe": "direito"},
+   {"nome": "Ricardo Pinto", "linha": "G", "forca": 75, "idade": 30, "pe": "direito"},
    {"nome": "Ronald", "linha": "D", "forca": 76, "idade": 28, "posicao": "LD", "pe": "direito"},
    {"nome": "Lima", "linha": "D", "forca": 76, "idade": 22, "potencial": 77, "posicao": "ZAG", "pe": "esquerdo"},
    {"nome": "Sorley", "linha": "D", "forca": 75, "idade": 22, "potencial": 79, "posicao": "ZAG", "pe": "direito"},
@@ -160,11 +160,11 @@
    {"nome": "Ézio", "linha": "A", "forca": 78, "idade": 29, "posicao": "CA", "pe": "direito"},
    {"nome": "Valdeir", "linha": "A", "forca": 74, "idade": 27, "posicao": "PD", "pe": "direito"},
    {"nome": "Vampeta", "linha": "M", "forca": 74, "idade": 21, "potencial": 85, "posicao": "VOL", "tambem": ["MC", "LD"], "pe": "direito"},
-   {"nome": "Nei", "linha": "G", "forca": 73, "idade": 23}
+   {"nome": "Nei", "linha": "G", "forca": 73, "idade": 23, "pe": "direito"}
   ]},
   {"nome": "Botafogo", "cores": ["#111111", "#ffffff"], "lugares": 30000, "treinador": "Paulo Autuori", "jogadores": [
-   {"nome": "Wágner", "linha": "G", "forca": 82, "idade": 26, "potencial": 83},
-   {"nome": "Carlão", "linha": "G", "forca": 73, "idade": 25, "potencial": 74},
+   {"nome": "Wágner", "linha": "G", "forca": 82, "idade": 26, "potencial": 83, "pe": "direito"},
+   {"nome": "Carlão", "linha": "G", "forca": 73, "idade": 25, "potencial": 74, "pe": "direito"},
    {"nome": "Wilson Goiano", "linha": "D", "forca": 77, "idade": 26, "potencial": 78, "posicao": "LD", "pe": "direito"},
    {"nome": "Wilson Gottardo", "linha": "D", "forca": 81, "idade": 32, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Gonçalves", "linha": "D", "forca": 83, "idade": 29, "posicao": "ZAG", "pe": "direito"},
@@ -199,7 +199,7 @@
    {"nome": "Roberto Gaúcho", "linha": "A", "forca": 78, "idade": 27, "posicao": "PE", "pe": "esquerdo"},
    {"nome": "Dinei", "linha": "A", "forca": 77, "idade": 24, "potencial": 79, "posicao": "CA", "pe": "direito"},
    {"nome": "Harlei", "linha": "G", "forca": 72, "idade": 23, "potencial": 82, "pe": "direito"},
-   {"nome": "William Andem", "linha": "G", "forca": 73, "idade": 27, "pais": "Camarões"},
+   {"nome": "William Andem", "linha": "G", "forca": 73, "idade": 27, "pe": "direito", "pais": "Camarões"},
    {"nome": "Serginho", "linha": "D", "forca": 73, "idade": 24, "potencial": 75, "posicao": "LE", "pe": "esquerdo"}
   ]},
   {"nome": "Atlético-MG", "cores": ["#111111", "#ffffff"], "lugares": 70000, "treinador": "Procópio Cardoso", "jogadores": [
@@ -220,11 +220,11 @@
    {"nome": "Euller", "linha": "A", "forca": 82, "idade": 24, "potencial": 85, "posicao": "SA", "pe": "direito"},
    {"nome": "Reinaldo", "linha": "A", "forca": 75, "idade": 19, "potencial": 78, "posicao": "CA", "pe": "direito"},
    {"nome": "Clayton", "linha": "A", "forca": 70, "idade": 19, "potencial": 76, "posicao": "PE", "pe": "esquerdo"},
-   {"nome": "Humberto", "linha": "G", "forca": 70, "idade": 22, "potencial": 73}
+   {"nome": "Humberto", "linha": "G", "forca": 70, "idade": 22, "potencial": 73, "pe": "direito"}
   ]},
   {"nome": "Grêmio", "cores": ["#2a8fd0", "#111111"], "lugares": 50000, "treinador": "Luiz Felipe Scolari", "jogadores": [
    {"nome": "Danrlei", "linha": "G", "forca": 82, "idade": 22, "potencial": 85, "pe": "direito"},
-   {"nome": "Murilo", "linha": "G", "forca": 72, "idade": 25, "potencial": 73},
+   {"nome": "Murilo", "linha": "G", "forca": 72, "idade": 25, "potencial": 73, "pe": "direito"},
    {"nome": "Arce", "linha": "D", "forca": 85, "idade": 24, "potencial": 89, "posicao": "LD", "tambem": ["MD"], "ala": true, "pe": "direito", "pais": "Paraguai"},
    {"nome": "Rivarola", "linha": "D", "forca": 83, "idade": 30, "posicao": "ZAG", "pe": "direito", "pais": "Paraguai"},
    {"nome": "Adílson", "linha": "D", "forca": 83, "idade": 27, "posicao": "ZAG", "pe": "direito"},
@@ -243,7 +243,7 @@
    {"nome": "Scheidt", "linha": "D", "forca": 71, "idade": 19, "potencial": 81, "posicao": "ZAG", "pe": "esquerdo"}
   ]},
   {"nome": "Internacional", "cores": ["#d0121b", "#ffffff"], "lugares": 55000, "treinador": "Abel Braga", "jogadores": [
-   {"nome": "Goycochea", "linha": "G", "forca": 80, "idade": 31, "pais": "Argentina"},
+   {"nome": "Goycochea", "linha": "G", "forca": 80, "idade": 31, "pe": "direito", "pais": "Argentina"},
    {"nome": "André", "linha": "G", "forca": 76, "idade": 23, "potencial": 78, "pe": "direito"},
    {"nome": "Argel", "linha": "D", "forca": 76, "idade": 20, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Gamarra", "linha": "D", "forca": 82, "idade": 24, "potencial": 92, "posicao": "ZAG", "pe": "direito", "pais": "Paraguai"},
@@ -257,7 +257,7 @@
    {"nome": "Mazinho Loyola", "linha": "A", "forca": 76, "idade": 27, "posicao": "PD", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Nando", "linha": "A", "forca": 74, "idade": 26, "potencial": 75, "posicao": "CA", "pe": "direito"},
    {"nome": "Christian", "linha": "A", "forca": 73, "idade": 20, "potencial": 85, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-   {"nome": "César Silva", "linha": "G", "forca": 73, "idade": 29},
+   {"nome": "César Silva", "linha": "G", "forca": 73, "idade": 29, "pe": "direito"},
    {"nome": "César Prates", "linha": "D", "forca": 73, "idade": 20, "potencial": 80, "posicao": "LD", "tambem": ["LE"], "pe": "direito"},
    {"nome": "Vinícius", "linha": "D", "forca": 71, "idade": 18, "potencial": 80, "posicao": "ZAG", "pe": "esquerdo"}
   ]}

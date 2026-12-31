@@ -45,8 +45,8 @@
   {"clube": "Feyenoord", "nome": "Tjark Ernst", "linha": "G", "forca": 79, "idade": 23, "potencial": 83, "pe": "direito", "pais": "Alemanha"},
   {"clube": "Feyenoord", "nome": "Nacho Ferri", "linha": "A", "forca": 77, "idade": 21, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Espanha"},
   {"clube": "Feyenoord", "nome": "Gjivai Zechiël", "linha": "M", "forca": 77, "idade": 22, "potencial": 82, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
-  {"clube": "Porto", "nome": "Tiago Silva", "linha": "M", "forca": 73, "idade": 19, "potencial": 81, "posicao": "MC"},
-  {"clube": "Porto", "nome": "Eirik Granaas", "linha": "M", "forca": 70, "idade": 16, "potencial": 84, "posicao": "MC", "pais": "Noruega"},
+  {"clube": "Porto", "nome": "Tiago Silva", "linha": "M", "forca": 73, "idade": 19, "potencial": 81, "posicao": "MC", "pe": "direito"},
+  {"clube": "Porto", "nome": "Eirik Granaas", "linha": "M", "forca": 70, "idade": 16, "potencial": 84, "posicao": "MC", "pe": "direito", "pais": "Noruega"},
   {"clube": "Benfica", "nome": "Jakub Kamiński", "linha": "A", "forca": 80, "idade": 24, "potencial": 82, "posicao": "PE", "pe": "direito", "pais": "Polônia"},
   {"clube": "Sporting", "nome": "Rodrigo Zalazar", "linha": "M", "forca": 83, "idade": 26, "potencial": 84, "posicao": "MO", "pe": "direito", "pais": "Uruguai"},
   {"clube": "Sporting", "nome": "Silas Andersen", "linha": "M", "forca": 77, "idade": 22, "potencial": 82, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Dinamarca"},
@@ -55,12 +55,12 @@
   {"clube": "River Plate", "nome": "Tobías Andrada", "linha": "M", "forca": 73, "idade": 19, "potencial": 81, "posicao": "VOL", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Eduardo Conceição", "linha": "A", "forca": 71, "idade": 16, "potencial": 88, "posicao": "PE", "pe": "direito"},
   {"clube": "Palmeiras", "nome": "Riquelme Fillipi", "linha": "A", "forca": 74, "idade": 19, "potencial": 83, "posicao": "PE", "pe": "direito"},
-  {"clube": "Corinthians", "nome": "André Luiz", "linha": "M", "forca": 78, "idade": 20, "potencial": 85, "posicao": "MC"},
+  {"clube": "Corinthians", "nome": "André Luiz", "linha": "M", "forca": 78, "idade": 20, "potencial": 85, "posicao": "MC", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Jean Carlos", "linha": "M", "forca": 70, "idade": 16, "potencial": 84, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Cruzeiro", "nome": "Otávio", "linha": "G", "forca": 76, "idade": 20, "potencial": 83, "pe": "direito"},
   {"clube": "Botafogo", "nome": "Kadir Barría", "linha": "A", "forca": 74, "idade": 19, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Panamá"},
   {"clube": "Flamengo", "nome": "Douglas Telles", "linha": "A", "forca": 71, "idade": 18, "potencial": 79, "posicao": "CA", "pe": "esquerdo"},
-  {"clube": "Atlético-MG", "nome": "Gabriel Veneno", "linha": "A", "forca": 70, "idade": 17, "potencial": 82, "posicao": "CA"},
-  {"clube": "São Paulo", "nome": "Pedro Ferreira", "linha": "M", "forca": 72, "idade": 19, "potencial": 80, "posicao": "MC"}
+  {"clube": "Atlético-MG", "nome": "Gabriel Veneno", "linha": "A", "forca": 70, "idade": 17, "potencial": 82, "posicao": "CA", "pe": "direito"},
+  {"clube": "São Paulo", "nome": "Pedro Ferreira", "linha": "M", "forca": 72, "idade": 19, "potencial": 80, "posicao": "MC", "pe": "direito"}
  ]
 }

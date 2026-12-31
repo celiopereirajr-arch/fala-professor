@@ -3,7 +3,7 @@
  "clubes": [
   {"nome": "Milan", "cores": ["#c4161c", "#111111"], "lugares": 85000, "treinador": "Fabio Capello", "jogadores": [
    {"nome": "Sebastiano Rossi", "linha": "G", "forca": 88, "idade": 31, "pe": "direito"},
-   {"nome": "Ielpo", "linha": "G", "forca": 77, "idade": 32},
+   {"nome": "Ielpo", "linha": "G", "forca": 77, "idade": 32, "pe": "direito"},
    {"nome": "Baresi", "linha": "D", "forca": 90, "idade": 35, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Maldini", "linha": "D", "forca": 95, "idade": 27, "posicao": "LE", "tambem": ["ZAG"], "pe": "os dois"},
    {"nome": "Costacurta", "linha": "D", "forca": 89, "idade": 29, "posicao": "ZAG", "pe": "direito"},
@@ -48,7 +48,7 @@
   ]},
   {"nome": "Inter", "cores": ["#0b4ea2", "#111111"], "lugares": 85000, "treinador": "Ottavio Bianchi", "jogadores": [
    {"nome": "Pagliuca", "linha": "G", "forca": 90, "idade": 28, "pe": "direito"},
-   {"nome": "Landucci", "linha": "G", "forca": 76, "idade": 31},
+   {"nome": "Landucci", "linha": "G", "forca": 76, "idade": 31, "pe": "direito"},
    {"nome": "Bergomi", "linha": "D", "forca": 85, "idade": 31, "posicao": "LD", "tambem": ["ZAG"], "pe": "direito"},
    {"nome": "Javier Zanetti", "linha": "D", "forca": 82, "idade": 21, "potencial": 94, "posicao": "LD", "tambem": ["MD"], "ala": true, "pe": "direito", "pais": "Argentina"},
    {"nome": "Festa", "linha": "D", "forca": 81, "idade": 26, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
@@ -67,8 +67,8 @@
    {"nome": "Cinetti", "linha": "M", "forca": 69, "idade": 21, "potencial": 73, "posicao": "MC", "pe": "direito"}
   ]},
   {"nome": "Lazio", "cores": ["#7cc3ec", "#ffffff"], "lugares": 80000, "treinador": "Zdeněk Zeman", "jogadores": [
-   {"nome": "Marchegiani", "linha": "G", "forca": 87, "idade": 29},
-   {"nome": "Orsi", "linha": "G", "forca": 74, "idade": 36},
+   {"nome": "Marchegiani", "linha": "G", "forca": 87, "idade": 29, "pe": "direito"},
+   {"nome": "Orsi", "linha": "G", "forca": 74, "idade": 36, "pe": "direito"},
    {"nome": "Nesta", "linha": "D", "forca": 81, "idade": 19, "potencial": 96, "posicao": "ZAG", "tambem": ["LE"], "pe": "direito"},
    {"nome": "Negro", "linha": "D", "forca": 80, "idade": 23, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Chamot", "linha": "D", "forca": 84, "idade": 26, "potencial": 86, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "esquerdo", "pais": "Argentina"},
@@ -86,7 +86,7 @@
    {"nome": "Esposito", "linha": "A", "forca": 74, "idade": 23, "potencial": 76, "posicao": "PD", "pe": "os dois"}
   ]},
   {"nome": "Roma", "cores": ["#8e1f2f", "#f2b01e"], "lugares": 80000, "treinador": "Carlo Mazzone", "jogadores": [
-   {"nome": "Cervone", "linha": "G", "forca": 81, "idade": 32},
+   {"nome": "Cervone", "linha": "G", "forca": 81, "idade": 32, "pe": "direito"},
    {"nome": "Sterchele", "linha": "G", "forca": 74, "idade": 25, "potencial": 75, "pe": "direito"},
    {"nome": "Aldair", "linha": "D", "forca": 90, "idade": 29, "posicao": "ZAG", "tambem": ["LE"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Carboni", "linha": "D", "forca": 80, "idade": 30, "posicao": "LE", "pe": "esquerdo"},
@@ -102,7 +102,7 @@
    {"nome": "Totti", "linha": "A", "forca": 80, "idade": 18, "potencial": 96, "posicao": "SA", "tambem": ["MO", "CA"], "pe": "os dois"},
    {"nome": "Balbo", "linha": "A", "forca": 87, "idade": 29, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Argentina"},
    {"nome": "Fonseca", "linha": "A", "forca": 85, "idade": 25, "potencial": 86, "posicao": "CA", "tambem": ["PE", "PD", "SA"], "pe": "esquerdo", "pais": "Uruguai"},
-   {"nome": "Di Magno", "linha": "G", "forca": 66, "idade": 21, "potencial": 70}
+   {"nome": "Di Magno", "linha": "G", "forca": 66, "idade": 21, "potencial": 70, "pe": "direito"}
   ]},
   {"nome": "Parma", "cores": ["#f7d117", "#1c4ea0"], "lugares": 27000, "treinador": "Nevio Scala", "jogadores": [
    {"nome": "Bucci", "linha": "G", "forca": 84, "idade": 26, "potencial": 85, "pe": "direito"},
@@ -124,12 +124,12 @@
    {"nome": "Asprilla", "linha": "A", "forca": 87, "idade": 25, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito", "pais": "Colômbia"},
    {"nome": "Filippo Inzaghi", "linha": "A", "forca": 78, "idade": 22, "potencial": 93, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Melli", "linha": "A", "forca": 80, "idade": 25, "potencial": 81, "posicao": "CA", "pe": "direito"},
-   {"nome": "Nista", "linha": "G", "forca": 73, "idade": 29},
+   {"nome": "Nista", "linha": "G", "forca": 73, "idade": 29, "pe": "direito"},
    {"nome": "Brambilla", "linha": "M", "forca": 74, "idade": 22, "potencial": 78, "posicao": "MC", "pe": "direito"}
   ]},
   {"nome": "Fiorentina", "cores": ["#5b2d8e", "#ffffff"], "lugares": 46000, "treinador": "Claudio Ranieri", "jogadores": [
    {"nome": "Toldo", "linha": "G", "forca": 84, "idade": 23, "potencial": 92, "pe": "direito"},
-   {"nome": "Mareggini", "linha": "G", "forca": 75, "idade": 28},
+   {"nome": "Mareggini", "linha": "G", "forca": 75, "idade": 28, "pe": "direito"},
    {"nome": "Márcio Santos", "linha": "D", "forca": 81, "idade": 25, "potencial": 82, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Amoruso", "linha": "D", "forca": 79, "idade": 24, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Padalino", "linha": "D", "forca": 79, "idade": 23, "posicao": "ZAG", "pe": "direito"},
@@ -148,7 +148,7 @@
   ]},
   {"nome": "Napoli", "cores": ["#1a8fd6", "#ffffff"], "lugares": 76000, "treinador": "Vujadin Boškov", "jogadores": [
    {"nome": "Taglialatela", "linha": "G", "forca": 83, "idade": 26, "potencial": 84, "pe": "direito"},
-   {"nome": "Di Fusco", "linha": "G", "forca": 74, "idade": 34},
+   {"nome": "Di Fusco", "linha": "G", "forca": 74, "idade": 34, "pe": "direito"},
    {"nome": "Ayala", "linha": "D", "forca": 82, "idade": 22, "potencial": 93, "posicao": "ZAG", "pe": "direito", "pais": "Argentina"},
    {"nome": "Roberto Cruz", "linha": "D", "forca": 82, "idade": 31, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Colonnese", "linha": "D", "forca": 78, "idade": 24, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
@@ -164,11 +164,11 @@
    {"nome": "Di Napoli", "linha": "A", "forca": 77, "idade": 21, "potencial": 80, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo"},
    {"nome": "Imbriani", "linha": "A", "forca": 74, "idade": 19, "potencial": 77, "posicao": "SA", "pe": "direito"},
    {"nome": "Policano", "linha": "D", "forca": 74, "idade": 31, "posicao": "LE", "pe": "esquerdo"},
-   {"nome": "Infanti", "linha": "G", "forca": 66, "idade": 19, "potencial": 70}
+   {"nome": "Infanti", "linha": "G", "forca": 66, "idade": 19, "potencial": 70, "pe": "direito"}
   ]},
   {"nome": "Sampdoria", "cores": ["#1657a8", "#ffffff"], "lugares": 36000, "treinador": "Sven-Göran Eriksson", "jogadores": [
    {"nome": "Zenga", "linha": "G", "forca": 82, "idade": 35, "pe": "direito"},
-   {"nome": "Pagotto", "linha": "G", "forca": 74, "idade": 21, "potencial": 77},
+   {"nome": "Pagotto", "linha": "G", "forca": 74, "idade": 21, "potencial": 77, "pe": "direito"},
    {"nome": "Mannini", "linha": "D", "forca": 80, "idade": 33, "posicao": "LD", "pe": "direito"},
    {"nome": "Mihajlović", "linha": "D", "forca": 85, "idade": 26, "potencial": 92, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "pais": "Sérvia"},
    {"nome": "Ferri", "linha": "D", "forca": 80, "idade": 32, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},

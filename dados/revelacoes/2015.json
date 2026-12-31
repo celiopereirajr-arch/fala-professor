@@ -68,7 +68,7 @@
   {"clube": "Atlético-MG", "nome": "Thiago Ribeiro", "linha": "A", "forca": 75, "idade": 29, "potencial": 75, "posicao": "CA", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Arrascaeta", "linha": "M", "forca": 80, "idade": 21, "potencial": 88, "posicao": "MO", "pe": "direito", "pais": "Uruguai"},
   {"clube": "Internacional", "nome": "William Furtado", "linha": "D", "forca": 75, "idade": 20, "potencial": 80, "posicao": "LD", "tambem": ["LE"], "pe": "direito"},
-  {"clube": "Vasco", "nome": "Mateus Pet", "linha": "M", "forca": 72, "idade": 18, "potencial": 75},
+  {"clube": "Vasco", "nome": "Mateus Pet", "linha": "M", "forca": 72, "idade": 18, "potencial": 75, "pe": "direito"},
   {"clube": "Botafogo", "nome": "Luís Henrique", "linha": "A", "forca": 73, "idade": 17, "potencial": 75, "posicao": "CA", "pe": "esquerdo"}
  ]
 }

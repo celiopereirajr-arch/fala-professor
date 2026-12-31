@@ -59,7 +59,7 @@
   {"clube": "Flamengo", "nome": "Lucas Paquetá", "linha": "M", "forca": 74, "idade": 18, "potencial": 88, "posicao": "MO", "tambem": ["MC", "ME"], "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Felipe Vizeu", "linha": "A", "forca": 74, "idade": 19, "potencial": 78, "posicao": "CA", "pe": "esquerdo"},
   {"clube": "Vasco", "nome": "Douglas Luiz", "linha": "M", "forca": 74, "idade": 18, "potencial": 86, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
-  {"clube": "Botafogo", "nome": "Bruno Silva Santos", "linha": "M", "forca": 75, "idade": 29, "potencial": 75, "posicao": "VOL"},
+  {"clube": "Botafogo", "nome": "Bruno Silva Santos", "linha": "M", "forca": 75, "idade": 29, "potencial": 75, "posicao": "VOL", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Ribamar", "linha": "A", "forca": 73, "idade": 19, "potencial": 76, "posicao": "CA", "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "David Neres", "linha": "A", "forca": 75, "idade": 19, "potencial": 84, "posicao": "PD", "tambem": ["PE"], "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "Luiz Araújo", "linha": "A", "forca": 75, "idade": 20, "potencial": 82, "posicao": "PE", "pe": "esquerdo"},

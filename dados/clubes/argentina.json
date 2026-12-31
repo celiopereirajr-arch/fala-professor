@@ -2,8 +2,8 @@
  "pais": "Argentina",
  "clubes": [
   {"nome": "Boca Juniors", "cores": ["#17418e", "#f6c61c"], "lugares": 50000, "treinador": "Silvio Marzolini", "jogadores": [
-   {"nome": "Navarro Montoya", "linha": "G", "forca": 84, "idade": 29},
-   {"nome": "Sandro Guzmán", "linha": "G", "forca": 74, "idade": 24, "potencial": 76},
+   {"nome": "Navarro Montoya", "linha": "G", "forca": 84, "idade": 29, "pe": "direito"},
+   {"nome": "Sandro Guzmán", "linha": "G", "forca": 74, "idade": 24, "potencial": 76, "pe": "direito"},
    {"nome": "Mac Allister", "linha": "D", "forca": 78, "idade": 27, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Fabbri", "linha": "D", "forca": 80, "idade": 27, "posicao": "ZAG", "pe": "esquerdo"},
    {"nome": "Gamboa", "linha": "D", "forca": 79, "idade": 24, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
@@ -21,7 +21,7 @@
    {"nome": "Sergio Martínez", "linha": "A", "forca": 81, "idade": 26, "potencial": 82, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Uruguai"}
   ]},
   {"nome": "River Plate", "cores": ["#ffffff", "#d71920"], "lugares": 65000, "treinador": "Ramón Díaz", "jogadores": [
-   {"nome": "Burgos", "linha": "G", "forca": 81, "idade": 26, "potencial": 86},
+   {"nome": "Burgos", "linha": "G", "forca": 81, "idade": 26, "potencial": 86, "pe": "direito"},
    {"nome": "Bonano", "linha": "G", "forca": 76, "idade": 25, "potencial": 84, "pe": "direito"},
    {"nome": "Berizzo", "linha": "D", "forca": 80, "idade": 25, "potencial": 81, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo"},
    {"nome": "Hernán Díaz", "linha": "D", "forca": 80, "idade": 30, "posicao": "LD", "tambem": ["MD"], "pe": "direito"},

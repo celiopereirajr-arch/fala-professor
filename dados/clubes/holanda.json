@@ -3,7 +3,7 @@
  "clubes": [
   {"nome": "Ajax", "cores": ["#ffffff", "#d2122e"], "lugares": 51000, "treinador": "Louis van Gaal", "jogadores": [
    {"nome": "Van der Sar", "linha": "G", "forca": 88, "idade": 24, "potencial": 94, "pe": "direito"},
-   {"nome": "Grim", "linha": "G", "forca": 76, "idade": 29},
+   {"nome": "Grim", "linha": "G", "forca": 76, "idade": 29, "pe": "direito"},
    {"nome": "Blind", "linha": "D", "forca": 88, "idade": 34, "posicao": "ZAG", "tambem": ["LD", "VOL"], "pe": "direito"},
    {"nome": "Reiziger", "linha": "D", "forca": 85, "idade": 22, "potencial": 87, "posicao": "LD", "pe": "direito"},
    {"nome": "Frank de Boer", "linha": "D", "forca": 89, "idade": 25, "potencial": 93, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo"},
@@ -25,7 +25,7 @@
   ]},
   {"nome": "PSV", "cores": ["#e02020", "#ffffff"], "lugares": 30000, "treinador": "Dick Advocaat", "jogadores": [
    {"nome": "Waterreus", "linha": "G", "forca": 81, "idade": 24, "potencial": 83, "pe": "direito"},
-   {"nome": "Van Ede", "linha": "G", "forca": 77, "idade": 30},
+   {"nome": "Van Ede", "linha": "G", "forca": 77, "idade": 30, "pe": "direito"},
    {"nome": "Valckx", "linha": "D", "forca": 81, "idade": 31, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Numan", "linha": "D", "forca": 84, "idade": 25, "potencial": 87, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo"},
    {"nome": "Stam", "linha": "D", "forca": 78, "idade": 23, "potencial": 95, "posicao": "ZAG", "pe": "direito"},
@@ -38,7 +38,7 @@
    {"nome": "Ronaldo", "linha": "A", "forca": 92, "idade": 18, "potencial": 99, "posicao": "CA", "tambem": ["SA"], "pe": "os dois", "pais": "Brasil"},
    {"nome": "Nilis", "linha": "A", "forca": 87, "idade": 28, "posicao": "CA", "tambem": ["PE", "SA"], "pe": "os dois", "pais": "Bélgica"},
    {"nome": "Guðjohnsen", "linha": "A", "forca": 71, "idade": 16, "potencial": 90, "posicao": "SA", "tambem": ["MO"], "pe": "direito", "pais": "Islândia"},
-   {"nome": "Menzo", "linha": "G", "forca": 78, "idade": 31},
+   {"nome": "Menzo", "linha": "G", "forca": 78, "idade": 31, "pe": "direito"},
    {"nome": "Wouters", "linha": "M", "forca": 79, "idade": 35, "posicao": "VOL", "pe": "direito"},
    {"nome": "Prommayon", "linha": "D", "forca": 71, "idade": 23, "potencial": 73, "posicao": "LD", "pe": "direito"},
    {"nome": "Van der Weerden", "linha": "D", "forca": 75, "idade": 22, "potencial": 78, "posicao": "LD", "pe": "direito"},
@@ -46,7 +46,7 @@
   ]},
   {"nome": "Feyenoord", "cores": ["#d81e2c", "#ffffff"], "lugares": 51000, "treinador": "Willem van Hanegem", "jogadores": [
    {"nome": "Ed de Goey", "linha": "G", "forca": 86, "idade": 28, "pe": "direito"},
-   {"nome": "Graafland", "linha": "G", "forca": 75, "idade": 35},
+   {"nome": "Graafland", "linha": "G", "forca": 75, "idade": 35, "pe": "direito"},
    {"nome": "Koeman", "linha": "D", "forca": 88, "idade": 32, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito"},
    {"nome": "Schuiteman", "linha": "D", "forca": 76, "idade": 23, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Van Gobbel", "linha": "D", "forca": 79, "idade": 24, "potencial": 81, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
@@ -63,7 +63,7 @@
    {"nome": "Kiprich", "linha": "A", "forca": 76, "idade": 31, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito", "pais": "Hungria"},
    {"nome": "Trustfull", "linha": "A", "forca": 76, "idade": 24, "potencial": 78, "posicao": "CA", "pe": "direito"},
    {"nome": "Iwan", "linha": "M", "forca": 74, "idade": 24, "potencial": 77, "posicao": "MD", "pe": "direito", "pais": "Polônia"},
-   {"nome": "Van Dijk", "linha": "G", "forca": 73, "idade": 26, "potencial": 74},
+   {"nome": "Van Dijk", "linha": "G", "forca": 73, "idade": 26, "potencial": 74, "pe": "direito"},
    {"nome": "Van Gastel", "linha": "M", "forca": 77, "idade": 23, "potencial": 81, "posicao": "VOL", "pe": "direito"},
    {"nome": "George Boateng", "linha": "M", "forca": 71, "idade": 19, "potencial": 84, "posicao": "VOL", "pe": "direito"},
    {"nome": "Heus", "linha": "D", "forca": 74, "idade": 34, "posicao": "LE", "pe": "esquerdo"},

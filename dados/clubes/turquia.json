@@ -2,8 +2,8 @@
  "pais": "Turquia",
  "clubes": [
   {"nome": "Galatasaray", "cores": ["#a6192e", "#fdb913"], "lugares": 24000, "treinador": "Graeme Souness", "jogadores": [
-   {"nome": "Hayrettin", "linha": "G", "forca": 77, "idade": 32},
-   {"nome": "Nezih", "linha": "G", "forca": 72, "idade": 27},
+   {"nome": "Hayrettin", "linha": "G", "forca": 77, "idade": 32, "pe": "direito"},
+   {"nome": "Nezih", "linha": "G", "forca": 72, "idade": 27, "pe": "direito"},
    {"nome": "Bülent", "linha": "D", "forca": 80, "idade": 27, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
    {"nome": "Uğur", "linha": "D", "forca": 75, "idade": 24, "potencial": 77, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Fatih", "linha": "D", "forca": 74, "idade": 18, "potencial": 77, "posicao": "LD", "pe": "direito"},

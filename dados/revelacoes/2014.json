@@ -55,7 +55,7 @@
   {"clube": "Corinthians", "nome": "Malcom Oliveira", "linha": "A", "forca": 74, "idade": 17, "potencial": 84, "posicao": "PD", "tambem": ["MO"], "pe": "esquerdo"},
   {"clube": "São Paulo", "nome": "Boschilia", "linha": "M", "forca": 74, "idade": 18, "potencial": 80, "posicao": "ME", "tambem": ["MO"], "pe": "esquerdo"},
   {"clube": "Cruzeiro", "nome": "Judivan", "linha": "A", "forca": 72, "idade": 19, "potencial": 75, "posicao": "CA", "pe": "direito"},
-  {"clube": "Atlético-MG", "nome": "Carlos Santos", "linha": "A", "forca": 73, "idade": 19, "potencial": 76, "posicao": "CA"},
+  {"clube": "Atlético-MG", "nome": "Carlos Santos", "linha": "A", "forca": 73, "idade": 19, "potencial": 76, "posicao": "CA", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Kenedy", "linha": "A", "forca": 74, "idade": 18, "potencial": 80, "posicao": "CA", "tambem": ["ME"], "pe": "esquerdo"},
   {"clube": "Vasco", "nome": "Luan Garcia", "linha": "D", "forca": 75, "idade": 21, "potencial": 80, "posicao": "ZAG", "pe": "direito"}
  ]

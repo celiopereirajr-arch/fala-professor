@@ -66,10 +66,10 @@
   {"clube": "Werder Bremen", "nome": "Walke", "linha": "G", "forca": 72, "idade": 20, "potencial": 77, "pe": "direito"},
   {"clube": "Werder Bremen", "nome": "Magnin", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LE", "pe": "esquerdo", "pais": "Suíça"},
   {"clube": "Werder Bremen", "nome": "Christian Schulz", "linha": "D", "forca": 72, "idade": 20, "potencial": 80, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo"},
-  {"clube": "Werder Bremen", "nome": "Ernst", "linha": "M", "forca": 82, "idade": 24, "potencial": 83, "posicao": "VOL", "tambem": ["MC"]},
+  {"clube": "Werder Bremen", "nome": "Ernst", "linha": "M", "forca": 82, "idade": 24, "potencial": 83, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Werder Bremen", "nome": "Daniel Jensen", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "MC", "tambem": ["MD"], "pe": "direito", "pais": "Dinamarca"},
-  {"clube": "Kaiserslautern", "nome": "Lembi", "linha": "D", "forca": 74, "idade": 28, "potencial": 75, "pais": "Bélgica"},
-  {"clube": "Kaiserslautern", "nome": "Zandi", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "MO", "pais": "Irã"},
+  {"clube": "Kaiserslautern", "nome": "Lembi", "linha": "D", "forca": 74, "idade": 28, "potencial": 75, "pe": "direito", "pais": "Bélgica"},
+  {"clube": "Kaiserslautern", "nome": "Zandi", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "MO", "pe": "direito", "pais": "Irã"},
   {"clube": "Kaiserslautern", "nome": "Halil Altıntop", "linha": "A", "forca": 74, "idade": 20, "potencial": 83, "posicao": "CA", "tambem": ["MO"], "pe": "direito", "pais": "Turquia"},
   {"clube": "Barcelona", "nome": "Jorquera", "linha": "G", "forca": 74, "idade": 24, "potencial": 75, "pe": "direito"},
   {"clube": "Barcelona", "nome": "Rafa Márquez", "linha": "D", "forca": 87, "idade": 24, "potencial": 88, "posicao": "ZAG", "pe": "direito", "pais": "México"},
@@ -82,7 +82,7 @@
   {"clube": "Betis", "nome": "Rivas", "linha": "D", "forca": 75, "idade": 24, "potencial": 76, "posicao": "ZAG", "tambem": ["VOL"], "pe": "esquerdo"},
   {"clube": "Santos", "nome": "Ricardo Oliveira", "linha": "A", "forca": 82, "idade": 23, "potencial": 88, "posicao": "CA", "pe": "direito"},
   {"clube": "Betis", "nome": "Edu", "linha": "A", "forca": 82, "idade": 24, "potencial": 83, "posicao": "SA", "pe": "direito", "pais": "Brasil"},
-  {"clube": "Celta", "nome": "Méndez", "linha": "D", "forca": 73, "idade": 32, "potencial": 74, "posicao": "LD", "ala": true, "pais": "Uruguai"},
+  {"clube": "Celta", "nome": "Méndez", "linha": "D", "forca": 73, "idade": 32, "potencial": 74, "posicao": "LD", "ala": true, "pe": "direito", "pais": "Uruguai"},
   {"clube": "Celta", "nome": "Jandro", "linha": "M", "forca": 74, "idade": 24, "potencial": 75, "posicao": "MO", "tambem": ["SA"], "pe": "direito"},
   {"clube": "Celta", "nome": "Perera", "linha": "A", "forca": 74, "idade": 24, "potencial": 75, "posicao": "CA", "pe": "direito"},
   {"clube": "Celta", "nome": "Antonio Núñez", "linha": "A", "forca": 74, "idade": 24, "potencial": 75, "posicao": "SA", "pe": "direito"},
@@ -112,12 +112,12 @@
   {"clube": "Sevilla", "nome": "Sergio Ramos", "linha": "D", "forca": 74, "idade": 17, "potencial": 95, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
   {"clube": "Sevilla", "nome": "Jesús Navas", "linha": "M", "forca": 74, "idade": 18, "potencial": 89, "posicao": "MD", "tambem": ["LD", "SA"], "pe": "direito"},
   {"clube": "Sevilla", "nome": "Daniel Alves", "linha": "D", "forca": 76, "idade": 20, "potencial": 95, "posicao": "LD", "pe": "direito", "pais": "Brasil"},
-  {"clube": "Sevilla", "nome": "Darío Silva", "linha": "A", "forca": 81, "idade": 30, "potencial": 81, "posicao": "CA", "tambem": ["MO", "ME", "MD"], "pais": "Uruguai"},
+  {"clube": "Sevilla", "nome": "Darío Silva", "linha": "A", "forca": 81, "idade": 30, "potencial": 81, "posicao": "CA", "tambem": ["MO", "ME", "MD"], "pe": "direito", "pais": "Uruguai"},
   {"clube": "Zaragoza", "nome": "David Villa", "linha": "A", "forca": 80, "idade": 21, "potencial": 93, "posicao": "CA", "tambem": ["PE"], "pe": "os dois"},
   {"clube": "Zaragoza", "nome": "Gabriel Milito", "linha": "D", "forca": 83, "idade": 23, "potencial": 88, "posicao": "ZAG", "pe": "esquerdo", "pais": "Argentina"},
   {"clube": "Sampdoria", "nome": "Aimo Diana", "linha": "M", "forca": 79, "idade": 25, "potencial": 81, "posicao": "PD", "pe": "direito"},
   {"clube": "Sampdoria", "nome": "Sergio Volpi", "linha": "M", "forca": 79, "idade": 29, "potencial": 80, "posicao": "MO", "pe": "direito"},
   {"clube": "Marseille", "nome": "Mido", "linha": "A", "forca": 80, "idade": 20, "potencial": 85, "posicao": "CA", "pe": "os dois", "pais": "Egito"},
-  {"clube": "Atlético de Madrid", "nome": "Demis Nikolaidis", "linha": "A", "forca": 80, "idade": 29, "potencial": 80, "posicao": "CA", "pais": "Grécia"}
+  {"clube": "Atlético de Madrid", "nome": "Demis Nikolaidis", "linha": "A", "forca": 80, "idade": 29, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Grécia"}
  ]
 }

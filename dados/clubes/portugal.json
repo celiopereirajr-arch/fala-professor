@@ -3,7 +3,7 @@
  "clubes": [
   {"nome": "Porto", "cores": ["#1857a6", "#ffffff"], "lugares": 55000, "treinador": "Bobby Robson", "jogadores": [
    {"nome": "Vítor Baía", "linha": "G", "forca": 89, "idade": 25, "potencial": 91, "pe": "direito"},
-   {"nome": "Silvino", "linha": "G", "forca": 77, "idade": 36},
+   {"nome": "Silvino", "linha": "G", "forca": 77, "idade": 36, "pe": "direito"},
    {"nome": "João Pinto", "linha": "D", "forca": 80, "idade": 33, "posicao": "LD", "pe": "direito"},
    {"nome": "Aloísio", "linha": "D", "forca": 84, "idade": 32, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
    {"nome": "Jorge Costa", "linha": "D", "forca": 81, "idade": 23, "potencial": 87, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito"},
@@ -21,11 +21,11 @@
    {"nome": "Drulović", "linha": "A", "forca": 84, "idade": 26, "potencial": 87, "posicao": "PE", "tambem": ["PD", "SA", "CA"], "pe": "esquerdo", "pais": "Sérvia"},
    {"nome": "Kulkov", "linha": "A", "forca": 77, "idade": 29, "posicao": "CA", "pe": "direito", "pais": "Rússia"},
    {"nome": "Lipcsei", "linha": "A", "forca": 77, "idade": 23, "potencial": 79, "posicao": "CA", "pe": "direito", "pais": "Hungria"},
-   {"nome": "Nóvoa", "linha": "G", "forca": 73, "idade": 32}
+   {"nome": "Nóvoa", "linha": "G", "forca": 73, "idade": 32, "pe": "direito"}
   ]},
   {"nome": "Benfica", "cores": ["#e2231a", "#ffffff"], "lugares": 78000, "treinador": "Artur Jorge", "jogadores": [
    {"nome": "Preud'homme", "linha": "G", "forca": 89, "idade": 36, "pe": "direito", "pais": "Bélgica"},
-   {"nome": "Neno", "linha": "G", "forca": 77, "idade": 33},
+   {"nome": "Neno", "linha": "G", "forca": 77, "idade": 33, "pe": "direito"},
    {"nome": "Hélder Cristóvão", "linha": "D", "forca": 82, "idade": 24, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Ricardo Gomes", "linha": "D", "forca": 84, "idade": 30, "posicao": "ZAG", "pe": "os dois", "pais": "Brasil"},
    {"nome": "Dimas", "linha": "D", "forca": 79, "idade": 26, "posicao": "LE", "pe": "esquerdo"},
@@ -42,14 +42,14 @@
    {"nome": "Iúran", "linha": "A", "forca": 80, "idade": 26, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Rússia"},
    {"nome": "Marcelo", "linha": "A", "forca": 79, "idade": 25, "potencial": 80, "posicao": "CA", "tambem": ["MO"], "pe": "direito", "pais": "Brasil"},
    {"nome": "Hassan", "linha": "A", "forca": 80, "idade": 30, "posicao": "CA", "pe": "direito", "pais": "Marrocos"},
-   {"nome": "Brassard", "linha": "G", "forca": 74, "idade": 23, "potencial": 77},
+   {"nome": "Brassard", "linha": "G", "forca": 74, "idade": 23, "potencial": 77, "pe": "direito"},
    {"nome": "Pedro Henriques", "linha": "D", "forca": 70, "idade": 20, "potencial": 73, "posicao": "LE", "pe": "esquerdo"},
    {"nome": "Paulo Bento", "linha": "M", "forca": 78, "idade": 26, "potencial": 82, "posicao": "VOL", "pe": "direito"},
    {"nome": "Émerson Thome", "linha": "D", "forca": 74, "idade": 23, "potencial": 83, "posicao": "ZAG", "pe": "os dois", "pais": "Brasil"}
   ]},
   {"nome": "Sporting", "cores": ["#0b7a43", "#ffffff"], "lugares": 60000, "treinador": "Carlos Queiroz", "jogadores": [
    {"nome": "Costinha", "linha": "G", "forca": 77, "idade": 22, "potencial": 79, "pe": "direito"},
-   {"nome": "Lemajić", "linha": "G", "forca": 77, "idade": 34, "pais": "Sérvia"},
+   {"nome": "Lemajić", "linha": "G", "forca": 77, "idade": 34, "pe": "direito", "pais": "Sérvia"},
    {"nome": "Marco Aurélio", "linha": "D", "forca": 82, "idade": 28, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
    {"nome": "Naybet", "linha": "D", "forca": 83, "idade": 25, "potencial": 89, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "direito", "pais": "Marrocos"},
    {"nome": "Oceano", "linha": "D", "forca": 82, "idade": 33, "posicao": "ZAG", "pe": "direito"},
@@ -66,7 +66,7 @@
    {"nome": "Iordanov", "linha": "A", "forca": 80, "idade": 27, "posicao": "CA", "pe": "direito", "pais": "Bulgária"},
    {"nome": "Ahmed Ouattara", "linha": "A", "forca": 77, "idade": 25, "potencial": 78, "posicao": "CA", "pe": "direito", "pais": "Costa do Marfim"},
    {"nome": "Paulo Alves", "linha": "A", "forca": 78, "idade": 25, "potencial": 79, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-   {"nome": "Tiago Ferreira", "linha": "G", "forca": 72, "idade": 20, "potencial": 83},
+   {"nome": "Tiago Ferreira", "linha": "G", "forca": 72, "idade": 20, "potencial": 83, "pe": "direito"},
    {"nome": "Assis", "linha": "M", "forca": 76, "idade": 24, "potencial": 78, "posicao": "MO", "pe": "esquerdo", "pais": "Brasil"},
    {"nome": "Vidigal", "linha": "M", "forca": 75, "idade": 22, "potencial": 82, "posicao": "VOL", "pe": "direito"},
    {"nome": "Dominguez", "linha": "A", "forca": 76, "idade": 21, "potencial": 78, "posicao": "PE", "pe": "esquerdo"}

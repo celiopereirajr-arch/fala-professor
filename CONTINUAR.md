@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **9.6** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **9.7** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -11,7 +11,7 @@ Resumo do que foi decidido até a versão **9.6** (31/12/2026). O jogo está no 
 5. Publicar no artefato `claude/index.html` e `claude/dados.js`.
 6. Ler no log da montagem do Vercel as linhas `SUGESTAO` e `SUGESTOES por decidir`. Contar ao Celito; ele decide. A decisão fica em `dados/sugestoes.json`. **Não são lidas desde a 8.9.**
 
-Correção de jogador de 1995 que tem que valer também em carreira em andamento: `dados/correcoes1995.json`. A cada leva nova, trocar a marca `v90` por `v91` (e assim por diante) em todos os lugares em que aparece em `fonte/jogo/`, senão a carreira acha que já aplicou.
+Correção de jogador de 1995 que tem que valer também em carreira em andamento: `dados/correcoes1995.json`. A cada leva nova, trocar a marca `v91` por `v92` (e assim por diante) em todos os lugares em que aparece em `fonte/jogo/`, senão a carreira acha que já aplicou. Antes, tirar de `sai` quem voltou aos dados: a leva inteira roda de novo e apagaria esse jogador.
 
 ## Decisões que valem sempre
 

@@ -27,6 +27,7 @@
   {"clube": "Betis", "nome": "Fabián Ruiz", "linha": "M", "forca": 73, "idade": 19, "potencial": 88, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "esquerdo"},
   {"clube": "Celta", "nome": "Pione Sisto", "linha": "M", "forca": 77, "idade": 20, "potencial": 81, "posicao": "PE", "tambem": ["PD"], "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Celta", "nome": "Daniel Wass", "linha": "M", "forca": 82, "idade": 26, "potencial": 83, "posicao": "MC", "pe": "direito", "pais": "Dinamarca"},
+  {"clube": "Celta", "nome": "John Guidetti", "linha": "A", "forca": 78, "idade": 23, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Suécia", "antes": 2011},
   {"clube": "Manchester United", "nome": "Marcus Rashford", "linha": "A", "forca": 77, "idade": 17, "potencial": 88, "posicao": "PE", "tambem": ["CA"], "pe": "direito"},
   {"clube": "Manchester United", "nome": "Morgan Schneiderlin", "linha": "M", "forca": 84, "idade": 26, "potencial": 85, "posicao": "VOL", "pe": "direito", "pais": "França"},
   {"clube": "Manchester United", "nome": "Matteo Darmian", "linha": "D", "forca": 83, "idade": 26, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "Itália"},
@@ -77,9 +78,11 @@
   {"clube": "Marseille", "nome": "Georges-Kévin Nkoudou", "linha": "A", "forca": 77, "idade": 20, "potencial": 79, "posicao": "PE", "pe": "direito", "pais": "Camarões"},
   {"clube": "Marseille", "nome": "Frank Anguissa", "linha": "M", "forca": 80, "idade": 20, "potencial": 87, "posicao": "MC", "pe": "direito", "pais": "Camarões"},
   {"clube": "Marseille", "nome": "Bouna Sarr", "linha": "D", "forca": 77, "idade": 23, "potencial": 81, "posicao": "LD", "pe": "direito", "pais": "Senegal"},
+  {"clube": "Marseille", "nome": "Karim Rekik", "linha": "D", "forca": 76, "idade": 21, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo", "pais": "Holanda", "antes": 2013},
   {"clube": "Ajax", "nome": "Donny van de Beek", "linha": "M", "forca": 75, "idade": 18, "potencial": 87, "posicao": "MC", "tambem": ["VOL", "MO"], "pe": "direito"},
   {"clube": "Ajax", "nome": "André Onana", "linha": "G", "forca": 75, "idade": 19, "potencial": 86, "pe": "direito", "pais": "Camarões"},
   {"clube": "Ajax", "nome": "Nemanja Gudelj", "linha": "M", "forca": 82, "idade": 24, "potencial": 83, "posicao": "VOL", "pe": "direito", "pais": "Sérvia"},
+  {"clube": "Ajax", "nome": "Amin Younes", "linha": "A", "forca": 78, "idade": 22, "potencial": 83, "posicao": "PE", "pe": "direito", "pais": "Alemanha", "antes": 2014},
   {"clube": "PSV", "nome": "Steven Bergwijn", "linha": "A", "forca": 74, "idade": 17, "potencial": 85, "posicao": "PE", "tambem": ["PD"], "pe": "direito"},
   {"clube": "PSV", "nome": "Héctor Moreno", "linha": "D", "forca": 82, "idade": 27, "potencial": 83, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "pais": "México"},
   {"clube": "PSV", "nome": "Gastón Pereiro", "linha": "M", "forca": 76, "idade": 20, "potencial": 83, "posicao": "MO", "pe": "esquerdo", "pais": "Uruguai"},
@@ -94,6 +97,7 @@
   {"clube": "Benfica", "nome": "Konstantinos Mitroglou", "linha": "A", "forca": 83, "idade": 27, "potencial": 84, "posicao": "CA", "pe": "os dois", "pais": "Grécia"},
   {"clube": "Sporting", "nome": "Gelson Martins", "linha": "A", "forca": 78, "idade": 20, "potencial": 84, "posicao": "PD", "tambem": ["ME"], "pe": "direito"},
   {"clube": "Sporting", "nome": "Matheus Pereira", "linha": "M", "forca": 75, "idade": 19, "potencial": 83, "posicao": "MO", "pe": "esquerdo", "pais": "Brasil"},
+  {"clube": "Sporting", "nome": "Bryan Ruiz", "linha": "M", "forca": 84, "idade": 30, "potencial": 85, "posicao": "MO", "pe": "esquerdo", "pais": "Costa Rica", "antes": 2013},
   {"clube": "Celtic", "nome": "Kieran Tierney", "linha": "D", "forca": 76, "idade": 18, "potencial": 85, "posicao": "LE", "tambem": ["ZAG"], "pe": "esquerdo"},
   {"clube": "Celtic", "nome": "Dedryck Boyata", "linha": "D", "forca": 79, "idade": 25, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Bélgica"},
   {"clube": "Celtic", "nome": "Jozo Šimunović", "linha": "D", "forca": 75, "idade": 21, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Croácia"},
@@ -146,6 +150,7 @@
   {"clube": "Deportivo", "nome": "Pedro Mosquera", "linha": "M", "forca": 79, "idade": 27, "potencial": 80, "posicao": "MC", "pe": "esquerdo"},
   {"clube": "Bordeaux", "nome": "Adam Ounas", "linha": "A", "forca": 75, "idade": 19, "potencial": 83, "posicao": "PD", "pe": "esquerdo", "pais": "Argélia"},
   {"clube": "Bordeaux", "nome": "Pablo", "linha": "D", "forca": 80, "idade": 24, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Brasil"},
-  {"clube": "Lyon", "nome": "Sergi Darder", "linha": "M", "forca": 78, "idade": 22, "potencial": 83, "posicao": "MC", "pe": "direito", "pais": "Espanha"}
+  {"clube": "Lyon", "nome": "Sergi Darder", "linha": "M", "forca": 78, "idade": 22, "potencial": 83, "posicao": "MC", "pe": "direito", "pais": "Espanha"},
+  {"clube": "Fiorentina", "nome": "Davide Astori", "linha": "D", "forca": 81, "idade": 28, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo", "antes": 2014}
  ]
 }

@@ -7,7 +7,6 @@
   {"clube": "Santos", "nome": "Bóvio", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Santos", "nome": "Robinho", "linha": "A", "forca": 80, "idade": 18, "potencial": 92, "posicao": "SA", "pe": "direito"},
   {"clube": "Vasco", "nome": "Thiago Maciel", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "LD", "pe": "direito"},
-  {"clube": "Vasco", "nome": "Wellington Monteiro", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "VOL", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Da Silva", "linha": "M", "forca": 76, "idade": 24, "potencial": 77, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Jônatas", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Liédson", "linha": "A", "forca": 83, "idade": 24, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Portugal"},
@@ -38,8 +37,6 @@
   {"clube": "Parma", "nome": "Bonera", "linha": "D", "forca": 75, "idade": 21, "potencial": 83, "posicao": "ZAG", "pe": "direito", "antes": 2001},
   {"clube": "Fiorentina", "nome": "Ariatti", "linha": "M", "forca": 75, "idade": 24, "potencial": 76, "posicao": "MC", "pe": "direito"},
   {"clube": "Fiorentina", "nome": "Riganò", "linha": "A", "forca": 79, "idade": 28, "potencial": 80, "posicao": "CA", "pe": "direito", "antes": 1998},
-  {"clube": "Fiorentina", "nome": "Alessandro Diamanti", "linha": "M", "forca": 73, "idade": 19, "potencial": 81, "posicao": "MO", "pe": "esquerdo"},
-  {"clube": "Fiorentina", "nome": "Quagliarella", "linha": "A", "forca": 75, "idade": 19, "potencial": 83, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "antes": 2006},
   {"clube": "Sporting", "nome": "Cristiano Ronaldo", "linha": "M", "forca": 78, "idade": 17, "potencial": 98, "posicao": "PE", "tambem": ["CA", "SA"], "pe": "direito"},
   {"clube": "Arsenal", "nome": "Cygan", "linha": "D", "forca": 77, "idade": 28, "potencial": 78, "posicao": "ZAG", "pe": "esquerdo", "pais": "França", "antes": 1998},
   {"clube": "Feyenoord", "nome": "Van Persie", "linha": "A", "forca": 75, "idade": 19, "potencial": 93, "posicao": "CA", "tambem": ["MO"], "pe": "esquerdo"},
@@ -73,10 +70,7 @@
   {"clube": "Barcelona", "nome": "Oleguer", "linha": "D", "forca": 76, "idade": 22, "potencial": 82, "posicao": "ZAG", "pe": "direito", "antes": 2000},
   {"clube": "Barcelona", "nome": "Sergio García", "linha": "A", "forca": 72, "idade": 19, "potencial": 83, "posicao": "SA", "tambem": ["MO", "CA"], "pe": "direito", "antes": 2006},
   {"clube": "Atlético de Madrid", "nome": "Antonio López", "linha": "D", "forca": 74, "idade": 20, "potencial": 83, "posicao": "LE", "pe": "direito"},
-  {"clube": "Atlético de Madrid", "nome": "Luis García", "linha": "M", "forca": 83, "idade": 24, "potencial": 84, "posicao": "PD", "tambem": ["SA"], "pe": "esquerdo"},
-  {"clube": "Atlético de Madrid", "nome": "Esteban", "linha": "G", "forca": 78, "idade": 27, "potencial": 79, "pe": "os dois"},
   {"clube": "Atlético de Madrid", "nome": "Jorge Larena", "linha": "M", "forca": 77, "idade": 21, "potencial": 83, "posicao": "MC", "pe": "direito"},
-  {"clube": "Atlético de Madrid", "nome": "Coloccini", "linha": "D", "forca": 77, "idade": 20, "potencial": 84, "posicao": "ZAG", "pe": "direito", "antes": 2008, "pais": "Argentina"},
   {"clube": "Valencia", "nome": "David Navarro", "linha": "D", "forca": 75, "idade": 22, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Manchester United", "nome": "Forlán", "linha": "A", "forca": 79, "idade": 23, "potencial": 92, "posicao": "CA", "pe": "direito", "pais": "Uruguai"},
   {"clube": "Deportivo", "nome": "Luque", "linha": "A", "forca": 83, "idade": 24, "potencial": 84, "posicao": "PE", "tambem": ["SA"], "pe": "esquerdo"},
@@ -117,6 +111,7 @@
   {"clube": "Borussia Dortmund", "nome": "Weidenfeller", "linha": "G", "forca": 77, "idade": 21, "potencial": 86, "pe": "esquerdo"},
   {"clube": "Bordeaux", "nome": "Chamakh", "linha": "A", "forca": 75, "idade": 18, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Marrocos"},
   {"clube": "Bordeaux", "nome": "Jean-Claude Darcheville", "linha": "A", "forca": 81, "idade": 27, "potencial": 82, "posicao": "CA", "pe": "direito"},
+  {"clube": "Bordeaux", "nome": "Marco Caneira", "linha": "D", "forca": 78, "idade": 23, "potencial": 82, "posicao": "ZAG", "pe": "direito", "pais": "Portugal", "antes": 2001},
   {"clube": "Rangers", "nome": "Arteta", "linha": "M", "forca": 79, "idade": 20, "potencial": 87, "posicao": "MO", "tambem": ["SA"], "pe": "direito", "pais": "Espanha"},
   {"clube": "Rangers", "nome": "Allan McGregor", "linha": "G", "forca": 73, "idade": 20, "potencial": 84, "pe": "direito"},
   {"clube": "Rangers", "nome": "Chris Burke", "linha": "M", "forca": 71, "idade": 19, "potencial": 79, "posicao": "MD", "pe": "direito"},
@@ -141,6 +136,7 @@
   {"clube": "Napoli", "nome": "Montervino", "linha": "M", "forca": 76, "idade": 24, "potencial": 78, "posicao": "ME", "pe": "direito", "antes": 2001},
   {"clube": "Inter", "nome": "Giovanni Pasquale", "linha": "M", "forca": 74, "idade": 20, "potencial": 81, "posicao": "ME", "pe": "esquerdo"},
   {"clube": "Corinthians", "nome": "Marcinho", "linha": "M", "forca": 75, "idade": 21, "potencial": 81, "posicao": "MO", "pe": "direito", "antes": 2005},
-  {"clube": "Blackburn", "nome": "Andy Todd", "linha": "D", "forca": 79, "idade": 28, "potencial": 80, "posicao": "ZAG", "pe": "direito"}
+  {"clube": "Blackburn", "nome": "Andy Todd", "linha": "D", "forca": 79, "idade": 28, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "Real Madrid", "nome": "Cambiasso", "linha": "M", "forca": 85, "idade": 22, "potencial": 90, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo", "pais": "Argentina", "antes": 2001}
  ]
 }

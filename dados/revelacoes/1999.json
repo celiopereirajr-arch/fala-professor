@@ -22,7 +22,6 @@
   {"clube": "Benfica", "nome": "Tomas", "linha": "D", "forca": 75, "idade": 23, "potencial": 79, "posicao": "ZAG", "pe": "direito", "antes": 2004, "pais": "Croácia"},
   {"clube": "Benfica", "nome": "Robert Enke", "linha": "G", "forca": 79, "idade": 22, "potencial": 84, "pe": "direito", "pais": "Alemanha"},
   {"clube": "Benfica", "nome": "Abdelsatar Sabry", "linha": "M", "forca": 80, "idade": 25, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "Egito"},
-  {"clube": "Benfica", "nome": "Samuel Okunowo", "linha": "D", "forca": 73, "idade": 20, "potencial": 80, "posicao": "LD", "pe": "direito", "pais": "Nigéria"},
   {"clube": "Deportivo", "nome": "Makaay", "linha": "A", "forca": 84, "idade": 24, "potencial": 90, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Holanda"},
   {"clube": "Werder Bremen", "nome": "Pizarro", "linha": "A", "forca": 82, "idade": 20, "potencial": 85, "posicao": "CA", "pe": "direito", "pais": "Peru"},
   {"clube": "Werder Bremen", "nome": "Baumann", "linha": "M", "forca": 77, "idade": 23, "potencial": 81, "posicao": "VOL", "tambem": ["ZAG"], "pe": "direito", "antes": 2000},
@@ -84,6 +83,7 @@
   {"clube": "São Paulo", "nome": "Wilson", "linha": "D", "forca": 74, "idade": 24, "potencial": 75, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Parma", "nome": "Di Vaio", "linha": "A", "forca": 80, "idade": 23, "potencial": 83, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "antes": 2000},
   {"clube": "Parma", "nome": "Bolaño", "linha": "M", "forca": 71, "idade": 22, "potencial": 76, "posicao": "MC", "tambem": ["ME"], "pe": "esquerdo", "antes": 2001, "pais": "Colômbia"},
+  {"clube": "Parma", "nome": "Saliou Lassissi", "linha": "D", "forca": 75, "idade": 21, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Costa do Marfim", "antes": 1998},
   {"clube": "Roma", "nome": "Antonioli", "linha": "G", "forca": 81, "idade": 30, "potencial": 81, "pe": "direito", "antes": 2002},
   {"clube": "Roma", "nome": "Nakata", "linha": "M", "forca": 80, "idade": 22, "potencial": 85, "posicao": "MO", "pe": "direito", "antes": 2000, "pais": "Japão"},
   {"clube": "Bayern", "nome": "Santa Cruz", "linha": "A", "forca": 71, "idade": 18, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "Paraguai", "antes": 2001},
@@ -124,7 +124,6 @@
   {"clube": "Corinthians", "nome": "Luís Mário", "linha": "A", "forca": 76, "idade": 23, "potencial": 80, "posicao": "SA", "pe": "direito"},
   {"clube": "Internacional", "nome": "Lúcio Flávio", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "MO", "pe": "direito", "antes": 2003},
   {"clube": "Vasco", "nome": "Geder", "linha": "D", "forca": 72, "idade": 21, "potencial": 78, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Vasco", "nome": "Paulo Baier", "linha": "M", "forca": 79, "idade": 25, "potencial": 81, "posicao": "MO", "pe": "direito", "antes": 2006},
   {"clube": "Manchester United", "nome": "Fortune", "linha": "M", "forca": 72, "idade": 22, "potencial": 77, "posicao": "ME", "pe": "esquerdo", "antes": 2001, "pais": "África do Sul"},
   {"clube": "Manchester United", "nome": "Mark Bosnich", "linha": "G", "forca": 82, "idade": 27, "potencial": 83, "pe": "esquerdo", "pais": "Austrália"},
   {"clube": "Grêmio", "nome": "Polga", "linha": "D", "forca": 74, "idade": 20, "potencial": 81, "posicao": "ZAG", "pe": "direito", "antes": 2003},
@@ -158,6 +157,7 @@
   {"clube": "Lyon", "nome": "Tony Vairelles", "linha": "A", "forca": 80, "idade": 26, "potencial": 81, "posicao": "CA", "pe": "os dois"},
   {"clube": "Sporting", "nome": "Mbo Mpenza", "linha": "A", "forca": 78, "idade": 23, "potencial": 82, "posicao": "SA", "pe": "direito", "pais": "Bélgica"},
   {"clube": "Sporting", "nome": "Kwame Ayew", "linha": "A", "forca": 80, "idade": 26, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Gana"},
-  {"clube": "Valencia", "nome": "Daniel Fagiani", "linha": "D", "forca": 77, "idade": 25, "potencial": 79, "posicao": "LE", "pe": "esquerdo", "pais": "Argentina"}
+  {"clube": "Valencia", "nome": "Daniel Fagiani", "linha": "D", "forca": 77, "idade": 25, "potencial": 79, "posicao": "LE", "pe": "esquerdo", "pais": "Argentina"},
+  {"clube": "Valencia", "nome": "Pellegrino", "linha": "D", "forca": 81, "idade": 27, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo", "pais": "Argentina", "antes": 1998}
  ]
 }

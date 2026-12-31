@@ -94,6 +94,7 @@
   {"clube": "Fluminense", "nome": "Agustín Canobbio", "linha": "A", "forca": 79, "idade": 26, "potencial": 80, "posicao": "PD", "pe": "direito", "pais": "Uruguai"},
   {"clube": "Internacional", "nome": "Ricardo Mathias", "linha": "A", "forca": 73, "idade": 18, "potencial": 81, "posicao": "CA", "pe": "direito"},
   {"clube": "Cruzeiro", "nome": "Kauã Moraes", "linha": "D", "forca": 74, "idade": 18, "potencial": 82, "posicao": "LD", "pe": "direito"},
+  {"clube": "Cruzeiro", "nome": "Yannick Bolasie", "linha": "A", "forca": 82, "idade": 36, "potencial": 85, "posicao": "PE", "pe": "direito", "pais": "RD Congo", "antes": 2019},
   {"clube": "Werder Bremen", "nome": "Yukinari Sugawara", "linha": "D", "forca": 79, "idade": 25, "potencial": 81, "posicao": "LD", "pe": "direito", "pais": "Japão"}
  ]
 }

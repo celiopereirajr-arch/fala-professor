@@ -8,7 +8,6 @@
   {"clube": "Sampdoria", "nome": "Karol Linetty", "linha": "M", "forca": 77, "idade": 21, "potencial": 80, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Polônia"},
   {"clube": "Sampdoria", "nome": "Dennis Praet", "linha": "M", "forca": 80, "idade": 22, "potencial": 85, "posicao": "MC", "pe": "direito", "pais": "Bélgica"},
   {"clube": "Sampdoria", "nome": "Bartosz Bereszyński", "linha": "D", "forca": 82, "idade": 24, "potencial": 83, "posicao": "LD", "pe": "direito", "pais": "Polônia"},
-  {"clube": "Sampdoria", "nome": "Bruno Fernandes", "linha": "M", "forca": 82, "idade": 21, "potencial": 91, "posicao": "MO", "tambem": ["MC", "SA"], "pe": "direito", "antes": 2017, "pais": "Portugal"},
   {"clube": "Sampdoria", "nome": "Patrik Schick", "linha": "A", "forca": 78, "idade": 20, "potencial": 85, "posicao": "CA", "tambem": ["PD"], "pe": "esquerdo", "antes": 2017, "pais": "República Tcheca"},
   {"clube": "Borussia Dortmund", "nome": "Raphaël Guerreiro", "linha": "D", "forca": 80, "idade": 22, "potencial": 85, "posicao": "LE", "tambem": ["MC", "ME"], "pe": "esquerdo", "pais": "Portugal"},
   {"clube": "Borussia Dortmund", "nome": "Emre Mor", "linha": "A", "forca": 76, "idade": 19, "potencial": 84, "posicao": "PD", "pe": "esquerdo", "pais": "Turquia"},
@@ -40,6 +39,7 @@
   {"clube": "Arsenal", "nome": "Jeff Reine-Adélaïde", "linha": "M", "forca": 74, "idade": 18, "potencial": 84, "posicao": "MO", "pe": "direito", "antes": 2019, "pais": "França"},
   {"clube": "Chelsea", "nome": "Kanté", "linha": "M", "forca": 87, "idade": 25, "potencial": 92, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "França"},
   {"clube": "Chelsea", "nome": "Ola Aina", "linha": "D", "forca": 73, "idade": 19, "potencial": 81, "posicao": "LD", "tambem": ["LE", "MD"], "pe": "direito", "pais": "Nigéria"},
+  {"clube": "Chelsea", "nome": "Nathaniel Chalobah", "linha": "M", "forca": 76, "idade": 22, "potencial": 81, "posicao": "VOL", "pe": "direito", "antes": 2013},
   {"clube": "Liverpool", "nome": "Trent Alexander-Arnold", "linha": "D", "forca": 74, "idade": 17, "potencial": 91, "posicao": "LD", "tambem": ["MD"], "ala": true, "pe": "direito"},
   {"clube": "Liverpool", "nome": "Sadio Mané", "linha": "A", "forca": 85, "idade": 24, "potencial": 92, "posicao": "PE", "tambem": ["PD"], "pe": "direito", "pais": "Senegal"},
   {"clube": "Liverpool", "nome": "Joël Matip", "linha": "D", "forca": 83, "idade": 25, "potencial": 85, "posicao": "ZAG", "pe": "direito", "pais": "Camarões"},
@@ -81,7 +81,6 @@
   {"clube": "Ajax", "nome": "Frenkie de Jong", "linha": "M", "forca": 75, "idade": 19, "potencial": 91, "posicao": "MC", "tambem": ["ZAG", "VOL"], "pe": "direito"},
   {"clube": "Ajax", "nome": "Justin Kluivert", "linha": "A", "forca": 74, "idade": 17, "potencial": 84, "posicao": "PD", "tambem": ["MO", "ME", "PE"], "pe": "direito"},
   {"clube": "Ajax", "nome": "Kasper Dolberg", "linha": "A", "forca": 77, "idade": 19, "potencial": 85, "posicao": "CA", "pe": "direito", "pais": "Dinamarca"},
-  {"clube": "Porto", "nome": "Diogo Jota", "linha": "A", "forca": 78, "idade": 19, "potencial": 88, "posicao": "PE", "tambem": ["CA"], "pe": "direito"},
   {"clube": "Porto", "nome": "Moussa Marega", "linha": "A", "forca": 81, "idade": 25, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "Mali"},
   {"clube": "Porto", "nome": "Tiquinho Soares", "linha": "A", "forca": 79, "idade": 25, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Brasil"},
   {"clube": "Benfica", "nome": "Álex Grimaldo", "linha": "D", "forca": 78, "idade": 20, "potencial": 88, "posicao": "LE", "tambem": ["ME"], "pe": "esquerdo", "pais": "Espanha"},
@@ -129,10 +128,11 @@
   {"clube": "Internacional", "nome": "Andrigo", "linha": "M", "forca": 73, "idade": 21, "potencial": 76, "posicao": "PD", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Richarlison", "linha": "A", "forca": 76, "idade": 19, "potencial": 87, "posicao": "CA", "tambem": ["ME", "MD", "PE"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Wendel Silva", "linha": "M", "forca": 75, "idade": 19, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
-  {"clube": "PSV", "nome": "Oleksandr Zinchenko", "linha": "D", "forca": 81, "idade": 20, "potencial": 88, "posicao": "LE", "pe": "esquerdo", "pais": "Ucrânia"},
+  {"clube": "Fluminense", "nome": "Henrique Dourado", "linha": "A", "forca": 78, "idade": 27, "potencial": 79, "posicao": "CA", "pe": "esquerdo", "antes": 2014},
   {"clube": "Monaco", "nome": "Kamil Glik", "linha": "D", "forca": 84, "idade": 28, "potencial": 85, "posicao": "ZAG", "pe": "direito", "pais": "Polônia"},
   {"clube": "Monaco", "nome": "Djibril Sidibé", "linha": "D", "forca": 83, "idade": 24, "potencial": 84, "posicao": "LD", "pe": "direito"},
   {"clube": "Inter", "nome": "Roberto Gagliardini", "linha": "M", "forca": 79, "idade": 22, "potencial": 84, "posicao": "MC", "pe": "direito"},
+  {"clube": "Inter", "nome": "Cristian Ansaldi", "linha": "D", "forca": 80, "idade": 30, "potencial": 81, "posicao": "LE", "pe": "os dois", "pais": "Argentina", "antes": 2014},
   {"clube": "Boca Juniors", "nome": "Darío Benedetto", "linha": "A", "forca": 81, "idade": 26, "potencial": 82, "posicao": "CA", "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Nahuel Molina", "linha": "D", "forca": 74, "idade": 18, "potencial": 84, "posicao": "LD", "pe": "direito", "antes": 2022},
   {"clube": "Cruzeiro", "nome": "Fabrício Bruno", "linha": "D", "forca": 75, "idade": 20, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
@@ -143,6 +143,7 @@
   {"clube": "Rangers", "nome": "Niko Kranjčar", "linha": "M", "forca": 81, "idade": 32, "potencial": 82, "posicao": "MO", "pe": "os dois", "pais": "Croácia"},
   {"clube": "Deportivo", "nome": "Florin Andone", "linha": "A", "forca": 77, "idade": 23, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Romênia"},
   {"clube": "Celta", "nome": "Jozabed Sánchez", "linha": "M", "forca": 76, "idade": 25, "potencial": 78, "posicao": "MC", "pe": "direito"},
-  {"clube": "Roma", "nome": "Mário Rui", "linha": "D", "forca": 80, "idade": 25, "potencial": 82, "posicao": "LE", "pe": "esquerdo", "pais": "Portugal"}
+  {"clube": "Roma", "nome": "Mário Rui", "linha": "D", "forca": 80, "idade": 25, "potencial": 82, "posicao": "LE", "pe": "esquerdo", "pais": "Portugal"},
+  {"clube": "Barcelona", "nome": "Denis Suárez", "linha": "M", "forca": 75, "idade": 22, "potencial": 80, "posicao": "MC", "tambem": ["MD", "MO", "ME"], "pe": "direito", "antes": 2014}
  ]
 }

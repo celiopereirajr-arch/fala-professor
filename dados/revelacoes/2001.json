@@ -21,7 +21,6 @@
   {"clube": "São Paulo", "nome": "Kaká", "linha": "M", "forca": 78, "idade": 19, "potencial": 96, "posicao": "MO", "tambem": ["SA"], "pe": "os dois"},
   {"clube": "Ajax", "nome": "Ibrahimović", "linha": "A", "forca": 79, "idade": 19, "potencial": 95, "posicao": "CA", "pe": "direito", "pais": "Suécia"},
   {"clube": "Inter", "nome": "Materazzi", "linha": "D", "forca": 83, "idade": 28, "potencial": 87, "posicao": "ZAG", "pe": "esquerdo"},
-  {"clube": "River Plate", "nome": "Cambiasso", "linha": "M", "forca": 82, "idade": 21, "potencial": 90, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo"},
   {"clube": "Inter", "nome": "Cristiano Zanetti", "linha": "M", "forca": 80, "idade": 24, "potencial": 81, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Inter", "nome": "Kallon", "linha": "A", "forca": 73, "idade": 21, "potencial": 80, "posicao": "SA", "pe": "esquerdo", "pais": "Serra Leoa", "antes": 2000},
   {"clube": "Inter", "nome": "Gonzalo Sorondo", "linha": "D", "forca": 78, "idade": 22, "potencial": 83, "posicao": "ZAG", "pe": "esquerdo", "pais": "Uruguai"},
@@ -49,7 +48,6 @@
   {"clube": "Arsenal", "nome": "Jérémie Aliadière", "linha": "A", "forca": 70, "idade": 18, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "França"},
   {"clube": "Arsenal", "nome": "Francis Jeffers", "linha": "A", "forca": 72, "idade": 20, "potencial": 79, "posicao": "CA", "pe": "direito"},
   {"clube": "Arsenal", "nome": "Richard Wright", "linha": "G", "forca": 77, "idade": 24, "potencial": 78, "pe": "esquerdo"},
-  {"clube": "Arsenal", "nome": "Junichi Inamoto", "linha": "M", "forca": 77, "idade": 22, "potencial": 82, "posicao": "VOL", "pe": "direito", "pais": "Japão"},
   {"clube": "Porto", "nome": "Ricardo Carvalho", "linha": "D", "forca": 79, "idade": 23, "potencial": 88, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Liverpool", "nome": "Kirkland", "linha": "G", "forca": 72, "idade": 20, "potencial": 81, "pe": "direito"},
   {"clube": "Newcastle", "nome": "Bernard", "linha": "D", "forca": 73, "idade": 21, "potencial": 79, "posicao": "LD", "pe": "direito", "pais": "França", "antes": 2000},
@@ -116,6 +114,7 @@
   {"clube": "Celtic", "nome": "Steve Guppy", "linha": "A", "forca": 77, "idade": 32, "potencial": 78, "posicao": "PE", "pe": "esquerdo", "pais": "Inglaterra"},
   {"clube": "Galatasaray", "nome": "Ayhan", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Galatasaray", "nome": "Ümit Karan", "linha": "A", "forca": 79, "idade": 24, "potencial": 80, "posicao": "CA", "pe": "direito"},
+  {"clube": "Galatasaray", "nome": "Mondragón", "linha": "G", "forca": 85, "idade": 30, "potencial": 86, "pe": "direito", "pais": "Colômbia", "antes": 1998},
   {"clube": "Boca Juniors", "nome": "Tévez", "linha": "A", "forca": 75, "idade": 17, "potencial": 94, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito"},
   {"clube": "Boca Juniors", "nome": "Schiavi", "linha": "D", "forca": 82, "idade": 28, "potencial": 83, "posicao": "ZAG", "pe": "direito", "antes": 1997},
   {"clube": "PSG", "nome": "Pochettino", "linha": "D", "forca": 81, "idade": 29, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Argentina"},
@@ -161,7 +160,6 @@
   {"clube": "Rangers", "nome": "Michael Ball", "linha": "D", "forca": 73, "idade": 22, "potencial": 78, "posicao": "ZAG", "pe": "esquerdo", "pais": "Inglaterra"},
   {"clube": "Botafogo", "nome": "Taílson", "linha": "A", "forca": 77, "idade": 26, "potencial": 78, "posicao": "CA", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Jancarlos", "linha": "D", "forca": 70, "idade": 18, "potencial": 80, "posicao": "LD", "pe": "direito"},
-  {"clube": "Sevilla", "nome": "Gerardo Torrado", "linha": "M", "forca": 78, "idade": 22, "potencial": 83, "posicao": "VOL", "pe": "direito", "pais": "México"},
-  {"clube": "Benfica", "nome": "Marco Caneira", "linha": "D", "forca": 78, "idade": 22, "potencial": 82, "posicao": "ZAG", "pe": "direito"}
+  {"clube": "Sevilla", "nome": "Gerardo Torrado", "linha": "M", "forca": 78, "idade": 22, "potencial": 83, "posicao": "VOL", "pe": "direito", "pais": "México"}
  ]
 }

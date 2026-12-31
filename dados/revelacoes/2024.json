@@ -18,15 +18,18 @@
   {"clube": "Barcelona", "nome": "Dani Olmo", "linha": "M", "forca": 85, "idade": 26, "potencial": 86, "posicao": "MO", "pe": "direito"},
   {"clube": "Real Madrid", "nome": "Raúl Asencio", "linha": "D", "forca": 76, "idade": 21, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Betis", "nome": "Jesús Rodríguez", "linha": "A", "forca": 74, "idade": 18, "potencial": 84, "posicao": "PE", "pe": "direito"},
+  {"clube": "Betis", "nome": "Diego Llorente", "linha": "D", "forca": 83, "idade": 31, "potencial": 84, "posicao": "ZAG", "pe": "direito", "antes": 2022},
   {"clube": "Celta", "nome": "Fer López", "linha": "M", "forca": 72, "idade": 20, "potencial": 82, "posicao": "PD", "pe": "esquerdo"},
   {"clube": "Atlético de Madrid", "nome": "Alexander Sørloth", "linha": "A", "forca": 84, "idade": 29, "potencial": 85, "posicao": "CA", "pe": "esquerdo", "pais": "Noruega"},
   {"clube": "Atlético de Madrid", "nome": "Robin Le Normand", "linha": "D", "forca": 84, "idade": 28, "potencial": 85, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Atlético de Madrid", "nome": "Juan Musso", "linha": "G", "forca": 80, "idade": 30, "potencial": 81, "pe": "direito", "pais": "Argentina"},
+  {"clube": "Atlético de Madrid", "nome": "Giuliano Simeone", "linha": "A", "forca": 78, "idade": 21, "potencial": 85, "posicao": "PD", "tambem": ["ME", "CA"], "pe": "direito", "pais": "Argentina", "antes": 2022},
   {"clube": "Manchester United", "nome": "Leny Yoro", "linha": "D", "forca": 77, "idade": 18, "potencial": 89, "posicao": "ZAG", "pe": "direito", "pais": "França"},
   {"clube": "Manchester United", "nome": "Patrick Dorgu", "linha": "D", "forca": 77, "idade": 20, "potencial": 84, "posicao": "LE", "pe": "esquerdo", "pais": "Dinamarca"},
   {"clube": "Chelsea", "nome": "Josh Acheampong", "linha": "D", "forca": 72, "idade": 18, "potencial": 83, "posicao": "LD", "pe": "direito"},
   {"clube": "Chelsea", "nome": "Pedro Neto", "linha": "A", "forca": 84, "idade": 24, "potencial": 85, "posicao": "PD", "pe": "esquerdo", "pais": "Portugal"},
   {"clube": "Chelsea", "nome": "Mike Penders", "linha": "G", "forca": 74, "idade": 19, "potencial": 82, "pe": "esquerdo", "pais": "Bélgica"},
+  {"clube": "Chelsea", "nome": "Tosin Adarabioyo", "linha": "D", "forca": 81, "idade": 27, "potencial": 82, "posicao": "ZAG", "pe": "direito", "antes": 2019},
   {"clube": "Arsenal", "nome": "Myles Lewis-Skelly", "linha": "D", "forca": 76, "idade": 17, "potencial": 88, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Liverpool", "nome": "Rio Ngumoha", "linha": "A", "forca": 70, "idade": 16, "potencial": 85, "posicao": "PE", "pe": "direito"},
   {"clube": "Newcastle", "nome": "Will Osula", "linha": "A", "forca": 73, "idade": 21, "potencial": 78, "posicao": "CA", "pe": "direito", "pais": "Dinamarca"},
@@ -50,6 +53,7 @@
   {"clube": "Monaco", "nome": "Lamine Camara", "linha": "M", "forca": 78, "idade": 20, "potencial": 86, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Senegal"},
   {"clube": "Monaco", "nome": "Mika Biereth", "linha": "A", "forca": 78, "idade": 21, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Ajax", "nome": "Don-Angelo Konadu", "linha": "A", "forca": 71, "idade": 18, "potencial": 81, "posicao": "CA", "pe": "direito"},
+  {"clube": "Ajax", "nome": "Wout Weghorst", "linha": "A", "forca": 84, "idade": 32, "potencial": 85, "posicao": "CA", "pe": "direito", "antes": 2022},
   {"clube": "PSV", "nome": "Ryan Flamingo", "linha": "D", "forca": 77, "idade": 21, "potencial": 83, "posicao": "ZAG", "pe": "direito"},
   {"clube": "PSV", "nome": "Esmir Bajraktarevic", "linha": "A", "forca": 73, "idade": 19, "potencial": 81, "posicao": "PD", "pe": "esquerdo", "pais": "Bósnia"},
   {"clube": "Porto", "nome": "Rodrigo Mora", "linha": "M", "forca": 74, "idade": 17, "potencial": 89, "posicao": "MO", "pe": "direito"},
@@ -90,6 +94,7 @@
   {"clube": "Marseille", "nome": "Ismaël Koné", "linha": "M", "forca": 76, "idade": 22, "potencial": 81, "posicao": "MC", "pe": "direito", "pais": "Canadá"},
   {"clube": "Marseille", "nome": "Derek Cornelius", "linha": "D", "forca": 79, "idade": 27, "potencial": 80, "posicao": "ZAG", "pe": "esquerdo", "pais": "Canadá"},
   {"clube": "Zaragoza", "nome": "Samed Baždar", "linha": "A", "forca": 71, "idade": 20, "potencial": 78, "posicao": "CA", "pe": "direito", "pais": "Bósnia"},
-  {"clube": "Lyon", "nome": "Moussa Niakhaté", "linha": "D", "forca": 81, "idade": 28, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo", "pais": "Senegal"}
+  {"clube": "Lyon", "nome": "Moussa Niakhaté", "linha": "D", "forca": 81, "idade": 28, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo", "pais": "Senegal"},
+  {"clube": "Fiorentina", "nome": "Marin Pongračić", "linha": "D", "forca": 80, "idade": 27, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Croácia", "antes": 2021}
  ]
 }

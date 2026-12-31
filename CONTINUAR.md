@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **10.1** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.2** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -36,7 +36,7 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - História em subdivisões; tela comprida se divide.
 - Desenhos dos goleiros e ícones dos troféus ficam como estão.
 - Pés que ainda faltam: o Celito vai buscar. Lista tirada dos dados: quem não tem `pe`. Celta começa com 16 jogadores; Mariano Hoyas, Tárraga e Desio esperam o pé para entrar.
-- Clément (Lyon, 2000) deve ser o Jérémy Clément, de 1984: a idade e o ano não batem. Conferir antes de mexer.
+- Idade errada: corrigir nos dados e acrescentar uma linha em `IDCERTA` (`05-diretoria-e-propostas.js`), trocando a marca `S.nasc` por um número maior. A idade certa vale também nas carreiras em andamento. Teste: `ferramentas/testes/idades.py`.
 - Jogador sem pé conhecido: destro só quando o Celito mandou (os quatro da 9.5).
 - Pessoal, de portfólio, sem fins comerciais. Um repositório por jogo.
 

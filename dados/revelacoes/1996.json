@@ -74,7 +74,7 @@
   {"clube": "Rangers", "nome": "Joachim Björklund", "linha": "D", "forca": 80, "idade": 25, "potencial": 82, "posicao": "ZAG", "pais": "Suécia"},
   {"clube": "Sampdoria", "nome": "Ferron", "linha": "G", "forca": 80, "idade": 31, "potencial": 80},
   {"clube": "Napoli", "nome": "André Cruz", "linha": "D", "forca": 83, "idade": 28, "potencial": 84, "posicao": "ZAG", "tambem": ["VOL"], "pe": "esquerdo", "pais": "Brasil"},
-  {"clube": "Napoli", "nome": "Turrini", "linha": "M", "forca": 77, "idade": 27, "potencial": 78, "posicao": "ME"},
+  {"clube": "Napoli", "nome": "Turrini", "linha": "M", "forca": 77, "idade": 30, "potencial": 78, "posicao": "ME"},
   {"clube": "Chelsea", "nome": "Leboeuf", "linha": "D", "forca": 86, "idade": 28, "potencial": 87, "posicao": "ZAG", "pe": "direito", "pais": "França"},
   {"clube": "Manchester United", "nome": "Ronny Johnsen", "linha": "D", "forca": 82, "idade": 27, "potencial": 84, "posicao": "ZAG", "tambem": ["VOL"], "pe": "direito", "pais": "Noruega"},
   {"clube": "Celtic", "nome": "Cadete", "linha": "A", "forca": 82, "idade": 28, "potencial": 83, "posicao": "CA", "pais": "Portugal"},

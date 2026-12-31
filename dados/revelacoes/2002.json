@@ -7,6 +7,7 @@
   {"clube": "Santos", "nome": "Bóvio", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Santos", "nome": "Robinho", "linha": "A", "forca": 80, "idade": 18, "potencial": 92, "posicao": "SA", "pe": "direito"},
   {"clube": "Vasco", "nome": "Thiago Maciel", "linha": "D", "forca": 72, "idade": 20, "potencial": 77, "posicao": "LD", "pe": "direito"},
+  {"clube": "Vasco", "nome": "Wellington Monteiro", "linha": "M", "forca": 77, "idade": 24, "potencial": 78, "posicao": "VOL", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Da Silva", "linha": "M", "forca": 76, "idade": 24, "potencial": 77, "posicao": "MO", "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Jônatas", "linha": "M", "forca": 72, "idade": 20, "potencial": 78, "posicao": "MC", "pe": "direito"},
   {"clube": "Flamengo", "nome": "Liédson", "linha": "A", "forca": 83, "idade": 24, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Portugal"},

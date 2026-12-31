@@ -67,9 +67,10 @@
   {"clube": "PSV", "nome": "Marc Degryse", "linha": "A", "forca": 79, "idade": 31, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Bélgica"},
   {"clube": "Barcelona", "nome": "Laurent Blanc", "linha": "D", "forca": 86, "idade": 31, "potencial": 87, "posicao": "ZAG", "pe": "direito", "pais": "França"},
   {"clube": "Grêmio", "nome": "Mauro Galvão", "linha": "D", "forca": 83, "idade": 35, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
-  {"clube": "Guarani", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 23, "potencial": 88, "posicao": "CA", "pe": "esquerdo", "antes": 1998},
+  {"clube": "Guarani", "nome": "Aílton Gonçalves", "linha": "A", "forca": 78, "idade": 23, "potencial": 88, "posicao": "CA", "pe": "esquerdo", "antes": 1998, "fora": true},
   {"clube": "Guarani", "nome": "Renato Dirnei", "linha": "M", "forca": 73, "idade": 17, "potencial": 84, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "antes": 2004},
   {"clube": "Real Madrid", "nome": "Bodo Illgner", "linha": "G", "forca": 85, "idade": 29, "potencial": 86, "pe": "direito", "pais": "Alemanha"},
-  {"clube": "Inter", "nome": "Jocelyn Angloma", "linha": "D", "forca": 83, "idade": 31, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "França"}
+  {"clube": "Inter", "nome": "Jocelyn Angloma", "linha": "D", "forca": 83, "idade": 31, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "França"},
+  {"clube": "Internacional", "nome": "Julio César Enciso", "linha": "M", "forca": 76, "idade": 22, "potencial": 81, "posicao": "VOL", "pe": "direito", "pais": "Paraguai"}
  ]
 }

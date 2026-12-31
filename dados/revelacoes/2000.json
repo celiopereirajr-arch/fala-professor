@@ -45,6 +45,7 @@
   {"clube": "Barcelona", "nome": "Reina", "linha": "G", "forca": 74, "idade": 17, "potencial": 91, "pe": "direito"},
   {"clube": "Barcelona", "nome": "Gerard", "linha": "M", "forca": 72, "idade": 21, "potencial": 78, "posicao": "VOL", "pe": "direito", "antes": 2003},
   {"clube": "Corinthians", "nome": "Marcos Senna", "linha": "M", "forca": 76, "idade": 24, "potencial": 84, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
+  {"clube": "Corinthians", "nome": "Fábio Luciano", "linha": "D", "forca": 80, "idade": 25, "potencial": 82, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Deportivo", "nome": "Víctor", "linha": "M", "forca": 81, "idade": 24, "potencial": 82, "posicao": "MD", "pe": "direito"},
   {"clube": "Deportivo", "nome": "Pandiani", "linha": "A", "forca": 80, "idade": 24, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Uruguai"},
   {"clube": "Deportivo", "nome": "Diego Tristán", "linha": "A", "forca": 81, "idade": 24, "potencial": 82, "posicao": "CA", "pe": "os dois"},
@@ -74,6 +75,7 @@
   {"clube": "Fluminense", "nome": "Marcão", "linha": "M", "forca": 79, "idade": 28, "potencial": 80, "posicao": "VOL", "pe": "esquerdo", "antes": 1996},
   {"clube": "Guarani", "nome": "Mineiro", "linha": "M", "forca": 76, "idade": 25, "potencial": 81, "posicao": "VOL", "pe": "direito"},
   {"clube": "Guarani", "nome": "Renato Abreu", "linha": "M", "forca": 73, "idade": 21, "potencial": 79, "posicao": "MO", "pe": "esquerdo", "antes": 2001},
+  {"clube": "Guarani", "nome": "Fumagalli", "linha": "M", "forca": 75, "idade": 23, "potencial": 79, "posicao": "MO", "pe": "direito"},
   {"clube": "Borussia Dortmund", "nome": "Metzelder", "linha": "D", "forca": 78, "idade": 19, "potencial": 84, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Borussia Dortmund", "nome": "Oliseh", "linha": "M", "forca": 82, "idade": 26, "potencial": 83, "posicao": "VOL", "tambem": ["ZAG", "LD"], "pe": "direito", "pais": "Nigéria"},
   {"clube": "Bordeaux", "nome": "Smertin", "linha": "M", "forca": 76, "idade": 25, "potencial": 77, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Rússia", "antes": 1999},
@@ -108,6 +110,7 @@
   {"clube": "PSG", "nome": "Sylvain Distin", "linha": "D", "forca": 78, "idade": 23, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Parma", "nome": "Patrick Mboma", "linha": "A", "forca": 81, "idade": 30, "potencial": 82, "posicao": "CA", "pe": "esquerdo", "pais": "Camarões"},
   {"clube": "Cruzeiro", "nome": "Jefferson", "linha": "G", "forca": 77, "idade": 17, "potencial": 88, "pe": "esquerdo", "antes": 2003},
-  {"clube": "Palmeiras", "nome": "Rodrigo Taddei", "linha": "A", "forca": 77, "idade": 20, "potencial": 84, "posicao": "PD", "pe": "direito"}
+  {"clube": "Palmeiras", "nome": "Rodrigo Taddei", "linha": "A", "forca": 77, "idade": 20, "potencial": 84, "posicao": "PD", "pe": "direito"},
+  {"clube": "Palmeiras", "nome": "Tuta", "linha": "A", "forca": 79, "idade": 26, "potencial": 80, "posicao": "CA", "pe": "direito"}
  ]
 }

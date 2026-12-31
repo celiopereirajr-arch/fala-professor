@@ -68,6 +68,7 @@
   {"clube": "Ajax", "nome": "Cristian Chivu", "linha": "D", "forca": 79, "idade": 19, "potencial": 87, "posicao": "ZAG", "tambem": ["LE"], "pe": "esquerdo", "pais": "Romênia"},
   {"clube": "Monaco", "nome": "Dado Pršo", "linha": "A", "forca": 80, "idade": 25, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Croácia"},
   {"clube": "Corinthians", "nome": "Ewerthon", "linha": "A", "forca": 74, "idade": 18, "potencial": 84, "posicao": "SA", "pe": "direito", "antes": 2001},
-  {"clube": "Internacional", "nome": "Lúcio Flávio", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "MO", "pe": "direito", "antes": 2003}
+  {"clube": "Internacional", "nome": "Lúcio Flávio", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "MO", "pe": "direito", "antes": 2003},
+  {"clube": "Vasco", "nome": "Geder", "linha": "D", "forca": 72, "idade": 21, "potencial": 78, "posicao": "ZAG", "pe": "direito"}
  ]
 }

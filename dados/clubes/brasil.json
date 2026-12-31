@@ -96,7 +96,7 @@
    {"nome": "Júlio César", "linha": "M", "forca": 74, "idade": 22, "potencial": 76, "posicao": "MC", "pe": "direito"},
    {"nome": "Amoroso", "linha": "A", "forca": 85, "idade": 21, "potencial": 91, "posicao": "SA", "tambem": ["MO", "CA"], "pe": "direito"},
    {"nome": "Luizão", "linha": "A", "forca": 80, "idade": 19, "potencial": 88, "posicao": "CA", "pe": "direito"},
-   {"nome": "Aílton", "linha": "A", "forca": 74, "idade": 22, "potencial": 76, "posicao": "CA", "pe": "esquerdo"},
+   {"nome": "Aílton", "linha": "A", "forca": 74, "idade": 22, "potencial": 88, "posicao": "CA", "pe": "esquerdo"},
    {"nome": "Pitarelli", "linha": "G", "forca": 73, "idade": 20, "potencial": 77, "pe": "direito"},
    {"nome": "Léo Percovich", "linha": "G", "forca": 73, "idade": 27, "pe": "direito", "pais": "Uruguai"},
    {"nome": "Ânderson Lima", "linha": "D", "forca": 74, "idade": 22, "potencial": 81, "posicao": "LD", "pe": "direito"},

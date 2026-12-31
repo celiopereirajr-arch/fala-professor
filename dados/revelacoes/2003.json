@@ -20,6 +20,7 @@
   {"clube": "Flamengo", "nome": "Diego", "linha": "G", "forca": 72, "idade": 20, "potencial": 77, "pe": "direito"},
   {"clube": "Flamengo", "nome": "Jean", "linha": "A", "forca": 72, "idade": 20, "potencial": 81, "posicao": "CA", "tambem": ["PE"], "pe": "direito"},
   {"clube": "Flamengo", "nome": "Vinícius Pacheco", "linha": "M", "forca": 70, "idade": 18, "potencial": 76, "posicao": "PE", "pe": "esquerdo", "antes": 2009, "fora": true},
+  {"clube": "Flamengo", "nome": "Andrezinho", "linha": "M", "forca": 72, "idade": 20, "potencial": 79, "posicao": "MO", "pe": "direito"},
   {"clube": "Botafogo", "nome": "Fernando", "linha": "M", "forca": 75, "idade": 24, "potencial": 76, "posicao": "VOL", "tambem": ["ZAG", "LD", "MC"], "pe": "direito", "fora": true},
   {"clube": "Botafogo", "nome": "Renatinho", "linha": "D", "forca": 73, "idade": 23, "potencial": 75, "posicao": "LE", "pe": "esquerdo", "antes": 2000, "fora": true},
   {"clube": "Botafogo", "nome": "Túlio", "linha": "M", "forca": 77, "idade": 27, "potencial": 78, "posicao": "VOL", "pe": "direito", "antes": 2000},
@@ -141,6 +142,7 @@
   {"clube": "Boca Juniors", "nome": "Fabián Vargas", "linha": "M", "forca": 75, "idade": 23, "potencial": 79, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Colômbia", "antes": 2000},
   {"clube": "Boca Juniors", "nome": "Iarley", "linha": "A", "forca": 81, "idade": 29, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Brasil"},
   {"clube": "Guarani", "nome": "Alex Meschini", "linha": "M", "forca": 77, "idade": 21, "potencial": 85, "posicao": "MO", "tambem": ["ME", "SA"], "pe": "esquerdo"},
+  {"clube": "Guarani", "nome": "Paulo André", "linha": "D", "forca": 74, "idade": 20, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Deportivo", "nome": "Munúa", "linha": "G", "forca": 76, "idade": 25, "potencial": 77, "pe": "direito", "pais": "Uruguai", "antes": 2002},
   {"clube": "Real Madrid", "nome": "Antonio Núñez", "linha": "A", "forca": 74, "idade": 24, "potencial": 75, "posicao": "SA", "pe": "direito"},
   {"clube": "Leverkusen", "nome": "Jan-Ingwer Callsen-Bracker", "linha": "D", "forca": 71, "idade": 19, "potencial": 79, "posicao": "ZAG", "pe": "direito"}

@@ -64,7 +64,7 @@
    {"nome": "Vizcaíno", "linha": "M", "forca": 80, "idade": 29, "posicao": "VOL", "pe": "direito"},
    {"nome": "Roberto Fresnedoso", "linha": "M", "forca": 78, "idade": 22, "potencial": 80, "posicao": "MC", "pe": "direito"},
    {"nome": "Kiko", "linha": "A", "forca": 86, "idade": 23, "potencial": 89, "posicao": "CA", "tambem": ["MO", "SA"], "pe": "direito"},
-   {"nome": "Penev", "linha": "A", "forca": 84, "idade": 28, "posicao": "CA", "tambem": ["PE", "SA"], "pe": "direito", "pais": "Bulgária"},
+   {"nome": "Penev", "linha": "A", "forca": 84, "idade": 28, "posicao": "CA", "tambem": ["PE", "SA"], "pe": "esquerdo", "pais": "Bulgária"},
    {"nome": "Biagini", "linha": "A", "forca": 77, "idade": 18, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Argentina"},
    {"nome": "Correa", "linha": "A", "forca": 76, "idade": 20, "potencial": 79, "posicao": "CA", "pe": "direito", "pais": "Uruguai"}
   ]},

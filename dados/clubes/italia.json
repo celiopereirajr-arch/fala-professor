@@ -109,7 +109,7 @@
    {"nome": "Buffon", "linha": "G", "forca": 76, "idade": 17, "potencial": 98, "pe": "direito"},
    {"nome": "Cannavaro", "linha": "D", "forca": 82, "idade": 21, "potencial": 95, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Fernando Couto", "linha": "D", "forca": 86, "idade": 26, "potencial": 88, "posicao": "ZAG", "pe": "direito", "pais": "Portugal"},
-   {"nome": "Minotti", "linha": "D", "forca": 84, "idade": 28, "posicao": "ZAG", "pe": "direito"},
+   {"nome": "Minotti", "linha": "D", "forca": 84, "idade": 28, "posicao": "ZAG", "pe": "esquerdo"},
    {"nome": "Benarrivo", "linha": "D", "forca": 85, "idade": 27, "posicao": "LE", "tambem": ["LD"], "pe": "direito"},
    {"nome": "Apolloni", "linha": "D", "forca": 84, "idade": 28, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Di Chiara", "linha": "D", "forca": 81, "idade": 31, "posicao": "LE", "pe": "esquerdo"},
@@ -144,7 +144,7 @@
    {"nome": "Batistuta", "linha": "A", "forca": 94, "idade": 26, "potencial": 96, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Argentina"},
    {"nome": "Francesco Baiano", "linha": "A", "forca": 84, "idade": 27, "posicao": "SA", "pe": "direito"},
    {"nome": "Robbiati", "linha": "A", "forca": 78, "idade": 25, "potencial": 80, "posicao": "PD", "pe": "esquerdo"},
-   {"nome": "Flachi", "linha": "A", "forca": 73, "idade": 20, "potencial": 76, "posicao": "CA", "pe": "direito"}
+   {"nome": "Flachi", "linha": "A", "forca": 73, "idade": 20, "potencial": 76, "posicao": "CA", "pe": "esquerdo"}
   ]},
   {"nome": "Napoli", "cores": ["#1a8fd6", "#ffffff"], "lugares": 76000, "treinador": "Vujadin Boškov", "jogadores": [
    {"nome": "Taglialatela", "linha": "G", "forca": 83, "idade": 26, "potencial": 84, "pe": "direito"},
@@ -158,7 +158,7 @@
    {"nome": "Boghossian", "linha": "M", "forca": 79, "idade": 24, "potencial": 85, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "França"},
    {"nome": "Bordin", "linha": "M", "forca": 77, "idade": 30, "posicao": "VOL", "pe": "direito"},
    {"nome": "Buso", "linha": "M", "forca": 78, "idade": 25, "potencial": 79, "posicao": "MD", "pe": "direito"},
-   {"nome": "Pecchia", "linha": "M", "forca": 77, "idade": 21, "potencial": 80, "posicao": "MC", "pe": "esquerdo"},
+   {"nome": "Pecchia", "linha": "M", "forca": 77, "idade": 21, "potencial": 80, "posicao": "MC", "pe": "direito"},
    {"nome": "Fausto Pizzi", "linha": "M", "forca": 77, "idade": 27, "posicao": "MO", "pe": "esquerdo"},
    {"nome": "Agostini", "linha": "A", "forca": 79, "idade": 31, "posicao": "CA", "pe": "direito"},
    {"nome": "Di Napoli", "linha": "A", "forca": 77, "idade": 21, "potencial": 80, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo"},

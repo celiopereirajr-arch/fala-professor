@@ -40,7 +40,8 @@
    {"nome": "Hateley", "linha": "A", "forca": 80, "idade": 33, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo", "pais": "Inglaterra"},
    {"nome": "Durie", "linha": "A", "forca": 79, "idade": 29, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Salenko", "linha": "A", "forca": 79, "idade": 26, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Rússia"},
-   {"nome": "Durrant", "linha": "M", "forca": 77, "idade": 29, "posicao": "MC", "pe": "direito"}
+   {"nome": "Durrant", "linha": "M", "forca": 77, "idade": 29, "posicao": "MC", "pe": "direito"},
+   {"nome": "Trevor Steven", "linha": "M", "forca": 82, "idade": 32, "posicao": "MD", "pe": "direito", "pais": "Inglaterra"}
   ]}
  ]
 }

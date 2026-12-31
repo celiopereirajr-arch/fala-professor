@@ -44,7 +44,8 @@
    {"nome": "Vialli", "linha": "A", "forca": 91, "idade": 31, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Ravanelli", "linha": "A", "forca": 89, "idade": 26, "posicao": "CA", "pe": "esquerdo"},
    {"nome": "Padovano", "linha": "A", "forca": 82, "idade": 29, "posicao": "PE", "pe": "esquerdo"},
-   {"nome": "Lombardo", "linha": "A", "forca": 84, "idade": 29, "posicao": "PD", "pe": "direito"}
+   {"nome": "Lombardo", "linha": "A", "forca": 84, "idade": 29, "posicao": "PD", "pe": "direito"},
+   {"nome": "Giancarlo Marocchi", "linha": "M", "forca": 82, "idade": 30, "posicao": "MC", "pe": "esquerdo"}
   ]},
   {"nome": "Inter", "cores": ["#0b4ea2", "#111111"], "lugares": 85000, "treinador": "Ottavio Bianchi", "jogadores": [
    {"nome": "Pagliuca", "linha": "G", "forca": 90, "idade": 28, "pe": "direito"},

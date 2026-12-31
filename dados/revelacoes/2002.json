@@ -137,6 +137,7 @@
   {"clube": "Leverkusen", "nome": "Clemens Fritz", "linha": "D", "forca": 78, "idade": 22, "potencial": 83, "posicao": "LD", "pe": "direito"},
   {"clube": "Leverkusen", "nome": "Jan Šimák", "linha": "M", "forca": 78, "idade": 23, "potencial": 82, "posicao": "MO", "pe": "os dois", "pais": "República Tcheca"},
   {"clube": "Leverkusen", "nome": "Daniel Bierofka", "linha": "M", "forca": 74, "idade": 23, "potencial": 78, "posicao": "ME", "pe": "esquerdo"},
+  {"clube": "Leverkusen", "nome": "Teddy Lučić", "linha": "D", "forca": 80, "idade": 29, "potencial": 81, "posicao": "ZAG", "pe": "direito", "pais": "Suécia"},
   {"clube": "Napoli", "nome": "Montervino", "linha": "M", "forca": 76, "idade": 24, "potencial": 78, "posicao": "ME", "pe": "direito", "antes": 2001},
   {"clube": "Inter", "nome": "Giovanni Pasquale", "linha": "M", "forca": 74, "idade": 20, "potencial": 81, "posicao": "ME", "pe": "esquerdo"},
   {"clube": "Corinthians", "nome": "Marcinho", "linha": "M", "forca": 75, "idade": 21, "potencial": 81, "posicao": "MO", "pe": "direito", "antes": 2005},

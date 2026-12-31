@@ -65,6 +65,7 @@
   {"clube": "Marseille", "nome": "Adriano Gabiru", "linha": "M", "forca": 76, "idade": 23, "potencial": 78, "posicao": "MO", "pe": "esquerdo", "pais": "Brasil", "antes": 2001},
   {"clube": "Marseille", "nome": "Hemdani", "linha": "M", "forca": 74, "idade": 22, "potencial": 79, "posicao": "VOL", "pe": "direito", "antes": 2002, "pais": "Argélia"},
   {"clube": "Marseille", "nome": "Zoumana Camara", "linha": "D", "forca": 74, "idade": 21, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
+  {"clube": "Marseille", "nome": "Klas Ingesson", "linha": "M", "forca": 81, "idade": 32, "potencial": 81, "posicao": "VOL", "pe": "direito", "pais": "Suécia"},
   {"clube": "Lyon", "nome": "Marlet", "linha": "A", "forca": 78, "idade": 26, "potencial": 79, "posicao": "CA", "pe": "direito", "antes": 1998},
   {"clube": "Lyon", "nome": "Govou", "linha": "A", "forca": 76, "idade": 21, "potencial": 82, "posicao": "PD", "pe": "direito", "antes": 2003},
   {"clube": "Lyon", "nome": "Patrick Müller", "linha": "D", "forca": 82, "idade": 24, "potencial": 83, "posicao": "ZAG", "pe": "direito", "pais": "Suíça"},

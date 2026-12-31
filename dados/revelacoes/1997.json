@@ -70,6 +70,7 @@
   {"clube": "São Paulo", "nome": "Fábio Aurélio", "linha": "D", "forca": 72, "idade": 17, "potencial": 83, "posicao": "LE", "ala": true, "pe": "esquerdo", "antes": 2000},
   {"clube": "São Paulo", "nome": "Álvaro", "linha": "D", "forca": 74, "idade": 20, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
   {"clube": "São Paulo", "nome": "Zé Carlos Almeida", "linha": "D", "forca": 81, "idade": 30, "potencial": 82, "posicao": "LD", "pe": "direito"},
+  {"clube": "São Paulo", "nome": "Silas", "linha": "M", "forca": 82, "idade": 32, "potencial": 82, "posicao": "MO", "pe": "direito"},
   {"clube": "Vasco", "nome": "Hélton", "linha": "G", "forca": 74, "idade": 19, "potencial": 86, "pe": "direito"},
   {"clube": "Vasco", "nome": "Odvan", "linha": "D", "forca": 77, "idade": 23, "potencial": 82, "posicao": "ZAG", "pe": "direito", "antes": 1996},
   {"clube": "Vasco", "nome": "Nasa", "linha": "M", "forca": 78, "idade": 29, "potencial": 79, "posicao": "VOL", "pe": "direito"},
@@ -133,6 +134,7 @@
   {"clube": "Benfica", "nome": "Bruno Basto", "linha": "D", "forca": 73, "idade": 19, "potencial": 81, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Benfica", "nome": "Brian Deane", "linha": "A", "forca": 80, "idade": 29, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Inglaterra"},
   {"clube": "Benfica", "nome": "Tahar El Khalej", "linha": "D", "forca": 81, "idade": 29, "potencial": 82, "posicao": "ZAG", "pe": "direito", "pais": "Marrocos"},
+  {"clube": "Benfica", "nome": "Erwin Sánchez", "linha": "M", "forca": 82, "idade": 28, "potencial": 83, "posicao": "MO", "pe": "direito", "pais": "Bolívia"},
   {"clube": "Valencia", "nome": "Juanfran", "linha": "D", "forca": 77, "idade": 21, "potencial": 83, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Valencia", "nome": "Gerard", "linha": "M", "forca": 68, "idade": 18, "potencial": 78, "posicao": "VOL", "pe": "direito", "antes": 2000},
   {"clube": "Valencia", "nome": "Albelda", "linha": "M", "forca": 78, "idade": 19, "potencial": 86, "posicao": "VOL", "pe": "direito", "antes": 2002},
@@ -172,6 +174,7 @@
   {"clube": "Middlesbrough", "nome": "Robbie Stockdale", "linha": "D", "forca": 71, "idade": 18, "potencial": 81, "posicao": "LD", "pe": "direito", "pais": "Escócia"},
   {"clube": "Middlesbrough", "nome": "Alun Armstrong", "linha": "A", "forca": 74, "idade": 22, "potencial": 79, "posicao": "CA", "pe": "direito"},
   {"clube": "Middlesbrough", "nome": "Hamilton Ricard", "linha": "A", "forca": 78, "idade": 23, "potencial": 82, "posicao": "CA", "pe": "direito", "pais": "Colômbia"},
+  {"clube": "Middlesbrough", "nome": "Andy Townsend", "linha": "M", "forca": 81, "idade": 34, "potencial": 81, "posicao": "MC", "pe": "esquerdo", "pais": "Irlanda"},
   {"clube": "Bayern", "nome": "Thorsten Fink", "linha": "M", "forca": 78, "idade": 30, "potencial": 79, "posicao": "VOL", "pe": "direito"},
   {"clube": "Bayern", "nome": "Michael Tarnat", "linha": "M", "forca": 81, "idade": 28, "potencial": 82, "posicao": "VOL", "pe": "esquerdo"},
   {"clube": "Sevilla", "nome": "Jesuli", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "MO", "pe": "direito"},
@@ -210,6 +213,7 @@
   {"clube": "Sampdoria", "nome": "François Omam-Biyik", "linha": "A", "forca": 80, "idade": 31, "potencial": 81, "posicao": "CA", "pe": "direito", "pais": "Camarões"},
   {"clube": "Atlético de Madrid", "nome": "Jordi Lardín", "linha": "A", "forca": 80, "idade": 24, "potencial": 81, "posicao": "PE", "pe": "os dois"},
   {"clube": "Atlético de Madrid", "nome": "Rade Bogdanovic", "linha": "A", "forca": 80, "idade": 27, "potencial": 81, "posicao": "CA", "pe": "os dois", "pais": "Sérvia"},
-  {"clube": "Botafogo", "nome": "Jefferson", "linha": "D", "forca": 78, "idade": 27, "potencial": 79, "posicao": "ZAG", "pe": "esquerdo"}
+  {"clube": "Botafogo", "nome": "Jefferson", "linha": "D", "forca": 78, "idade": 27, "potencial": 79, "posicao": "ZAG", "pe": "esquerdo"},
+  {"clube": "Santos", "nome": "Careca", "linha": "A", "forca": 82, "idade": 37, "potencial": 82, "posicao": "CA", "pe": "direito"}
  ]
 }

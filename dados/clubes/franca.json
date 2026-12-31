@@ -60,7 +60,8 @@
    {"nome": "Toifilou Maoulida", "linha": "A", "forca": 68, "idade": 16, "potencial": 82, "posicao": "CA", "pe": "direito"},
    {"nome": "Alonzo", "linha": "G", "forca": 72, "idade": 22, "potencial": 81, "pe": "direito"},
    {"nome": "Porato", "linha": "G", "forca": 72, "idade": 21, "potencial": 82, "pe": "direito"},
-   {"nome": "Tembo", "linha": "M", "forca": 68, "idade": 23, "potencial": 70, "posicao": "ME", "pe": "direito"}
+   {"nome": "Tembo", "linha": "M", "forca": 68, "idade": 23, "potencial": 70, "posicao": "ME", "pe": "direito"},
+   {"nome": "Manuel Amoros", "linha": "D", "forca": 81, "idade": 33, "posicao": "LD", "tambem": ["LE"], "pe": "direito"}
   ]},
   {"nome": "Bordeaux", "cores": ["#14264f", "#ffffff"], "lugares": 35000, "treinador": "Slavoljub Muslin", "jogadores": [
    {"nome": "Huard", "linha": "G", "forca": 82, "idade": 28, "pe": "direito"},

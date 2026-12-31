@@ -110,6 +110,7 @@
   {"clube": "Feyenoord", "nome": "Bert Konterman", "linha": "D", "forca": 80, "idade": 27, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Napoli", "nome": "Stefan Schwoch", "linha": "A", "forca": 78, "idade": 29, "potencial": 78, "posicao": "CA", "pe": "direito"},
   {"clube": "Napoli", "nome": "Aljoša Asanović", "linha": "M", "forca": 82, "idade": 33, "potencial": 83, "posicao": "MO", "pe": "esquerdo", "pais": "Croácia"},
+  {"clube": "Napoli", "nome": "Igor Shalimov", "linha": "M", "forca": 81, "idade": 29, "potencial": 82, "posicao": "MC", "pe": "esquerdo", "pais": "Rússia"},
   {"clube": "Chelsea", "nome": "Mikael Forssell", "linha": "A", "forca": 73, "idade": 17, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Finlândia"},
   {"clube": "Manchester United", "nome": "Yorke", "linha": "A", "forca": 89, "idade": 26, "potencial": 91, "posicao": "CA", "tambem": ["PD", "SA"], "pe": "direito", "pais": "Trinidad e Tobago"},
   {"clube": "Milan", "nome": "Bierhoff", "linha": "A", "forca": 89, "idade": 30, "potencial": 89, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Alemanha"},

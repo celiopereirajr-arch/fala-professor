@@ -126,7 +126,9 @@
    {"nome": "Dani García", "linha": "A", "forca": 79, "idade": 21, "potencial": 83, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Pier", "linha": "A", "forca": 79, "idade": 24, "potencial": 81, "posicao": "CA", "pe": "direito"},
    {"nome": "Cedrún", "linha": "G", "forca": 74, "idade": 35, "pe": "direito"},
-   {"nome": "Paqui", "linha": "D", "forca": 74, "idade": 24, "potencial": 76, "posicao": "LE", "pe": "esquerdo"}
+   {"nome": "Paqui", "linha": "D", "forca": 74, "idade": 24, "potencial": 76, "posicao": "LE", "pe": "esquerdo"},
+   {"nome": "Miguel Pardeza", "linha": "A", "forca": 82, "idade": 30, "posicao": "SA", "tambem": ["PD"], "pe": "direito"},
+   {"nome": "José Oscar Herrera", "linha": "M", "forca": 81, "idade": 30, "posicao": "VOL", "tambem": ["ZAG"], "pe": "direito", "pais": "Uruguai"}
   ]},
   {"nome": "Deportivo", "cores": ["#2c6fc0", "#ffffff"], "lugares": 35000, "treinador": "John Toshack", "jogadores": [
    {"nome": "Liaño", "linha": "G", "forca": 82, "idade": 31, "pe": "direito"},
@@ -147,7 +149,8 @@
    {"nome": "Manjarín", "linha": "A", "forca": 81, "idade": 25, "potencial": 82, "posicao": "PD", "pe": "direito"},
    {"nome": "Radchenko", "linha": "A", "forca": 78, "idade": 24, "potencial": 80, "posicao": "CA", "tambem": ["PE", "SA"], "pe": "direito", "pais": "Rússia"},
    {"nome": "Elduayen", "linha": "G", "forca": 73, "idade": 30, "pe": "direito"},
-   {"nome": "Martín Vázquez", "linha": "M", "forca": 80, "idade": 29, "posicao": "MO", "pe": "direito"}
+   {"nome": "Martín Vázquez", "linha": "M", "forca": 80, "idade": 29, "posicao": "MO", "pe": "direito"},
+   {"nome": "Francisco Villarroya", "linha": "D", "forca": 81, "idade": 29, "posicao": "LE", "pe": "esquerdo"}
   ]},
   {"nome": "Betis", "cores": ["#12935a", "#ffffff"], "lugares": 50000, "treinador": "Lorenzo Serra Ferrer", "jogadores": [
    {"nome": "Jaro", "linha": "G", "forca": 80, "idade": 32, "pe": "direito"},

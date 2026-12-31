@@ -21,7 +21,8 @@
    {"nome": "Drulović", "linha": "A", "forca": 84, "idade": 26, "potencial": 87, "posicao": "PE", "tambem": ["PD", "SA", "CA"], "pe": "esquerdo", "pais": "Sérvia"},
    {"nome": "Kulkov", "linha": "A", "forca": 77, "idade": 29, "posicao": "CA", "pe": "direito", "pais": "Rússia"},
    {"nome": "Lipcsei", "linha": "A", "forca": 77, "idade": 23, "potencial": 79, "posicao": "CA", "pe": "direito", "pais": "Hungria"},
-   {"nome": "Nóvoa", "linha": "G", "forca": 73, "idade": 32, "pe": "direito"}
+   {"nome": "Nóvoa", "linha": "G", "forca": 73, "idade": 32, "pe": "direito"},
+   {"nome": "Lars Eriksson", "linha": "G", "forca": 81, "idade": 30, "pe": "direito", "pais": "Suécia"}
   ]},
   {"nome": "Benfica", "cores": ["#e2231a", "#ffffff"], "lugares": 78000, "treinador": "Artur Jorge", "jogadores": [
    {"nome": "Preud'homme", "linha": "G", "forca": 89, "idade": 36, "pe": "direito", "pais": "Bélgica"},

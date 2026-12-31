@@ -142,6 +142,7 @@
   {"clube": "Blackburn", "nome": "Per Frandsen", "linha": "M", "forca": 81, "idade": 29, "potencial": 82, "posicao": "MO", "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Blackburn", "nome": "Alan Kelly", "linha": "G", "forca": 79, "idade": 31, "potencial": 80, "pe": "direito", "pais": "Irlanda"},
   {"clube": "Lazio", "nome": "Simone Inzaghi", "linha": "A", "forca": 74, "idade": 23, "potencial": 78, "posicao": "SA", "pe": "direito", "antes": 2000},
+  {"clube": "Lazio", "nome": "Kennet Andersson", "linha": "A", "forca": 83, "idade": 32, "potencial": 83, "posicao": "CA", "pe": "direito", "pais": "Suécia"},
   {"clube": "Guarani", "nome": "Edu Dracena", "linha": "D", "forca": 73, "idade": 18, "potencial": 83, "posicao": "ZAG", "pe": "direito", "antes": 2000},
   {"clube": "Guarani", "nome": "Martinez", "linha": "M", "forca": 70, "idade": 19, "potencial": 78, "posicao": "VOL", "tambem": ["ZAG"], "pe": "esquerdo", "antes": 2001},
   {"clube": "Guarani", "nome": "Gléguer", "linha": "G", "forca": 75, "idade": 23, "potencial": 79, "pe": "direito"},

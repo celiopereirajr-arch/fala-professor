@@ -2,6 +2,8 @@
 const SO='dzevrcloqpsa',ORD='dzeFvErcloqpsa';
 const NTR=()=>S.y>=2020?5:3;
 const POSM=new Map();POS.forEach(l=>{const[k,v]=l.split('|');v.split(',').forEach(n=>POSM.set(n+'|'+k[0],k.slice(1)))});
+// Quem saiu dos dados e ainda está numa carreira guardada mantém a posição
+COR95[1].forEach(([n,o,b,k])=>k&&!POSM.has(n+b+'|'+o)&&POSM.set(n+b+'|'+o,k));
 // Função de origem, outras funções reais e se fez a ala. Sem dado, fica só a linha. O ano de nascimento separa homónimos
 const cod=p=>p.o==='G'?'':p.k??POSM.get(p.n+((S?.y||0)-p.a)+'|'+p.o)??POSM.get(p.n+'|'+p.o)??'',sr=p=>{const k=cod(p)[0];return SUB[k]?k:''},faz=(p,k)=>cod(p).slice(1).includes(k),ala=p=>cod(p).endsWith('+');
 // Pé de cada jogador: D direito, E esquerdo, A os dois, vazio quando não se sabe

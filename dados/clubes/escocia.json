@@ -19,13 +19,7 @@
    {"nome": "Van Hooijdonk", "linha": "A", "forca": 84, "idade": 25, "potencial": 85, "posicao": "CA", "tambem": ["SA"], "pe": "direito", "pais": "Holanda"},
    {"nome": "Andy Walker", "linha": "A", "forca": 77, "idade": 30, "posicao": "CA"},
    {"nome": "McLaughlin", "linha": "A", "forca": 74, "idade": 22, "potencial": 76, "posicao": "PE"},
-   {"nome": "Stewart Kerr", "linha": "G", "forca": 71, "idade": 21, "potencial": 76},
    {"nome": "Malky Mackay", "linha": "D", "forca": 70, "idade": 23, "potencial": 76, "posicao": "ZAG", "pe": "direito"},
-   {"nome": "Mark McNally", "linha": "D", "forca": 71, "idade": 24, "potencial": 73, "posicao": "ZAG"},
-   {"nome": "Falconer", "linha": "A", "forca": 74, "idade": 28, "posicao": "CA"},
-   {"nome": "McGinlay", "linha": "M", "forca": 74, "idade": 28, "posicao": "MC"},
-   {"nome": "Stuart Gray", "linha": "D", "forca": 69, "idade": 21, "potencial": 72, "posicao": "LE"},
-   {"nome": "Chris Hay", "linha": "A", "forca": 70, "idade": 21, "potencial": 72, "posicao": "CA"},
    {"nome": "Wieghorst", "linha": "M", "forca": 75, "idade": 24, "potencial": 77, "posicao": "MC", "pe": "direito", "pais": "Dinamarca"}
   ]},
   {"nome": "Rangers", "cores": ["#1b45a0", "#ffffff"], "lugares": 50000, "treinador": "Walter Smith", "jogadores": [
@@ -45,14 +39,8 @@
    {"nome": "McCoist", "linha": "A", "forca": 82, "idade": 32, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Hateley", "linha": "A", "forca": 80, "idade": 33, "posicao": "CA", "tambem": ["SA"], "pe": "esquerdo", "pais": "Inglaterra"},
    {"nome": "Durie", "linha": "A", "forca": 79, "idade": 29, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
-   {"nome": "Moore", "linha": "D", "forca": 73, "idade": 20, "potencial": 84, "posicao": "ZAG", "pais": "Austrália"},
-   {"nome": "Van Vossen", "linha": "A", "forca": 77, "idade": 27, "posicao": "PE", "pais": "Holanda"},
    {"nome": "Salenko", "linha": "A", "forca": 79, "idade": 26, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Rússia"},
-   {"nome": "Durrant", "linha": "M", "forca": 77, "idade": 29, "posicao": "MC", "pe": "direito"},
-   {"nome": "Neil Murray", "linha": "M", "forca": 73, "idade": 22, "potencial": 76, "posicao": "MC"},
-   {"nome": "Mikhailichenko", "linha": "M", "forca": 77, "idade": 32, "posicao": "MO", "pais": "Ucrânia"},
-   {"nome": "Colin Scott", "linha": "G", "forca": 71, "idade": 25, "potencial": 72},
-   {"nome": "Stephen Wright", "linha": "D", "forca": 71, "idade": 24, "potencial": 73, "posicao": "LD"}
+   {"nome": "Durrant", "linha": "M", "forca": 77, "idade": 29, "posicao": "MC", "pe": "direito"}
   ]}
  ]
 }

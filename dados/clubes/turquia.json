@@ -18,12 +18,7 @@
    {"nome": "Ümit Davala", "linha": "M", "forca": 72, "idade": 22, "potencial": 84, "posicao": "MD", "pe": "direito"},
    {"nome": "Hakan Şükür", "linha": "A", "forca": 84, "idade": 23, "potencial": 91, "posicao": "CA", "tambem": ["SA"], "pe": "direito"},
    {"nome": "Saunders", "linha": "A", "forca": 80, "idade": 31, "posicao": "CA", "pe": "direito", "pais": "País de Gales"},
-   {"nome": "Saffet", "linha": "A", "forca": 77, "idade": 26, "potencial": 78, "posicao": "CA", "pe": "direito"},
-   {"nome": "Volkan Kilimci", "linha": "G", "forca": 70, "idade": 25, "potencial": 71},
-   {"nome": "Sedat Balkanlı", "linha": "D", "forca": 72, "idade": 30, "posicao": "ZAG"},
-   {"nome": "Barry Venison", "linha": "D", "forca": 76, "idade": 31, "posicao": "ZAG", "pais": "Inglaterra"},
-   {"nome": "Mike Marsh", "linha": "M", "forca": 75, "idade": 26, "potencial": 76, "posicao": "MC", "pais": "Inglaterra"},
-   {"nome": "Evren Turhan", "linha": "M", "forca": 73, "idade": 23, "potencial": 75, "posicao": "MO"}
+   {"nome": "Saffet", "linha": "A", "forca": 77, "idade": 26, "potencial": 78, "posicao": "CA", "pe": "direito"}
   ]}
  ]
 }

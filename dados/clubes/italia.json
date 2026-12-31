@@ -6,7 +6,7 @@
    {"nome": "Ielpo", "linha": "G", "forca": 77, "idade": 32},
    {"nome": "Baresi", "linha": "D", "forca": 90, "idade": 35, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Maldini", "linha": "D", "forca": 95, "idade": 27, "posicao": "LE", "tambem": ["ZAG"], "pe": "os dois"},
-   {"nome": "Costacurta", "linha": "D", "forca": 89, "idade": 29, "posicao": "ZAG", "pe": "esquerdo"},
+   {"nome": "Costacurta", "linha": "D", "forca": 89, "idade": 29, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Tassotti", "linha": "D", "forca": 83, "idade": 35, "posicao": "ZAG", "pe": "direito"},
    {"nome": "Panucci", "linha": "D", "forca": 86, "idade": 22, "potencial": 91, "posicao": "LD", "tambem": ["ZAG"], "ala": true, "pe": "direito"},
    {"nome": "Filippo Galli", "linha": "D", "forca": 80, "idade": 32, "posicao": "ZAG", "pe": "direito"},

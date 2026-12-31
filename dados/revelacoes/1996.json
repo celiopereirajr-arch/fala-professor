@@ -21,6 +21,7 @@
   {"clube": "Leverkusen", "nome": "Robert Kovač", "linha": "D", "forca": 83, "idade": 22, "potencial": 84, "posicao": "ZAG", "tambem": ["LE", "LD"], "pe": "direito", "pais": "Croácia"},
   {"clube": "São Paulo", "nome": "França", "linha": "A", "forca": 78, "idade": 20, "potencial": 81, "posicao": "CA", "pe": "direito"},
   {"clube": "São Paulo", "nome": "Capone", "linha": "D", "forca": 77, "idade": 24, "potencial": 78, "posicao": "LD", "pe": "direito"},
+  {"clube": "São Paulo", "nome": "Víctor Aristizábal", "linha": "A", "forca": 82, "idade": 25, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Colômbia"},
   {"clube": "Bordeaux", "nome": "Micoud", "linha": "M", "forca": 81, "idade": 23, "potencial": 89, "posicao": "MO", "tambem": ["MC", "MD"], "pe": "direito"},
   {"clube": "Kaiserslautern", "nome": "Thomas Ernst", "linha": "G", "forca": 79, "idade": 28, "potencial": 80, "pe": "direito"},
   {"clube": "Bayern", "nome": "Jancker", "linha": "A", "forca": 80, "idade": 21, "potencial": 80, "posicao": "CA", "tambem": ["PE"], "pe": "direito"},
@@ -52,9 +53,12 @@
   {"clube": "Borussia Dortmund", "nome": "Lambert", "linha": "M", "forca": 81, "idade": 27, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito", "pais": "Escócia"},
   {"clube": "Sevilla", "nome": "Velasco", "linha": "D", "forca": 71, "idade": 20, "potencial": 78, "posicao": "ZAG", "pe": "direito", "antes": 2000},
   {"clube": "Flamengo", "nome": "Bruno Quadros", "linha": "D", "forca": 70, "idade": 19, "potencial": 76, "posicao": "ZAG", "pe": "direito", "antes": 2001},
+  {"clube": "Flamengo", "nome": "Gilberto", "linha": "D", "forca": 77, "idade": 20, "potencial": 84, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Newcastle", "nome": "Robert", "linha": "M", "forca": 76, "idade": 21, "potencial": 82, "posicao": "MO", "pe": "esquerdo", "pais": "França", "antes": 1999},
   {"clube": "Valencia", "nome": "Javier Farinós", "linha": "M", "forca": 75, "idade": 18, "potencial": 85, "posicao": "VOL", "pe": "direito"},
   {"clube": "Liverpool", "nome": "David Thompson", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "MC", "pe": "direito"},
-  {"clube": "PSV", "nome": "Marc Degryse", "linha": "A", "forca": 79, "idade": 31, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Bélgica"}
+  {"clube": "PSV", "nome": "Marc Degryse", "linha": "A", "forca": 79, "idade": 31, "potencial": 80, "posicao": "CA", "pe": "direito", "pais": "Bélgica"},
+  {"clube": "Barcelona", "nome": "Laurent Blanc", "linha": "D", "forca": 86, "idade": 31, "potencial": 87, "posicao": "ZAG", "pe": "direito", "pais": "França"},
+  {"clube": "Grêmio", "nome": "Mauro Galvão", "linha": "D", "forca": 83, "idade": 35, "potencial": 84, "posicao": "ZAG", "pe": "direito"}
  ]
 }

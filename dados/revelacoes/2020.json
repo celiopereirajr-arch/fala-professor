@@ -71,6 +71,7 @@
   {"clube": "Flamengo", "nome": "Léo Pereira", "linha": "D", "forca": 80, "idade": 24, "potencial": 81, "posicao": "ZAG", "pe": "esquerdo"},
   {"clube": "Flamengo", "nome": "Matheuzinho", "linha": "D", "forca": 74, "idade": 20, "potencial": 81, "posicao": "LD", "pe": "direito"},
   {"clube": "Santos", "nome": "Ângelo Gabriel", "linha": "A", "forca": 72, "idade": 15, "potencial": 81, "posicao": "PD", "pe": "esquerdo"},
+  {"clube": "Santos", "nome": "João Paulo", "linha": "G", "forca": 77, "idade": 25, "potencial": 79, "pe": "direito"},
   {"clube": "Corinthians", "nome": "Lucas Piton", "linha": "D", "forca": 74, "idade": 20, "potencial": 80, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Danilo Santos", "linha": "M", "forca": 77, "idade": 19, "potencial": 85, "posicao": "VOL", "tambem": ["MC"], "pe": "esquerdo"},
   {"clube": "Palmeiras", "nome": "Patrick de Paula", "linha": "M", "forca": 77, "idade": 21, "potencial": 79, "posicao": "VOL", "pe": "esquerdo"},
@@ -84,6 +85,7 @@
   {"clube": "Fluminense", "nome": "André Trindade", "linha": "M", "forca": 74, "idade": 19, "potencial": 84, "posicao": "VOL", "pe": "direito"},
   {"clube": "Fluminense", "nome": "Martinelli Santos", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "VOL", "tambem": ["MC"], "pe": "direito"},
   {"clube": "Fluminense", "nome": "Martinelli", "linha": "M", "forca": 74, "idade": 19, "potencial": 82, "posicao": "VOL", "pe": "direito"},
+  {"clube": "Fluminense", "nome": "Caio Paulista", "linha": "D", "forca": 74, "idade": 22, "potencial": 79, "posicao": "LE", "pe": "esquerdo"},
   {"clube": "Internacional", "nome": "Yuri Alberto", "linha": "A", "forca": 77, "idade": 19, "potencial": 84, "posicao": "CA", "pe": "direito"},
   {"clube": "Internacional", "nome": "Caio Vidal", "linha": "A", "forca": 73, "idade": 20, "potencial": 76, "posicao": "PE", "pe": "direito"},
   {"clube": "Internacional", "nome": "Johnny Cardoso", "linha": "M", "forca": 72, "idade": 18, "potencial": 83, "posicao": "MC", "tambem": ["VOL"], "pe": "direito", "pais": "Estados Unidos", "antes": 2022},
@@ -94,6 +96,7 @@
   {"clube": "Middlesbrough", "nome": "Chuba Akpom", "linha": "A", "forca": 80, "idade": 25, "potencial": 82, "posicao": "CA", "pe": "direito"},
   {"clube": "São Paulo", "nome": "Diego Costa", "linha": "D", "forca": 74, "idade": 21, "potencial": 80, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Vasco", "nome": "Matías Galarza Fonda", "linha": "M", "forca": 70, "idade": 18, "potencial": 80, "posicao": "MC", "pe": "esquerdo", "pais": "Paraguai"},
+  {"clube": "Vasco", "nome": "Germán Cano", "linha": "A", "forca": 83, "idade": 32, "potencial": 84, "posicao": "CA", "pe": "direito", "pais": "Argentina"},
   {"clube": "Feyenoord", "nome": "Bryan Linssen", "linha": "A", "forca": 77, "idade": 30, "potencial": 78, "posicao": "CA", "pe": "direito"}
  ]
 }

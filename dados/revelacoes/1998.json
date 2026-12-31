@@ -40,10 +40,12 @@
   {"clube": "Bayern", "nome": "Salihamidžić", "linha": "D", "forca": 82, "idade": 21, "potencial": 84, "posicao": "LD", "pe": "direito", "pais": "Bósnia"},
   {"clube": "Bayern", "nome": "Linke", "linha": "D", "forca": 83, "idade": 28, "potencial": 84, "posicao": "ZAG", "tambem": ["LD"], "pe": "direito", "antes": 1996},
   {"clube": "Bayern", "nome": "Jeremies", "linha": "M", "forca": 83, "idade": 24, "potencial": 87, "posicao": "VOL", "pe": "direito", "antes": 1996},
+  {"clube": "Bayern", "nome": "Stefan Effenberg", "linha": "M", "forca": 86, "idade": 30, "potencial": 87, "posicao": "MC", "pe": "direito"},
   {"clube": "Barcelona", "nome": "Xavi", "linha": "M", "forca": 76, "idade": 18, "potencial": 96, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
   {"clube": "Barcelona", "nome": "Pellegrino", "linha": "D", "forca": 81, "idade": 26, "potencial": 82, "posicao": "ZAG", "pe": "esquerdo", "pais": "Argentina", "antes": 1996},
   {"clube": "Grêmio", "nome": "Ronaldinho", "linha": "A", "forca": 78, "idade": 18, "potencial": 97, "posicao": "PE", "tambem": ["MO", "SA"], "pe": "direito"},
   {"clube": "Real Madrid", "nome": "Eto'o", "linha": "A", "forca": 73, "idade": 17, "potencial": 95, "posicao": "CA", "pe": "direito", "pais": "Camarões"},
+  {"clube": "Real Madrid", "nome": "Iván Campo", "linha": "D", "forca": 80, "idade": 24, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Marseille", "nome": "Luccin", "linha": "M", "forca": 76, "idade": 19, "potencial": 82, "posicao": "MC", "tambem": ["VOL"], "pe": "direito"},
   {"clube": "Ajax", "nome": "Grønkjær", "linha": "M", "forca": 80, "idade": 21, "potencial": 80, "posicao": "PE", "tambem": ["PD", "SA", "CA"], "pe": "direito", "pais": "Dinamarca"},
   {"clube": "Valencia", "nome": "Palop", "linha": "G", "forca": 79, "idade": 24, "potencial": 80, "pe": "direito"},
@@ -94,6 +96,7 @@
   {"clube": "Sampdoria", "nome": "Guglielmo Stendardo", "linha": "D", "forca": 70, "idade": 17, "potencial": 81, "posicao": "ZAG", "pe": "direito"},
   {"clube": "Rangers", "nome": "Neil McCann", "linha": "A", "forca": 79, "idade": 24, "potencial": 80, "posicao": "PE", "pe": "esquerdo"},
   {"clube": "Sevilla", "nome": "Nicolás Olivera", "linha": "A", "forca": 73, "idade": 20, "potencial": 80, "posicao": "SA", "pe": "os dois", "pais": "Uruguai"},
-  {"clube": "Bordeaux", "nome": "Hervé Alicarte", "linha": "D", "forca": 78, "idade": 24, "potencial": 79, "posicao": "ZAG", "pe": "esquerdo"}
+  {"clube": "Bordeaux", "nome": "Hervé Alicarte", "linha": "D", "forca": 78, "idade": 24, "potencial": 79, "posicao": "ZAG", "pe": "esquerdo"},
+  {"clube": "Roma", "nome": "Pierre Womé", "linha": "D", "forca": 76, "idade": 19, "potencial": 84, "posicao": "LE", "pe": "esquerdo", "pais": "Camarões"}
  ]
 }

@@ -115,6 +115,13 @@ for z in L:
         if z['lr'][2]<300 and z['at'] and z['at'][38]:v=(v+ci(z['at'][38]))/2
         z['l_']=lv(v);z['ls']='T'
     elif z['at'] and z['at'][38]:z['l_']=lv(ci(z['at'][38]),(.05,.18,.84,.955));z['ls']='N'
+# Nem todo torneio registra pênaltis (no México de 1995 a 2004, quase nenhum). Só valem como prova os jogos em torneios que registram:
+# por torneio e período de 5 anos, 50 gols ou mais e pelo menos 3% deles de pênalti
+GP=collections.defaultdict(lambda:[0,0]);JG=collections.defaultdict(list);JP={}
+for x in csv.DictReader(open('/home/claude/dl/th/player_performances.csv')):
+    k=(x['competition_id'],yy(x['season_name'])//5*5);GP[k][0]+=f(x['goals']);GP[k][1]+=f(x['penalty_goals'])
+    if x['player_id'] in ids:JG[x['player_id']].append((k,f(x['nb_on_pitch'])))
+for i,l in JG.items():JP[i]=sum(j for k,j in l if GP[k][0]>=50 and GP[k][1]>=.03*GP[k][0])
 # ---- 4. pênaltis: a nota do FIFA ou do CM e quantos converteu
 pp=pct([np.mean(sorted([q[4] for q in z['ff']])[-3:]) for z in L if z['ff'] and z['g']!='G']);pq=pct([z['at'][8] for z in L if z['at'] and z['at'][8] and z['g']!='G'])
 for z in L:
@@ -127,14 +134,17 @@ for z in L:
     if cv>=30:z['p_']=max(z['p_']+1,1)
     elif cv>=12:z['p_']=max(z['p_'],1) if not o else max(z['p_'],0)
     z['p_']=min(2,z['p_'])
-    # A nota sozinha não faz um batedor: com 150 jogos ou mais, quem nunca converteu não passa de 0, e quem converteu de 1 a 4 não passa de 1
-    if z['a'] and z['a']['j']>=150 and z['p_']>0:z['p_']=min(z['p_'],0 if cv<1 else 1 if cv<5 else 2)
+    # A nota sozinha não faz um batedor: com 150 jogos ou mais em torneios que registram pênaltis, quem nunca converteu não passa de 0, e quem converteu de 1 a 4 não passa de 1
+    if z['a'] and JP.get(z['i'],0)>=150 and z['p_']>0:z['p_']=min(z['p_'],0 if cv<1 else 1 if cv<5 else 2)
 # ---- 5. famosos com números em outras fontes: Sports Illustrated (pênaltis), Wikipédia (gols), imprensa (cartões)
-MAO={('Rogério Ceni','G'):dict(g=2,p=2),('Schmeichel','G'):dict(g=1),('Tiago Volpi','G'):dict(g=1,p=2),('Koeman','D'):dict(g=2,p=2),('Matthäus','D'):dict(g=2,p=2),('Litmanen','M'):dict(p=2),('Mendieta','M'):dict(p=2),('Ballack','M'):dict(p=2),('Yaya Touré','M'):dict(p=2),('Cole Palmer','M'):dict(p=2),('Šuker','A'):dict(p=2),('Balotelli','A'):dict(p=2),('Romário','A'):dict(p=2),('Maradona','M'):dict(p=1),('Erling Haaland','A'):dict(p=2),('Cantona','A'):dict(c=2,g=2,p=2),('Evair','A'):dict(g=1,p=2),('Messi','A'):dict(p=0),('David Villa','A'):dict(p=1),('Ibrahimović','A'):dict(p=1),('Jorginho Frello','M'):dict(p=1),('Shearer','A'):dict(p=1),('Del Piero','A'):dict(p=1),('Totti','A'):dict(p=1),('Roberto Baggio','A'):dict(p=2),
+MAO={('Rogério Ceni','G'):dict(g=2,p=2),('Schmeichel','G'):dict(g=1),('Tiago Volpi','G'):dict(g=0,p=2),('Hans-Jörg Butt','G'):dict(g=0,p=1),('Everson','G'):dict(g=1,p=0),('Koeman','D'):dict(g=2,p=2),('Matthäus','D'):dict(g=2,p=2),('Litmanen','M'):dict(p=2),('Mendieta','M'):dict(p=2),('Ballack','M'):dict(p=2),('Yaya Touré','M'):dict(p=2),('Cole Palmer','M'):dict(p=2),('Šuker','A'):dict(p=2),('Balotelli','A'):dict(p=2),('Romário','A'):dict(p=2),('Maradona','M'):dict(p=1),('Erling Haaland','A'):dict(p=2),('Cantona','A'):dict(c=2,g=2,p=2),('Evair','A'):dict(g=1,p=2),('Messi','A'):dict(p=0),('David Villa','A'):dict(p=1),('Ibrahimović','A'):dict(p=1),('Jorginho Frello','M'):dict(p=1),('Shearer','A'):dict(p=1),('Del Piero','A'):dict(p=1),('Totti','A'):dict(p=1),('Roberto Baggio','A'):dict(p=2),
 ('Júnior Baiano','D'):dict(c=2),('Dinho','M'):dict(c=1),('Laudrup','M'):dict(c=-2,g=1),('Klinsmann','A'):dict(g=1),('Papin','A'):dict(g=2,l=1),('Bebeto','A'):dict(g=2),('Rush','A'):dict(g=1),('Vialli','A'):dict(g=1),('Sammer','D'):dict(g=2,l=2),('Duncan Ferguson','A'):dict(c=2)}
 for z in L:
     for k,v in MAO.pop((z['k'][0],z['k'][1]),{}).items():z[k+'_']=v
 if MAO:print('NAO ACHEI',MAO)
+# Ronaldo: os dois rompimentos no joelho são de antes do período com registro
+for z in L:
+    if z['k']==('Ronaldo','A',1977):z['l_']=2
 if __name__=='__main__':
     for k in('c_','g_','l_','p_'):print(k,sorted(collections.Counter(z[k] for z in L).items()))
     print('fontes',collections.Counter(z.get('cs') for z in L),collections.Counter(z.get('gs') for z in L),collections.Counter(z.get('ls') for z in L),'1995 com algo',sum(1 for z in L if z['y']==1995 and(z.get('cs')or z.get('gs'))))

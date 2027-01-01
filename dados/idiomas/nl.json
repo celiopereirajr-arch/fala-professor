@@ -1166,5 +1166,7 @@
  "Expulsões": "Rode kaarten",
  "Lesões": "Blessures",
  "Gols de pênalti": "Goals uit strafschop",
- "O goleiro {n1} foi para a área!": "Doelman {n1} ging mee naar voren!"
+ "O goleiro {n1} foi para a área!": "Doelman {n1} ging mee naar voren!",
+ "{n1} vai para o gol": "{n1} gaat op doel staan",
+ "Derrubou o atacante na área: é pênalti.": "Hij haalde de spits neer in het strafschopgebied: strafschop."
 }

@@ -1166,5 +1166,7 @@
  "Expulsões": "Platzverweise",
  "Lesões": "Verletzungen",
  "Gols de pênalti": "Elfmetertore",
- "O goleiro {n1} foi para a área!": "Torwart {n1} ist mit nach vorne gegangen!"
+ "O goleiro {n1} foi para a área!": "Torwart {n1} ist mit nach vorne gegangen!",
+ "{n1} vai para o gol": "{n1} geht ins Tor",
+ "Derrubou o atacante na área: é pênalti.": "Er hat den Stürmer im Strafraum gefoult: Elfmeter."
 }

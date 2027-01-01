@@ -1166,5 +1166,7 @@
  "Expulsões": "Kırmızı kartlar",
  "Lesões": "Sakatlıklar",
  "Gols de pênalti": "Penaltı golleri",
- "O goleiro {n1} foi para a área!": "Kaleci {n1} ceza sahasına çıktı!"
+ "O goleiro {n1} foi para a área!": "Kaleci {n1} ceza sahasına çıktı!",
+ "{n1} vai para o gol": "{n1} kaleye geçiyor",
+ "Derrubou o atacante na área: é pênalti.": "Forveti ceza sahasında düşürdü: penaltı."
 }

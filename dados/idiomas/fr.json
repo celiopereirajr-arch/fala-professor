@@ -1166,5 +1166,7 @@
  "Expulsões": "Expulsions",
  "Lesões": "Blessures",
  "Gols de pênalti": "Buts sur penalty",
- "O goleiro {n1} foi para a área!": "Le gardien {n1} est monté dans la surface !"
+ "O goleiro {n1} foi para a área!": "Le gardien {n1} est monté dans la surface !",
+ "{n1} vai para o gol": "{n1} va dans les buts",
+ "Derrubou o atacante na área: é pênalti.": "Il a fauché l'attaquant dans la surface : penalty."
 }

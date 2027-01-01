@@ -42,6 +42,12 @@ function passoVar(){const v=G.vr,[m]=my(),s=m[v.x],o=m[v.x==='h'?'a':'h'],nm=S.t
   toca()}
  else{G.vr=null;if(v.k==='pen'&&v.ok)penalti(s);G.run=!G.av&&!G.pen;save();draw();if(G.run)timer=setTimeout(tick,500);else anda();return}
  save();draw();anda()}
+// Goleiro também se machuca (metade da chance de um jogador de linha) e, muito raramente, leva vermelho direto
+const GLES=.5/10.5,GVER=.02,daLinha=g=>R()<g?0:ri(1,10);
+// Derrubar o atacante na área sendo o último homem: pênalti e vermelho. Desde 2016 a regra perdoa quem tentou jogar a bola
+const ultimoG=s=>s.xi[0]!=null&&get(s.xi[0]).o==='G'&&R()<(S.y<2016?.015:.004);
+// Gol vazio, sem goleiro para entrar: alguém da linha vai para lá
+function noGol(s,mine){if(s.xi[0]!=null)return;let k=-1;s.xi.forEach((id,i)=>{if(i&&id!=null&&(k<0||get(id).s<get(s.xi[k]).s))k=i});if(k<0)return;const p=get(s.xi[k]);s.xi[0]=p.id;s.xi[k]=null;if(mine)G.ev.unshift(`${G.m}' ${p.n} vai para o gol`)}
 // Lesão em campo. ag: jogava no sacrifício e agravou
 function lesiona(m,s,k,p,mine,nm,y,ag){ag||=p.sc?1:0;if(!ag)(m.lx??=[]).push(p.id);let n=ag?ri(2,4):ri(1,4);
    // Lesão leve, ou qualquer uma sem trocas: o treinador escolhe se ele sai ou se fica em campo mancando
@@ -50,21 +56,21 @@ function lesiona(m,s,k,p,mine,nm,y,ag){ag||=p.sc?1:0;if(!ag)(m.lx??=[]).push(p.i
    if(s.c===S.me){s.xi[k]=null;s.lq=p.id;G.run=false;G.a=G.b=null;if(s.sub){s.les=(s.les||0)+1;G.a=k}rt(m);G.av={t:'les',tx:ag?`Piorou a lesão de ${p.n}`:`${p.n} lesionado`,sb:`${LESAO[n][0].toUpperCase()+LESAO[n].slice(1)}. Fora por ${jg(n)}. ${s.sub?'Escolha quem entra no lugar dele.':'Você não tem mais trocas: fica com '+camp(s).length+'.'}`}}
    else{const lk=lay(s.f,s.sl)[k].k,b=s.sub&&squad(s.c).filter(z=>!z.x&&!z.nx&&!s.xi.includes(z.id)&&!s.out.includes(z.id)&&!(s.rd||[]).includes(z.id)).sort((a,b)=>eff(b,s.sl[k],lk)-eff(a,s.sl[k],lk))[0];if(b){const z=place(s.xi,s.sl,s.im,k,b,s.f);s.xi=z.xi;s.sl=z.sl;s.im=z.im;s.sub--}else s.xi[k]=null;rt(m)}
    if(mine)G.ev.unshift(`${G.m}' Lesionado: ${p.n} (${nm})`)}
-function minuto(){const[qa,qd,qs]=cartoes(),pp=txPen(),rv=varN(),vl=G.m<90&&G.m!==45;G.ms.forEach(m=>[['h','a'],['a','h']].forEach(([x,y])=>{const s=m[x],mine=s.c===S.me||m[y].c===S.me,nm=S.t[s.c].n;if(mine&&G.vr)return;if(desespero(m,x))return;
+function minuto(){const[qa,qd,qs]=cartoes(),pp=txPen(),rv=varN(),vl=G.m<90&&G.m!==45;G.ms.forEach(m=>[m.h,m.a].forEach(s=>{if(s.xi[0]==null){noGol(s,[m.h.c,m.a.c].includes(S.me));rt(m)}}));G.ms.forEach(m=>[['h','a'],['a','h']].forEach(([x,y])=>{const s=m[x],mine=s.c===S.me||m[y].c===S.me,nm=S.t[s.c].n;if(mine&&G.vr)return;if(desespero(m,x))return;
   if(R()<m['p'+x]*tiraPe(s,m[y])){marcaG(m,x,autorG(s));if(mine&&rv&&vl&&!G.pen&&R()<rv[5])revisa('gol',x,1,{p:m.gs.at(-1)[2]})}
   else if(mine&&vl&&!G.pen&&R()<BANDA()/176){const p=autorG(s),l=m.l;marcaG(m,x,p);revisa('band',x,0,{p:p.id,l})}
   else if(mine&&vl&&rv&&!G.pen&&R()<rv[2]/176){const p=autorG(s),l=m.l;marcaG(m,x,p);revisa('gol',x,0,{p:p.id,l,mo:R()<.8?0:1})}
   if(mine&&G.vr)return;
-  if(R()<pp&&G.m!==45&&G.m<90&&!G.pen){if(mine){if(rv&&R()<rv[0])revisa('pen',x,1);else penalti(s)}else kick(m,x,y,s.xi.filter(z=>z!=null).map(get).sort((a,b)=>shot(b)-shot(a))[0])}
+  if(R()<pp&&G.m!==45&&G.m<90&&!G.pen){if(mine){if(rv&&R()<rv[0])revisa('pen',x,1);else if(ultimoG(m[y])){G.pf=x;expulsa(m,m[y],0,get(m[y].xi[0]),true,S.t[m[y].c].n,'Vermelho direto',s.c,'v',1)}else penalti(s)}else{if(ultimoG(m[y]))expulsa(m,m[y],0,get(m[y].xi[0]),false,S.t[m[y].c].n,'',s.c,'v');kick(m,x,y,s.xi.filter(z=>z!=null).map(get).sort((a,b)=>shot(b)-shot(a))[0])}}
   if(mine&&vl&&rv&&!G.pen&&!G.vr&&R()<rv[1]/176)revisa('pen',x,0);
   if(mine&&vl&&rv&&!G.pen&&!G.vr&&R()<rv[4]/176){const id=s.xi[ri(1,10)];if(id!=null&&!s.am?.[id])revisa('verm',x,0,{p:id})}
   if(mine&&G.vr)return;
   {const k=ri(0,10),id=s.xi[k];if(id!=null&&R()<(qa-s.sty*.0015)*nv(get(id),0,TAM)&&(k||R()<.3)){const p=get(id);s.am??={};if(!s.am[id]||R()<qs){s.am[id]=(s.am[id]||0)+1;if(s.am[id]>1)expulsa(m,s,k,p,mine,nm,'Segundo amarelo, expulso',m[y].c,2);else{p.ca=(p.ca||0)+1;if(p.ca>=3){p.ca=0;p.nx=Math.max(p.nx||0,1);p.w='suspenso';p.mt=[m[y].c,3]}if(mine)somaN(id,-.3),G.ev.unshift(`${G.m}' Amarelo: ${p.n} (${nm})${p.nx?', fora do próximo jogo':''}`)}}}}
   if(mine&&G.vr)return;
   if(s.c===S.me&&vl&&!G.pen&&!G.av){const k=s.xi.findIndex(id=>id!=null&&get(id).sc&&R()<(get(id).sc===2?.004:.0022));if(k>=0){lesiona(m,s,k,get(s.xi[k]),true,nm,y,1);return}}
-  {const k=ri(1,10),p=s.xi[k]==null?null:get(s.xi[k]),ve=p?qd*nv(p,0,TVE):0,le=p?.0007*nv(p,2,TLE):0;if(R()<ve+le){if(!(mine&&G.pen)){if(R()<ve/(ve+le)){if(mine&&rv&&vl&&R()<rv[3])revisa('verm',x,1,{p:p.id});else expulsa(m,s,k,p,mine,nm,'Vermelho direto',m[y].c,'v')}else lesiona(m,s,k,p,mine,nm,y)}}}}));
+  {const de=i=>s.xi[i]==null?null:get(s.xi[i]),kv=daLinha(GVER),kl=daLinha(GLES),pv=de(kv),pl=de(kl),ve=pv?qd*nv(pv,0,TVE):0,le=pl?.0007*nv(pl,2,TLE):0;if(R()<ve+le){if(!(mine&&G.pen)){const vm=R()<ve/(ve+le),k=vm?kv:kl,p=vm?pv:pl;if(vm){if(mine&&rv&&vl&&R()<rv[3])revisa('verm',x,1,{p:p.id});else expulsa(m,s,k,p,mine,nm,'Vermelho direto',m[y].c,'v')}else lesiona(m,s,k,p,mine,nm,y)}}}}));
  if(G.m%15===0)G.ms.forEach(m=>{[m.h,m.a].forEach(s=>s.xi.forEach((id,i)=>{if(id!=null){const p=get(id);p.e=Math.max(35,p.e-(i?ri(2,4):1))}}));banco(m);rt(m)})}
-function tick(){clearTimeout(timer);if(!G||!G.run)return;G.un=[];G.m++;anotaT();minuto();pontua();
+function tick(){clearTimeout(timer);if(!G||!G.run)return;if(G.pf){const[m]=my(),s=m[G.pf];delete G.pf;if(s.xi.some(z=>z!=null)){[m.h,m.a].forEach(q=>noGol(q,true));rt(m);penalti(s);save();draw();anda();return}}G.un=[];G.m++;anotaT();minuto();pontua();
  if(G.m===45){G.run=false;G.ev.unshift('Intervalo')}if(G.m>=90){G.run=false;if(G.tc)comecaTc();else{G.fim=true;finish()}}
  if(G.vr?.k==='exp'&&(G.fim||G.pen||G.dp))G.vr=null;
  toca();if(G.m%5===0||!G.run)save();if(!(dedo&&Date.now()-dedo<1500&&G.run))draw();if(G.run)timer=setTimeout(tick,G.sp);else anda()}

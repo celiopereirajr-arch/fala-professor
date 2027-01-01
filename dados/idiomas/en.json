@@ -1166,5 +1166,7 @@
  "Expulsões": "Red cards",
  "Lesões": "Injuries",
  "Gols de pênalti": "Penalty goals",
- "O goleiro {n1} foi para a área!": "Goalkeeper {n1} went up into the box!"
+ "O goleiro {n1} foi para a área!": "Goalkeeper {n1} went up into the box!",
+ "{n1} vai para o gol": "{n1} goes in goal",
+ "Derrubou o atacante na área: é pênalti.": "He brought the striker down in the box: penalty."
 }

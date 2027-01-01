@@ -1166,5 +1166,7 @@
  "Expulsões",
  "Lesões",
  "Gols de pênalti",
- "O goleiro {n1} foi para a área!"
+ "O goleiro {n1} foi para a área!",
+ "{n1} vai para o gol",
+ "Derrubou o atacante na área: é pênalti."
 ]

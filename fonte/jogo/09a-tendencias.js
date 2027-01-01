@@ -4,7 +4,8 @@ const TD0=[0,0,0,0],tend=p=>TDM.get(p.n+' '+p.o+((S?.y||0)-p.a))??TDM.get(p.n+' 
 // Quanto cada nível muda a chance. Na média dos jogadores dá 1: o total de cartões, gols e lesões por jogo continua o mesmo
 const TAM=[.39,.68,.97,1.29,1.75],TVE=[.29,.58,.91,1.44,2.3],TLE=[.5,.72,.97,1.4,2],TGO=[.55,.78,1,1.35,1.8],nv=(p,i,t)=>t[tend(p)[i]+2];
 // A conta que equilibra: quem é mais expulso defende um pouco melhor, e quem faz mais gols do que os outros da posição ataca melhor e defende pior, na mesma medida
-const TDEF=.5,TATQ=1.5;
+const TDEF=.5,TATQ=4;
+// Em rate, sg*sg*.03 devolve o pouco que um time inteiro de um estilo só perderia no saldo
 // Números de cada um nesta carreira: jogos, gols, amarelos, expulsões, lesões, pênaltis batidos e convertidos
 function contaC(m){const h=id=>{const p=id==null?null:get(id);return p?p.h??=[0,0,0,0,0,0,0]:null},mais=(id,i,n=1)=>{const q=h(id);if(q)q[i]+=n};
  [m.h,m.a].forEach(s=>{new Set([...s.xi,...(s.out||[]),...(s.rd||[])]).forEach(id=>mais(id,0));Object.entries(s.am||{}).forEach(([id,n])=>mais(+id,2,n))});

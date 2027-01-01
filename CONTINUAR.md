@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **10.23** (1/1/2027). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.24** (1/1/2027). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -23,10 +23,10 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Tendências (10.22), em `dados/tendencias.json` e `fonte/jogo/09a-tendencias.js`: cartões, gols, lesões e pênaltis de cada jogador, de -2 a 2, tiradas da carreira real. Sem dado, fica neutro; não inventar. **Não aparecem nem são explicadas no jogo.** Dicas, só muito discretas.
   - Equilíbrio é a alma da ideia: quem é mais expulso defende um pouco melhor; quem participa de mais gols do que os outros da mesma posição ataca melhor e defende pior, na mesma medida. Lesão é só desvantagem, e o passe fica até 12% mais barato. O total de cartões, gols e lesões por jogo não muda, só quem os recebe. Teste: `ferramentas/testes/tendencias.py` (o saldo tem que ficar perto de zero).
   - Lesão conta por jogo disputado, não pelo total. Gol compara com a própria posição. Pênalti usa convertidos sobre batidos quando há, ou a nota do FIFA e do CM.
-  - Na cobrança, a lista vem do melhor para o pior batedor, sem avisar.
-  - Goleiro artilheiro (10.23): Ceni, quando é titular, chega perto dos 100 gols na carreira, como na vida real; Butt e Volpi só batem pênalti. O jogo tem bem menos partidas por ano, então a média dele por jogo é maior que a real.
+  - Na cobrança, a lista vem do melhor para o pior batedor, sem avisar. A posição não conta: vale como ele bate na vida real, e a força só desempata (10.24).
+  - Goleiro artilheiro: o Ceni tem que ser o maior da história do jogo, mas na proporção dos outros, sem inflar para chegar aos números reais (decidido na 10.24). Butt e Volpi só batem pênalti.
   - Na Taça, no jogo que decide a vaga e faltando um gol, o goleiro pode ir para a área e marcar: 1% por minuto dos 88 aos 90.
-  - Estilo do time: o esquema pesa bastante (5-4-1 faz e toma uns 40% menos gols que o 4-4-2); os jogadores pesam pouco (dez artilheiros: 1,44 a 1,47; dez que quase não marcam: 1,11 a 1,14). Subir `TATQ` de 1,5 para 4 daria 1,80 a 1,89 e 0,89 a 0,93: à espera da opinião dele.
+  - Estilo do time (10.24): time cheio de artilheiros faz e toma mais (1,76 a 1,76 por jogo); time que quase não marca faz e toma menos (0,87 a 0,90). O esquema também pesa: o 5-4-1 faz e toma uns 40% menos que o 4-4-2.
   - Ficha do jogador: começa do zero e conta só o que ele faz na carreira (`p.h`: jogos, gols, amarelos, expulsões, lesões, pênaltis batidos e convertidos). Nunca mostrar números da vida real.
   - Fontes: jogos e lesões do Transfermarkt (salimt), FIFA 07 a 14, 21 e 26, CM 97/98 e 01/02; uns 30 famosos por Wikipédia e imprensa.
 - Diretoria: pode cobrar, mas não demite time vivo na tabela. Só demite por resultado depois de 8 rodadas e 8 jogos no clube. Aviso grande quando o cargo está em risco.

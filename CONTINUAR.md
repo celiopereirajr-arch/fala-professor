@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **10.24** (1/1/2027). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.25** (1/1/2027). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -24,6 +24,7 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
   - Equilíbrio é a alma da ideia: quem é mais expulso defende um pouco melhor; quem participa de mais gols do que os outros da mesma posição ataca melhor e defende pior, na mesma medida. Lesão é só desvantagem, e o passe fica até 12% mais barato. O total de cartões, gols e lesões por jogo não muda, só quem os recebe. Teste: `ferramentas/testes/tendencias.py` (o saldo tem que ficar perto de zero).
   - Lesão conta por jogo disputado, não pelo total. Gol compara com a própria posição. Pênalti usa convertidos sobre batidos quando há, ou a nota do FIFA e do CM.
   - Na cobrança, a lista vem do melhor para o pior batedor, sem avisar. A posição não conta: vale como ele bate na vida real, e a força só desempata (10.24).
+  - A nota sozinha não faz um batedor (10.25): jogador de linha com 150 jogos ou mais na base e nenhum pênalti convertido não passa de 0; de 1 a 4, não passa de 1. Não vale para negativos, goleiros nem famosos ajustados à mão (`MAO`).
   - Goleiro artilheiro: o Ceni tem que ser o maior da história do jogo, mas na proporção dos outros, sem inflar para chegar aos números reais (decidido na 10.24). Butt e Volpi só batem pênalti.
   - Na Taça, no jogo que decide a vaga e faltando um gol, o goleiro pode ir para a área e marcar: 1% por minuto dos 88 aos 90.
   - Estilo do time (10.24): time cheio de artilheiros faz e toma mais (1,76 a 1,76 por jogo); time que quase não marca faz e toma menos (0,87 a 0,90). O esquema também pesa: o 5-4-1 faz e toma uns 40% menos que o 4-4-2.

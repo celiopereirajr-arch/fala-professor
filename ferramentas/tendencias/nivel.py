@@ -127,6 +127,8 @@ for z in L:
     if cv>=30:z['p_']=max(z['p_']+1,1)
     elif cv>=12:z['p_']=max(z['p_'],1) if not o else max(z['p_'],0)
     z['p_']=min(2,z['p_'])
+    # A nota sozinha não faz um batedor: com 150 jogos ou mais, quem nunca converteu não passa de 0, e quem converteu de 1 a 4 não passa de 1
+    if z['a'] and z['a']['j']>=150 and z['p_']>0:z['p_']=min(z['p_'],0 if cv<1 else 1 if cv<5 else 2)
 # ---- 5. famosos com números em outras fontes: Sports Illustrated (pênaltis), Wikipédia (gols), imprensa (cartões)
 MAO={('Rogério Ceni','G'):dict(g=2,p=2),('Schmeichel','G'):dict(g=1),('Tiago Volpi','G'):dict(g=1,p=2),('Koeman','D'):dict(g=2,p=2),('Matthäus','D'):dict(g=2,p=2),('Litmanen','M'):dict(p=2),('Mendieta','M'):dict(p=2),('Ballack','M'):dict(p=2),('Yaya Touré','M'):dict(p=2),('Cole Palmer','M'):dict(p=2),('Šuker','A'):dict(p=2),('Balotelli','A'):dict(p=2),('Romário','A'):dict(p=2),('Maradona','M'):dict(p=1),('Erling Haaland','A'):dict(p=2),('Cantona','A'):dict(c=2,g=2,p=2),('Evair','A'):dict(g=1,p=2),('Messi','A'):dict(p=0),('David Villa','A'):dict(p=1),('Ibrahimović','A'):dict(p=1),('Jorginho Frello','M'):dict(p=1),('Shearer','A'):dict(p=1),('Del Piero','A'):dict(p=1),('Totti','A'):dict(p=1),('Roberto Baggio','A'):dict(p=2),
 ('Júnior Baiano','D'):dict(c=2),('Dinho','M'):dict(c=1),('Laudrup','M'):dict(c=-2,g=1),('Klinsmann','A'):dict(g=1),('Papin','A'):dict(g=2,l=1),('Bebeto','A'):dict(g=2),('Rush','A'):dict(g=1),('Vialli','A'):dict(g=1),('Sammer','D'):dict(g=2,l=2),('Duncan Ferguson','A'):dict(c=2)}

@@ -77,7 +77,7 @@ Programas em `ferramentas/tendencias/`, **só para consulta**: usam pastas que n
 2. Puxar quem tem poucos jogos para a média da posição: cartões, somar 160 jogos típicos; gols, 60; lesões, 40.
 3. Cortar por percentil: os 5% de baixo são -2; até 22%, -1; até 80%, 0; até 95%, 1; o resto, 2. Quando só há nota de outro jogo, cortes mais exigentes (4, 15, 86 e 96,5).
 4. Lesões: tirar doença, covid e descanso. Contar só as temporadas a partir de 2005, quando o registro é melhor, e exigir 80 jogos nelas. 65% do peso é o número de lesões e 35%, os dias parados.
-5. Pênaltis: quem converteu 30 ou mais sobe um nível; 12 ou mais nunca fica negativo.
+5. Pênaltis: quem converteu 30 ou mais sobe um nível; 12 ou mais nunca fica negativo. Com 150 jogos ou mais, quem nunca converteu não passa de 0, e quem converteu de 1 a 4 não passa de 1, por melhor que seja a nota.
 6. Uns 30 famosos foram ajustados à mão, com fonte (lista `MAO` no `nivel.py`).
 
 | Fonte | O que traz |

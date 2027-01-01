@@ -16,7 +16,7 @@ const chute=(p,gk)=>R()<Math.max(.5,Math.min(.93,.76+(S.tp&&p.c===S.me?.04:0)+(s
 function fimDP(n,k){if(Math.max(...k)<=5)return n[0]>n[1]+5-k[1]||n[1]>n[0]+5-k[0];return k[0]===k[1]&&n[0]!==n[1]}
 // Fecha uma data da Taça: guarda os resultados, decide quem passa e sorteia a fase seguinte
 function fechaTc(ms){const T=S.tc,k=T.k,f=fase(k),ult=f===5||mao(k)===1,jog=new Set();
- ms.forEach(m=>{const t=m.t;t.g[mao(k)]=[m.h.g,m.a.g,golsX(m).map(g=>g.join('.')).join(',')];jog.add(m.h.c).add(m.a.c);
+ ms.forEach(m=>{contaC(m);const t=m.t;t.g[mao(k)]=[m.h.g,m.a.g,golsX(m).map(g=>g.join('.')).join(',')];jog.add(m.h.c).add(m.a.c);
   [m.h,m.a].forEach(s=>[...s.xi,...(s.out||[])].forEach(id=>{const p=id==null?null:get(id);if(p){p.e=Math.max(35,p.e-ri(1,3));p.ev=(p.ev||0)+(R()-.5)*.4}}));
   if(ult){let w=decide(t,f);if(w==null){const n=m.dp||penAuto(m);t.p=m.h.c===t.a?n:[n[1],n[0]];w=t.p[0]>t.p[1]?t.a:t.b}t.w=w}});
  S.p.forEach(p=>{if(jog.has(p.c)){if(p.x)p.x--;if(p.nx){p.x=p.nx;delete p.nx}if(!p.x)delete p.mt}p.e=Math.min(100,p.e+9)});

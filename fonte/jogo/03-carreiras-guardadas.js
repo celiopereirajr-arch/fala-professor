@@ -1,6 +1,6 @@
 let S=null,tab='time',G=null,timer=0,mk='',edC=0,tDiv=null,vt=0,mt='proc',lim=30,cloudOK=false,look=true,saved='';
 const F={q:'',o:'',s:0,d:'',m:'',i:'',t:'s',ok:true},CH=[14e6,11e6,8e6,6e6,4e6,3e6],AR=[35e5,28e5,2e6,15e5,1e6,7e5],MIN={G:1,D:4,M:3,A:2};
-const val=p=>Math.round((Math.pow(Math.max(1,p.s+(p.a<=23?Math.max(0,p.pt-p.s)*.45:0)-55)/10,3.2)*320e3+40e3)*(p.a>=34?.3:p.a>=32?.5:p.a>=30?.75:1)),wage=p=>Math.round(Math.pow(Math.max(1,p.s-55)/10,3.2)*1920+1740);
+const val=p=>Math.round((Math.pow(Math.max(1,p.s+(p.a<=23?Math.max(0,p.pt-p.s)*.45:0)-55)/10,3.2)*320e3+40e3)*(p.a>=34?.3:p.a>=32?.5:p.a>=30?.75:1)*(1-.06*Math.max(0,tend(p)[2]))),wage=p=>Math.round(Math.pow(Math.max(1,p.s-55)/10,3.2)*1920+1740);
 const say=t=>{$('msg').textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>$('msg').textContent='',4200)};
 let modo=0,saiHd=false;
 const vis=()=>!S?.hd,nf=v=>vis()?`<span class="n">${v}</span>`:'',semF=t=>vis()?t:t.replace(/ para força \d+/,'');

@@ -12,6 +12,7 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 |---|---|
 | `dados/clubes/` | Um arquivo por país: os clubes e quem jogava neles em 1995. |
 | `dados/revelacoes/` | Um arquivo por ano, de 1996 a 2026: quem aparece e em que clube. |
+| `dados/tendencias.json` | Como cada jogador se comporta em campo, de -2 a 2, conforme a carreira real. Sem dado, fica de fora. |
 | `dados/treinadores.json` | Os treinadores que chegam depois de 1995, com o ano e o clube onde começaram, e o ano em que cada um parou. |
 | `dados/paises.json` | Os países, pela ordem em que as bandeiras estão na imagem. |
 | `dados/esquemas.json` | Posições, esquemas e quanto cada posição rende em outra. |

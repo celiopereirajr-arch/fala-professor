@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **10.21** (31/12/2026). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.22** (1/1/2027). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -20,6 +20,12 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 - Nenhum clube pode começar com elenco magro, na casa dos 14 jogadores. Mas "colocar nome só por colocar" também não.
 - Mercado simples: jogador não recusa proposta.
 - Lesões raras e calmas. O botão de líbero fica.
+- Tendências (10.22), em `dados/tendencias.json` e `fonte/jogo/09a-tendencias.js`: cartões, gols, lesões e pênaltis de cada jogador, de -2 a 2, tiradas da carreira real. Sem dado, fica neutro; não inventar. **Não aparecem nem são explicadas no jogo.** Dicas, só muito discretas.
+  - Equilíbrio é a alma da ideia: quem é mais expulso defende um pouco melhor; quem participa de mais gols do que os outros da mesma posição ataca melhor e defende pior, na mesma medida. Lesão é só desvantagem, e o passe fica até 12% mais barato. O total de cartões, gols e lesões por jogo não muda, só quem os recebe. Teste: `ferramentas/testes/tendencias.py` (o saldo tem que ficar perto de zero).
+  - Lesão conta por jogo disputado, não pelo total. Gol compara com a própria posição. Pênalti usa convertidos sobre batidos quando há, ou a nota do FIFA e do CM.
+  - Na cobrança, a lista vem do melhor para o pior batedor, sem avisar.
+  - Ficha do jogador: começa do zero e conta só o que ele faz na carreira (`p.h`: jogos, gols, amarelos, expulsões, lesões, pênaltis batidos e convertidos). Nunca mostrar números da vida real.
+  - Fontes: jogos e lesões do Transfermarkt (salimt), FIFA 07 a 14, 21 e 26, CM 97/98 e 01/02; uns 30 famosos por Wikipédia e imprensa.
 - Diretoria: pode cobrar, mas não demite time vivo na tabela. Só demite por resultado depois de 8 rodadas e 8 jogos no clube. Aviso grande quando o cargo está em risco.
 - Má fase não dá prêmio: treinador comum, em crise ou demitido, não é chamado por clube maior. Só um treinador de nome (cinco temporadas, título da 1ª, da 2ª ou Taça, valor alto e entre os dez do ranking) pode ser, às vezes e no máximo uma vez por temporada, como o Luxemburgo. Teste: `ferramentas/testes/crise.py`.
 - Meta da diretoria duas posições mais folgada na primeira temporada depois de subir com o clube.

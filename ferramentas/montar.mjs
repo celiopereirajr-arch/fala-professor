@@ -54,6 +54,13 @@ const jog=p=>`${p.nome} ${p.forca} ${p.idade}${p.potencial?' '+p.potencial:''}`;
 const BASE=clubes.map(c=>[c.nome,c.pais,...c.cores,c.lugares,...[...'GDMA'].map(l=>c.jogadores.filter(p=>p.linha===l).map(jog).join(','))].join('|'));
 const NOVOS=J.filter(p=>p.ano>1995).map(p=>[p.ano,p.clube,p.nome,p.linha,p.forca,p.idade,p.potencial||'',...(p.fora?['x']:p.antes?[p.antes]:[])].join('|'));
 
+// ---------- tendências: [cartões, gols, lesões, pênaltis], cada uma de -2 a 2, guardadas como quatro algarismos de 0 a 4
+const tnd={};for(const t of le('tendencias.json').jogadores){const o=`tendencias.json: ${t.nome}`,l=grupos.get(t.nome+'|'+t.linha)||[],v=['cartoes','gols','lesoes','penaltis'].map(k=>t[k]??0);
+  if(!l.some(p=>p.nasc===t.nasc)){console.log(`Aviso: ${o}, nascido em ${t.nasc}, não está no jogo`);continue}
+  if(v.some(x=>!Number.isInteger(x)||x<-2||x>2))mal(`${o}: cada tendência tem de ser um número inteiro de -2 a 2`);
+  (tnd[v.map(x=>x+2).join('')]??=[]).push(t.nome+' '+t.linha+(l.some(p=>p.nasc!==t.nasc)?t.nasc:''))}
+const TEND=Object.entries(tnd).map(([k,l])=>`${k}|${l.join(',')}`);
+
 // ---------- esquemas, épocas, treinos e cartões do caderno
 const E=le('esquemas.json'),cod=(l,o)=>l.map(s=>{if(!L[s])mal(`esquemas.json: ${o} usa a posição "${s}", que não existe`);return L[s]}).join('');
 const SUB=Object.fromEntries(Object.entries(E.posicoes).map(([k,p])=>[L[k],[k,p.nome,p.plural,p.linha]]));
@@ -76,7 +83,7 @@ const uri=f=>`data:image/${f.split('.').pop()};base64,${fs.readFileSync(R+'arte/
 if(erros.length){console.error(`O jogo não foi montado. ${erros.length} coisa(s) a corrigir:\n- `+erros.slice(0,40).join('\n- '));process.exit(1)}
 
 const j=JSON.stringify,bl=l=>'`\n'+l.join('\n')+'\n`.trim().split(\'\\n\')';
-const dados=[`const BASE=${bl(BASE)}`,`NOVOS=${bl(NOVOS)}`,`POS=${bl(POS)}`,`NAC=${bl(NAC)}`,`PEP=${bl(PE)}`,`SUB=${j(SUB)}`,`APT=${j(APT)}`,`ESQ=${j(ESQ)}`,`TAT=${j(TAT)}`,`FATO=${j(FATO)}`,`TRE=${j(TRE)}`,`IDEIA=${j(IDEIA)}`,`SEGM=${j(I.segmentos)}`,`ABRIU=${j(ABRIU)}`,`LIBN=new Set(${j(li.liberos)})`,`BONB=new Set(${j(li.goleiros_b)})`,`PAB=new Set(${j(li.paises_goleiro_b)})`,`PAC=new Set(${j(li.paises_goleiro_c)})`,
+const dados=[`const BASE=${bl(BASE)}`,`NOVOS=${bl(NOVOS)}`,`POS=${bl(POS)}`,`NAC=${bl(NAC)}`,`PEP=${bl(PE)}`,`TEND=${bl(TEND)}`,`SUB=${j(SUB)}`,`APT=${j(APT)}`,`ESQ=${j(ESQ)}`,`TAT=${j(TAT)}`,`FATO=${j(FATO)}`,`TRE=${j(TRE)}`,`IDEIA=${j(IDEIA)}`,`SEGM=${j(I.segmentos)}`,`ABRIU=${j(ABRIU)}`,`LIBN=new Set(${j(li.liberos)})`,`BONB=new Set(${j(li.goleiros_b)})`,`PAB=new Set(${j(li.paises_goleiro_b)})`,`PAC=new Set(${j(li.paises_goleiro_c)})`,
   `BAND=${j(uri('bandeiras.webp'))}`,`TREI=${j(clubes.map(c=>c.treinador))}`,`RANK=${j(RK)}`,`COR95=${j(((c)=>[c.muda,c.sai.map(([n,o,b,p,q])=>[n,o,b,p?L[p]:'',q])])(le("correcoes1995.json")))}`,`NTREI=${j(NTREI)}`,`FIMT=${j(FIMT)}`,`IDIOMAS=${j(IDIOMAS)}`,`CONTR=${j(pasta('contratos'))}`,`GESTOR=${j(uri('gestor/escritorio.webp'))}`,`PENS70=${j(pasta('penaltis/ate-1997'))}`,`PENS98=${j(pasta('penaltis/desde-1998'))}`,`PENS70B=${j(pasta('goleiros/ate-1997-b'))}`,`PENS98B=${j(pasta('goleiros/desde-1998-b'))}`,`PENS98C=${j(pasta('goleiros/desde-1998-c'))}`,`ARB=${j(pasta('arbitros'))}`,`BANDS=${j(pasta('bandeirinhas'))}`,`VERM=${j(pasta('cartoes'))}`,`VERMT=${j(JSON.parse(txt('arte/cartoes/medidas.json')))}`].join(',\n')+';\n';
 const jogo=fs.readdirSync(R+'fonte/jogo').filter(f=>f.endsWith('.js')).sort().map(f=>txt('fonte/jogo/'+f)).join(''),troca=(t,o)=>t.replace(/@@([\w./-]+)@@/g,(m,k)=>o[k]??(k.startsWith('arte/')?txt(k).trim():(()=>{throw Error('Marca desconhecida: '+m)})()));
 const versao=le('jogo.json').versao,html=troca(txt('fonte/pagina.html'),{estilo:txt('fonte/estilo.css'),jogo:troca(jogo,{versao})});

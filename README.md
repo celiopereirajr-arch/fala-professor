@@ -57,7 +57,7 @@ Projeto pessoal de portfólio, sem fins comerciais e sem ligação a clubes ou j
 
 ## Línguas
 
-O jogo é escrito em português e traduzido na hora de aparecer na tela: inglês, espanhol, francês, italiano, alemão, holandês e turco, as línguas dos países dos 60 clubes. As carreiras são guardadas sempre em português, então dá para trocar de língua no meio.
+O jogo é escrito em português e traduzido na hora de aparecer na tela: português de Portugal, inglês, espanhol, francês, italiano, alemão, holandês e turco, as línguas dos países dos 60 clubes. As carreiras são guardadas sempre em português, então dá para trocar de língua no meio.
 
 Para corrigir uma tradução, mude só o texto da direita em `dados/idiomas/<língua>.json`. As marcas entre chaves podem trocar de lugar, mas têm que ficar todas: `{n1}` é um nome, `{d1}` um número, `{m1}` um valor em dinheiro, `{1}` um trecho também traduzido. `{o1}` escreve o número `{d1}` como ordinal, em inglês e francês.
 

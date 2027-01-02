@@ -2,7 +2,7 @@
 
 Leia também `CONTINUAR.md` (estado, decisões, pendências). Este repositório é público: nada de senha, token, dado pessoal ou nome de quem dá sugestão.
 
-- Tudo aqui (README, comentários, commits, avisos, textos do jogo) em **português do Brasil**, nunca de Portugal.
+- Tudo aqui (README, comentários, commits, avisos, textos do jogo) em **português do Brasil**, nunca de Portugal. Única exceção: `dados/idiomas/pt-PT.json`, a tradução para quem joga em Portugal.
 - Trabalhe de forma autônoma e termine de uma vez o que foi combinado, sem parar no meio. Duvidou de um dado? Pesquise de novo antes de perguntar.
 - "O que acha?" ou "não executa" pede opinião: responda e espere o ok.
 - Respostas curtas, em conversa.

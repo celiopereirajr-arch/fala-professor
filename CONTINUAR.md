@@ -1,6 +1,6 @@
 # Para continuar o Fala, Professor! 95
 
-Resumo do que foi decidido até a versão **10.26** (1/1/2027). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
+Resumo do que foi decidido até a versão **10.27** (2/1/2027). O jogo está no ar em https://falaprofessor.vercel.app e também como artefato público do Claude, com o mesmo conteúdo.
 
 ## Como publicar uma versão
 
@@ -54,9 +54,11 @@ Correção de jogador de 1995 que tem que valer também em carreira em andamento
 
 ## Línguas
 
-- Sete, além do português: as dos países dos 60 clubes (Escócia no inglês, Argentina no espanhol). Outras só se houver demanda. O SBO tem mais línguas, e o motor aqui veio dele.
-- Texto novo ou mudado no jogo: pôr a frase em `dados/idiomas/pt.json` e a tradução nas sete. O `montar.mjs` avisa do que falta e recusa marca trocada. Frase em duas partes na tela (com negrito no meio) são duas entradas.
-- `ferramentas/testes/linguas.py <língua> [temporadas] [clube] [largura]` percorre o jogo e lista o que ficou em português. Nomes e palavras iguais nas duas línguas aparecem na lista e são normais.
+- Português de Portugal: trata o jogador por "mister", sem "você", e usa os termos de lá (equipe, plantel, época, jornada, baliza, onze). Posições: GR, DC, DE, DD, AE, AD, MDC, MC, MOC, ME, MD, EE, ED, SA e PL. No seletor, os dois se chamam "Português" e só a bandeira muda. Navegador em `pt-PT` já abre nele. Lazio, Roma, Juventus, Fiorentina e Sampdoria são femininos; o Inter, masculino.
+
+- Oito, além do português do Brasil: o de Portugal (10.27) e as dos países dos 60 clubes (Escócia no inglês, Argentina no espanhol). Outras só se houver demanda. O SBO tem mais línguas, e o motor aqui veio dele.
+- Texto novo ou mudado no jogo: pôr a frase em `dados/idiomas/pt.json` e a tradução nas oito, também em `pt-PT.json`: mesmo quando a frase fica igual, ela tem que estar lá. O `montar.mjs` avisa do que falta e recusa marca trocada. Frase em duas partes na tela (com negrito no meio) são duas entradas.
+- `ferramentas/testes/linguas.py <língua> [temporadas] [clube] [largura]` percorre o jogo e lista o que ficou em português. Em `pt-PT`, frase igual nas duas aparece na lista e é normal: procure só brasileirismos. Nomes e palavras iguais nas duas línguas aparecem na lista e são normais.
 - As traduções não foram revistas por falantes nativos.
 
 ## Cuidados com fontes
